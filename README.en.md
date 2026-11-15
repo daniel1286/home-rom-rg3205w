@@ -34,7 +34,19 @@
 <br>
 
 > [!NOTE]
-> **2.1 is out.** If you're on 2.0, it arrives from the Updates app without wiping anything. To install from scratch, download it from **[Releases](https://github.com/daniel1286/home-rom-rg3205w/releases/latest)** and follow the [install guide](guias/INSTALL.md), or get **[Instalar-Home.exe](https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe)**, which downloads and installs it with a window, no console. To hear about new versions, click **Watch → Custom → Releases** at the top right.
+> **2.1.1 is out.** If you're on 2.1, it arrives from the Updates app without wiping anything. To install from scratch, download it from **[Releases](https://github.com/daniel1286/home-rom-rg3205w/releases/latest)** and follow the [install guide](guias/INSTALL.md), or get **[Instalar-Home.exe](https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe)**, which downloads and installs it with a window, no console. To hear about new versions, click **Watch → Custom → Releases** at the top right.
+
+## What's new in Home 2.1.1
+
+A polish release on top of 2.1, so everything runs smoother. If you're on 2.1, it arrives from the Updates app without wiping anything, and only about 39 MB is downloaded.
+
+- **Smoother.** The screen speeds up the processor right when it's needed: when you touch it, scroll and open an app. In our tests, Settings opens 14% faster and stutter while scrolling drops from 3% to under 1%.
+- **The voice assistant, as a banner.** When you say the wake word, a window no longer covers everything: a banner appears at the bottom and your dashboard stays in view.
+- **A seamless screensaver ticker.** The weather, headlines and notices scroll one after another, like a news ticker, with the full width for the text.
+- **Steadier Wi-Fi.** Cast no longer scans the Wi-Fi every second to be found, and antenna settings that weren't being applied now are.
+- **Safer Cast.** What arrives from the iPhone, iPad and Mac is handled in a separate app with no special permissions.
+- **After updating, «All done» and what's new.** After installing a version you see «All done» and, from there, the what's-new screen to set up what it brings.
+- **And also:** predictive back in every Home app, the licences of third-party apps in Settings > Legal information, and many small fixes.
 
 ## What's new in Home 2.1
 

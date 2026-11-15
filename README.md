@@ -34,7 +34,19 @@
 <br>
 
 > [!NOTE]
-> **Ya está la 2.1.** Si tienes la 2.0, te llega desde la app Actualizaciones sin borrar nada. Para instalarla desde cero, descárgala en **[Releases](https://github.com/daniel1286/home-rom-rg3205w/releases/latest)** y sigue la [guía de instalación](guias/INSTALAR.md), o bájate **[Instalar-Home.exe](https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe)**, que lo descarga e instala con ventana, sin consola. Para enterarte de las próximas versiones, dale a **Watch → Custom → Releases** arriba a la derecha.
+> **Ya está la 2.1.1.** Si tienes la 2.1, te llega desde la app Actualizaciones sin borrar nada. Para instalarla desde cero, descárgala en **[Releases](https://github.com/daniel1286/home-rom-rg3205w/releases/latest)** y sigue la [guía de instalación](guias/INSTALAR.md), o bájate **[Instalar-Home.exe](https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe)**, que lo descarga e instala con ventana, sin consola. Para enterarte de las próximas versiones, dale a **Watch → Custom → Releases** arriba a la derecha.
+
+## Novedades de Home 2.1.1
+
+Una versión de pulido sobre la 2.1, para que todo vaya más fino. Si tienes la 2.1, te llega desde la app Actualizaciones sin borrar nada, y solo se bajan unos 39 MB.
+
+- **Más fluida.** La pantalla sube el procesador justo cuando hace falta: al tocarla, al desplazarte y al abrir una app. En nuestras pruebas, Ajustes abre un 14 % antes y los tirones al desplazarse bajan de un 3 % a menos del 1 %.
+- **El asistente de voz, en un banner.** Al decir la palabra de activación ya no se abre una ventana encima de todo: sale un banner abajo y tu panel sigue a la vista.
+- **La cinta del salvapantallas, sin cortes.** El tiempo, los titulares y los avisos pasan seguidos, como un rótulo de noticias, y con todo el ancho para el texto.
+- **WiFi más estable.** Proyectar ya no escanea el WiFi cada segundo para que lo encuentren, y se aplican ajustes de la antena que no se estaban aplicando.
+- **Proyectar, más seguro.** Lo que llega del iPhone, el iPad y el Mac se procesa en una app aparte, sin permisos especiales.
+- **Al actualizar, «Todo listo» y lo nuevo.** Tras instalar una versión sale «Todo listo» y, desde ahí, las novedades para configurar lo que trae.
+- **Y además:** el gesto de atrás con vista previa en todas las apps de Home, las licencias de las apps de otros autores en Ajustes > Información legal y muchos arreglos pequeños.
 
 ## Novedades de Home 2.1
 
