@@ -7,7 +7,7 @@ Com root, as apps a que deres permissão podem alterar todo o sistema. O Home tr
 
 ## Ativar no assistente
 
-Em **Opções avançadas → Root (Magisk)**, ativa **Permitir root com o Magisk**. Ao aplicar, é instalada a app do Magisk.
+Em **Extras**, abre **Mais opções** e, em **Para especialistas**, **Root (Magisk)**. Ativa **Permitir root com o Magisk**. Ao aplicar, é instalada a app do Magisk. Depois muda-se da mesma forma em **Configurar o Home → Extras**.
 
 A partir daí, sempre que uma app pede root, o Magisk pergunta-te antes de o dar. A única que o recebe sem perguntar é o Fully Kiosk, se usares o painel do Home Assistant.
 

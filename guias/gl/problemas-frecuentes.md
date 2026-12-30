@@ -4,14 +4,14 @@ O que máis pasa e como se arranxa. Se o teu non está aquí ou non se arranxa, 
 
 ## Pantalla
 
-### Non aparece o protector de pantalla
+### Non aparece Ambiente
 
-Pasa por unha destas dúas cousas:
+Se estás no inicio de Home ou no de Cupertino, é normal: teñen a súa propia pantalla de repouso. Para que apareza Ambiente tamén aí, acende **Tamén sobre o inicio** en **Ambiente → Cando sae**. Se non, pasa por unha destas dúas cousas:
 
-1. Na app **Protector de pantalla**, **Ao deixar de usala** está en **Queda o que haxa**. Escolle **Sae o protector de pantalla**.
+1. Na app **Ambiente**, en **Cando sae**, está en **Nunca**. Escolle un tempo.
 2. Unha app mantén a pantalla acendida. En Fully Kiosk, apaga a súa opción **Keep Screen On**.
 
-Máis en [O protector de pantalla](salvapantallas.md).
+Máis en [Ambiente](salvapantallas.md).
 
 ### Queda en negro ao reiniciar
 
@@ -19,7 +19,7 @@ Co cable USB do ordenador posto, a pantalla non remata de arrincar. Quita o cabl
 
 ### Non aparecen os botóns Atrás, Inicio e Recentes
 
-Non é un fallo: Home vén coa navegación con xestos. Se prefires os botóns, vai a **Configuración → Sistema → Xestos → Navegación do sistema** e escolle **Navegación con 3 botóns**. Os xestos están explicados en [Moverte por Home](moverte-por-home.md).
+Home vén cos tres botóns, pero no inicio de Home e no de Cupertino non se ven. Se tampouco aparecen nas demais apps, é que están postos os xestos. Se prefires os botóns, vai a **Configuración → Sistema → Xestos → Navegación do sistema** e escolle **Navegación con 3 botóns**. Os xestos están explicados en [Moverte por Home](moverte-por-home.md).
 
 ### O botón de acendido non fai nada
 
@@ -31,7 +31,6 @@ Unha pulsación curta apaga a pantalla e unha longa abre o menú para apagar ou 
 
 - Comproba que os dous están na mesma rede wifi. As redes de convidados do router non adoitan deixar que os aparellos se vexan.
 - Na app **Proxectar**, mira que estea activado e que en **Desde onde** estea acendido o que usas.
-- Con **Só son** activado, Windows e Android non ven a pantalla: só serven para duplicala.
 
 ### Vese en negro
 
@@ -39,13 +38,13 @@ As películas e series de pagamento non se deixan enviar a outra pantalla pola s
 
 ### Córtase ou vai a saltos
 
-A imaxe vai pola wifi. Achega a pantalla ou o aparello ao router e, se podes, usa a rede de 5 GHz. En **Proxectar → Calidade**, **Coma a pantalla** pídelle menos á rede ca **Alta (1080p)**.
+A imaxe vai pola wifi. Achega a pantalla ou o aparello ao router e, se podes, usa a rede de 5 GHz. En **Proxectar → Imaxe e son**, **Coma a pantalla** pídelle menos á rede ca **Alta (1080p)**.
 
 ## Son e Bluetooth
 
 ### O altofalante Bluetooth desconéctase
 
-En **Configuración → Dispositivos conectados**, toca o altofalante, escolle **Esquecer** e volve emparellalo. Teno preto da pantalla mentres o fas. As chamadas non van por Bluetooth: un auricular con micrófono só soa.
+En **Configuración → Dispositivos conectados**, toca o altofalante, escolle **Esquecer** e volve emparellalo. Teno preto da pantalla mentres o fas. Un auricular con micrófono conectado á pantalla só soa. As chamadas do móbil si se poden contestar aquí, se conectas o móbil á pantalla por Bluetooth.
 
 ### Non soa á vez que o resto da casa
 
@@ -55,7 +54,7 @@ Abre a app **Snapcast** e comproba que está conectada ao teu servidor de músic
 
 ### Non aparece ningunha rede wifi
 
-Toca **Buscar de novo**. Se segue sen aparecer ningunha, reinicia a pantalla cunha pulsación longa do botón de acendido.
+No asistente, ou en **Configurar Home → Wifi e nome**, toca **Buscar de novo**. Se segue sen aparecer ningunha, reinicia a pantalla cunha pulsación longa do botón de acendido.
 
 ### A hora non é a boa
 
@@ -75,7 +74,7 @@ Cada aviso está explicado en [Se unha actualización non se instala](si-no-se-i
 
 ### Non avisa das versións novas
 
-En **Actualizacións → Axustes**, mira **Busca automática**: se está en **Nunca, só a man**, non avisa. Podes buscar cando queiras con **Buscar agora**.
+En **Actualizacións → Axustes**, mira **Busca automática**: se está en **Nunca**, non avisa. Podes buscar cando queiras con **Buscar agora**.
 
 ## Panel e apps
 

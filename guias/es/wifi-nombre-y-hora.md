@@ -18,7 +18,7 @@ Para poner una IP fija o cambiar la dirección MAC, mira [IP fija, MAC y certifi
 1. Abre **Ajustes → Información del dispositivo → Nombre del dispositivo**.
 2. Escribe el nuevo y pulsa **Aceptar**.
 
-Es el nombre con el que se ve la pantalla por Bluetooth y al proyectar, salvo que en Proyectar le hayas puesto otro.
+También se cambia en **Configurar Home → Wi-Fi y nombre**, en **Nombre de la pantalla**. Es el nombre con el que se ve la pantalla por Bluetooth y al proyectar, salvo que en Proyectar le hayas puesto otro.
 
 ## La hora
 
@@ -28,4 +28,4 @@ La pantalla no tiene pila para el reloj: toma la hora de Internet. En **Ajustes 
 - **Zona horaria**: la tuya. Si la eliges a mano, cambia sola a la hora de verano.
 - **Formato de 24 horas**: actívalo o no, como prefieras.
 
-El formato del salvapantallas se elige en su app, en **Pantalla → Hora**.
+Con el inicio de Android, el formato de Ambiente se elige en su app, en **Pantalla → Hora**. Con Home y Cupertino vale el de aquí.

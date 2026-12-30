@@ -4,16 +4,15 @@ Pantailak bozgorailu gisa egin dezake iPhone, iPad eta Mac gailuentzat: jartzen 
 
 ## Behin, jotzen ari den aplikaziotik
 
-Musika, podcast edo bideo aplikazioan, ukitu audio-irteerako botoia eta aukeratu zure pantaila. Mac-ean, **Centro de control** barruko **Sonido** ere balio du.
+Musika, podcast edo bideo aplikazioan, ukitu audio-irteerako botoia eta aukeratu zure pantaila. Ager dadin, piztu aurretik **Jaso** Proiektatu aplikazioan. Lehen aldian, pantailak kode bat erakusten du edo baimena eskatzen dizu. Mac-ean, **Centro de control** barruko **Sonido** ere balio du.
 
-Jotzen ari den bitartean, pantailak bere horretan jarraitzen du: ez da ezer jartzen gainean.
+## Jotzen ari den bitartean
 
-## Beti, «Soinua bakarrik» aukerarekin
+Pantaila erabiltzen ari zaren bitartean, musikak ez du hartzen. 3 minutu ukitu gabe igarotzen badira, edo Ambientea badago, jotzen ari dena pantaila osoan agertzen da. Cupertinorekin lehenago agertzen da: hasiera 30 segundoz ukitu gabe egonda. Nahi duzunean ikusteko, ukitu «… gailutik proiektatzen» oharra: «Soinua bakarrik» agertzen da, jotzen ari den gailuarekin. Abestia, pausa eta bolumena gailu horretan aldatzen dira eta, gailuak uzten badu, hor bertan ere bai, bere botoiekin.
 
-Pantaila bozgorailu gisa bakarrik erabiliko baduzu, **Proiektatu** aplikazioan, aktibatu **Soinua bakarrik**. Orduan:
+![Proiektatu: nork bidal dezakeen, nondik, pantailaren izena eta irudia eta soinua](../imagenes/capturas/eu/proyectar.webp)
 
-- iPhone, iPad eta Mac gailuek bozgorailu gisa bakarrik ikusten dute: haietatik ez da irudia bikoizten.
-- Windows eta Android gailuek ez dute ikusten: irudia bikoizteko bakarrik balio dute.
+Pantailak berak aukeratzen du: iPhone-ak edo Mac-ak irudia bidaltzen badute, erakutsi egiten du; soinua bakarrik bidaltzen badute, erabiltzen ari zarena estali gabe jotzen du. Ez da ezer aldatu behar Proiektatu aplikazioan.
 
 ## Bolumena
 

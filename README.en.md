@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Android-15-E0A85A?style=flat-square&labelColor=1B1A18&logo=android&logoColor=E0A85A" alt="Android 15">
   <img src="https://img.shields.io/badge/LineageOS-22.2-E0A85A?style=flat-square&labelColor=1B1A18&logo=lineageos&logoColor=E0A85A" alt="LineageOS 22.2">
-  <img src="https://img.shields.io/badge/kernel-4.9-E0A85A?style=flat-square&labelColor=1B1A18&logo=linux&logoColor=E0A85A" alt="Kernel 4.9">
+  <img src="https://img.shields.io/badge/kernel-6.18-E0A85A?style=flat-square&labelColor=1B1A18&logo=linux&logoColor=E0A85A" alt="Kernel 6.18">
   <img src="https://img.shields.io/badge/license-Apache--2.0-E0A85A?style=flat-square&labelColor=1B1A18" alt="License Apache-2.0">
   <a href="https://github.com/daniel1286/home-rom-rg3205w/releases/latest"><img src="https://img.shields.io/github/v/release/daniel1286/home-rom-rg3205w?label=version&cacheSeconds=3600&style=flat-square&labelColor=1B1A18&color=E0A85A" alt="Version"></a>
 </p>
@@ -19,8 +19,6 @@
   <a href="https://github.com/daniel1286/home-rom-rg3205w/releases/latest"><b>Download</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe"><b>Windows installer</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://daniel1286.github.io/home-rom-rg3205w/"><b>Try the demo</b></a>
   &nbsp;·&nbsp;
   <a href="#whats-inside"><b>What's inside</b></a>
   &nbsp;·&nbsp;
@@ -34,7 +32,26 @@
 <br>
 
 > [!NOTE]
-> **2.1.1 is out.** If you're on 2.1, it arrives from the Updates app without wiping anything. To install from scratch, download it from **[Releases](https://github.com/daniel1286/home-rom-rg3205w/releases/latest)** and follow the [install guide](guias/INSTALL.md), or get **[Instalar-Home.exe](https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe)**, which downloads and installs it with a window, no console. To hear about new versions, click **Watch → Custom → Releases** at the top right.
+> **3.0 is out.** If you're on 2.1.1, it arrives from the Updates app and keeps your data and apps. This time it downloads the full system (1.2 GB), because almost everything changes. To install from scratch, download it from **[Releases](https://github.com/daniel1286/home-rom-rg3205w/releases/latest)** and follow the [install guide](guias/INSTALL.md), or get **[Instalar-Home.exe](https://github.com/daniel1286/home-instalador-rg3205w/releases/latest/download/Instalar-Home.exe)**, which downloads and installs it with a window, no console. To hear about new versions, click **Watch → Custom → Releases** at the top right.
+
+## What's new in Home 3.0
+
+The biggest release so far: a new kernel inside and three ways to use the screen outside. It also brings what I had prepared for 2.2, which was never released.
+
+- **Choose your screen.** Home, Cupertino or Android, and you can switch whenever you like. Each one has its own home screen, wallpapers and music screen.
+- **Ambiente.** The screensaver's new name. New clock faces and backgrounds, a fireplace in one tap, and rain, plane and news alerts that follow your theme.
+- **Your home and your calendar, on the home screen.** Your Home Assistant lights and devices and your events, one tap away.
+- **Arcade** (optional). Old consoles and arcade machines, with a Bluetooth controller or your phone as the controller. No games included: you add your own.
+- **Cast.** AirPlay music gets its own screen, with cover art and volume.
+- **The Home mascot**, on your screen. It dances when music plays.
+- **Voice, in Spanish and English.** With Home's own voice you can dictate offline once your language is downloaded. If you choose Home Assistant or another voice app to answer, what you say goes to that assistant.
+- **Brightness that follows the sun**, and you choose how much it dims.
+- **The microphone, on your terms.** The menu tells you which app is using the microphone or camera, and you cut it off from there.
+- **My Home apps.** Stop, remove or reinstall the Home apps from one place.
+- **The reset button asks before wiping**, and you confirm it twice.
+- **Almost everything inside is new.** Linux kernel 6.18 instead of 4.9, Mesa graphics, and Wi-Fi, video and Bluetooth on Linux's open drivers.
+
+Before updating, note that **Vulkan is not in this version** (planned for 3.0.1) and that **there is no going back to an older version** without wiping the device. Details are in the [release](https://github.com/daniel1286/home-rom-rg3205w/releases/latest).
 
 ## What's new in Home 2.1.1
 
@@ -62,57 +79,8 @@ If you're on 2.0, it arrives from the Updates app without wiping anything, and o
 - **Text size** for every Home app, and **gestures or the classic three buttons**, your choice.
 - **Bluetooth fixed.** Speakers and headphones stay connected and play, keyboards and controllers work, and you can turn it off and on without restarting.
 - **Much smaller updates.** Instead of the whole system (over 1 GB), only what changed since your version is downloaded. And if something breaks, Updates can reinstall the full system without wiping your data.
-- **Help improve Home** (optional and off by default). If you turn it on, it reports once a day how the screen is doing and whether updates go well, with nothing that says who you are. [Exactly what is sent](docs/estadisticas.md) (in Spanish).
+- **Help improve Home** (on by default, turn it off whenever you like). It reports once a day how the screen is doing and whether updates go well, with nothing that says who you are. [Exactly what is sent](docs/estadisticas.md) (in Spanish).
 
-Screensaver, in design images:
-
-<table>
-  <tr>
-    <td width="50%"><img src="img/salvapantallas/01_reposo.jpg" alt="The screensaver: time, weather, next alarm and headlines"></td>
-    <td width="50%"><img src="img/salvapantallas/02_lluvia.jpg" alt="Rain alert: the radar on the map, with rain heading for home"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>The screensaver: time, weather, next alarm and headlines</sub></td>
-    <td align="center"><sub>Rain alert: the radar on the map, with rain heading for home</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/salvapantallas/03_vuelo.jpg" alt="Alert for a plane flying nearby: its route on the map and its details"></td>
-    <td width="50%"><img src="img/salvapantallas/04_noticias.jpg" alt="Hourly news bulletin, one headline at a time"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Alert for a plane flying nearby: its route on the map and its details</sub></td>
-    <td align="center"><sub>Hourly news bulletin, one headline at a time</sub></td>
-  </tr>
-</table>
-
-And its settings, with a section for each thing:
-
-<table>
-  <tr>
-    <td width="50%"><img src="img/salvapantallas/05_inicio.png" alt="Home: what it shows, your city and what happens when you stop using the screen"></td>
-    <td width="50%"><img src="img/salvapantallas/06_pantalla.png" alt="Display: the ticker, the clock and eleven designs to choose from"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Home: what it shows, your city and what happens when you stop using the screen</sub></td>
-    <td align="center"><sub>Display: the ticker, the clock and eleven designs to choose from</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/salvapantallas/07_fondo.png" alt="Background: automatic by holiday, weather and time of day, or the one you pick, and the fireplace"></td>
-    <td width="50%"><img src="img/salvapantallas/08_despertador.png" alt="Alarm: the time, the days, a volume that rises gradually and how long snooze lasts"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Background: automatic by holiday, weather and time of day, or the one you pick, and the fireplace</sub></td>
-    <td align="center"><sub>Alarm: the time, the days, a volume that rises gradually and how long snooze lasts</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/salvapantallas/09_lluvia_vuelos.png" alt="Rain and flights: how close they alert you and how long they stay on screen"></td>
-    <td width="50%"><img src="img/salvapantallas/10_noticias.png" alt="News and alerts: the hourly bulletin, where it's from, what it covers and which outlets"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Rain and flights: how close they alert you and how long they stay on screen</sub></td>
-    <td align="center"><sub>News and alerts: the hourly bulletin, where it's from, what it covers and which outlets</sub></td>
-  </tr>
-</table>
 
 ## What is Home
 
@@ -126,11 +94,11 @@ The first time you turn it on, a setup wizard asks what you want it for and gets
 - **Home speaker**, playing in sync with the rest of your speakers through Snapcast.
 - **8-inch tablet**, with the apps you install from Aurora Store or F-Droid.
 
-| | Stock software | Home 2.1 |
+| | Stock software | Home 3.0 |
 |---|---|---|
 | Android | 8.1 | 15 (LineageOS 22.2) |
-| Kernel | 3.18, 32-bit | 4.9, 64-bit |
-| Security patch | October 2021 | October 2026 |
+| Kernel | 3.18, 32-bit | 6.18, 64-bit |
+| Security patch | October 2021 | December 2026 |
 | Preinstalled apps | The carrier's | Only the ones you pick |
 
 The setup wizard speaks Spanish, English, Catalan, Galician, Basque and Portuguese. The screenshots below are in Spanish.
@@ -161,21 +129,21 @@ The setup wizard speaks Spanish, English, Catalan, Galician, Basque and Portugue
   <tr>
     <td valign="top">
       <h3>Your apps, no Google account</h3>
-      Aurora Store for Google Play apps and F-Droid for free software. The apps it comes with update from there like any other.
+      Aurora Store for Google Play apps, F-Droid for free software and microG for apps that need Google services. They come turned off and you turn them on.
     </td>
     <td valign="top">
       <h3>Updates itself</h3>
-      When I publish a new version here, the Updates app lets you know and you choose when to install it. It only downloads what changed, and the Home apps update themselves. It keeps your data and apps, picks up where it left off if Wi-Fi drops, and only accepts updates signed by me.
+      When I publish a new version here, the Updates app lets you know and you choose when to install it. The Home apps update themselves. It keeps your data and apps, picks up where it left off if Wi-Fi drops, and only accepts updates signed by me.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <h3>Your data, encrypted</h3>
-      If someone takes the device, they can't read what's stored on it. SELinux is enforcing and it has the October 2026 security patch.
+      If someone takes the device, they can't read what's stored on it. SELinux is enforcing and it has the December 2026 security patch.
     </td>
     <td valign="top">
       <h3>Nothing watching you</h3>
-      No carrier apps and no telemetry. On its own it only asks the Home server whether there are updates, and that only counts how many screens are on each version, with no identifier or IP. "Help improve Home" is optional and off (<a href="docs/estadisticas.md">what is sent</a>, in Spanish). And Magisk root for whoever wants it.
+      No carrier apps. On its own it only asks the Home server whether there are updates, and that only counts how many screens are on each version, with no identifier or IP. "Help improve Home" reports once a day, anonymously, how the screen is doing: it is on by default and you can turn it off whenever you like (<a href="docs/estadisticas.md">what is sent</a>, in Spanish). And Magisk root for whoever wants it.
     </td>
   </tr>
 </table>
@@ -192,61 +160,60 @@ First the splash screen, and then, while Android loads, the boot animation you s
 
 ### Setup wizard
 
-Language, time zone, Wi-Fi, device name, which apps you want, display and privacy. The Home Assistant and speaker steps only show up if you choose them.
-
-<p align="center">
-  <a href="https://daniel1286.github.io/home-rom-rg3205w/">
-    <img src="img/portada/asistente.gif" width="720" alt="Walkthrough of the setup wizard">
-  </a>
-  <br><br>
-  <a href="https://daniel1286.github.io/home-rom-rg3205w/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Try%20the%20demo%20in%20your%20browser-E0A85A?style=for-the-badge&labelColor=1B1A18" alt="Try the demo in your browser"></a>
-  <br>
-  <sub>It opens the full boot and setup wizard: tap the screen as if it were the device.</sub>
-</p>
+One question per screen, in four parts: the basics, your screen, voice and extras. **Use the recommended settings** takes you straight to the final check, and everything can be changed later in Set up Home.
 
 <table>
   <tr>
-    <td width="33%"><img src="img/asistente/01_bienvenida.png" alt="Welcome"></td>
-    <td width="33%"><img src="img/asistente/02_region.png" alt="Region and time"></td>
-    <td width="33%"><img src="img/asistente/05_apps.png" alt="Apps"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/modo-de-pantalla.webp" alt="Screen mode: Android, Home or Cupertino"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/configurar-home.webp" alt="Set up Home: everything the screen has set up"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Welcome and language</sub></td>
-    <td align="center"><sub>Region and time</sub></td>
-    <td align="center"><sub>Choosing apps</sub></td>
+    <td align="center"><sub>Screen mode: Android, Home or Cupertino</sub></td>
+    <td align="center"><sub>Set up Home: everything the screen has set up</sub></td>
+  </tr>
+</table>
+
+### The screens
+
+<table>
+  <tr>
+    <td width="50%"><img src="guias/imagenes/capturas/en/inicio.webp" alt="The Home start screen"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/cupertino-inicio.webp" alt="The Cupertino start screen"></td>
   </tr>
   <tr>
-    <td><img src="img/asistente/06_home_assistant.png" alt="Home Assistant"></td>
-    <td><img src="img/asistente/07_altavoz.png" alt="Speaker"></td>
-    <td><img src="img/asistente/11_resumen.png" alt="Summary"></td>
+    <td align="center"><sub>The Home start screen</sub></td>
+    <td align="center"><sub>The Cupertino start screen</sub></td>
   </tr>
   <tr>
-    <td align="center"><sub>Home Assistant panel</sub></td>
-    <td align="center"><sub>Home speaker</sub></td>
-    <td align="center"><sub>Summary before applying</sub></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/salvapantallas-inicio.webp" alt="Ambiente: what shows when nobody is using it"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/centro-de-control.webp" alt="Cupertino's control centre"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Ambiente: what shows when nobody is using it</sub></td>
+    <td align="center"><sub>Cupertino's control centre</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="guias/imagenes/capturas/en/proyectar.webp" alt="Cast, to receive from your phone or computer"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/monitor.webp" alt="Monitor: how the screen is doing inside"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Cast, to receive from your phone or computer</sub></td>
+    <td align="center"><sub>Monitor: how the screen is doing inside</sub></td>
   </tr>
 </table>
 
 ### Updates
 
-The Updates app checks this repository's releases for a new version, shows you what's in it and downloads it whenever you want. Before downloading all of it, it checks the signature, that it is newer and the size, and turns down anything that doesn't match. To install it, the device restarts into TWRP, which shows the progress, and comes back to Home on its own.
+The Updates app asks the Home server for a new version, shows you what's in it and downloads it whenever you want. Before downloading all of it, it checks the signature, that it is newer and the size, and turns down anything that doesn't match. To install it, the device restarts into TWRP, which shows the progress, and comes back to Home on its own.
 
 <table>
   <tr>
-    <td width="50%"><img src="img/actualizaciones/01_al_dia.png" alt="Up to date"></td>
-    <td width="50%"><img src="img/actualizaciones/02_novedades.png" alt="A new version, with what's new"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/actualizaciones.webp" alt="Up to date"></td>
+    <td width="50%"><img src="guias/imagenes/capturas/en/novedades.webp" alt="What's new in the version"></td>
   </tr>
   <tr>
     <td align="center"><sub>Up to date</sub></td>
-    <td align="center"><sub>A new version, with what's new</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/actualizaciones/03_descargando.png" alt="Downloading, with time left"></td>
-    <td width="50%"><img src="img/actualizaciones/04_twrp.png" alt="TWRP installing it"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Downloading, with time left</sub></td>
-    <td align="center"><sub>TWRP installing it</sub></td>
+    <td align="center"><sub>What's new in the version</sub></td>
   </tr>
 </table>
 
@@ -269,7 +236,7 @@ The Updates app checks this repository's releases for a new version, shows you w
 
 ### Getting around
 
-Home uses gestures, like today's phones: there are no Back, Home and Recents buttons on screen. If you prefer them, you can turn them on in Settings in a moment; the [guide](guias/INSTALL.md#getting-around-gestures) explains how.
+Home comes with Android's three buttons: Back, Home and Recents. If you prefer gestures, like on today's phones, you can switch in a moment; the [guide](guias/INSTALL.md#getting-around) explains how.
 
 <p align="center">
   <img src="img/guia/en/gestos.svg" width="720" alt="Android gestures: Back, Home and Recents">
@@ -301,16 +268,16 @@ In short:
 ## FAQ
 
 **Do I need a Google account?**
-No. Aurora Store downloads apps from Google Play without an account, and F-Droid has the free ones.
+No. Aurora Store downloads apps from Google Play without an account, and F-Droid has the free ones. If you want to use your account, there is microG, but I have not tested signing in with it: if you do, tell me how it goes.
 
 **Do updates wipe my data?**
 No. Only the install from the PC wipes the device. Updates from the Updates app keep your apps, settings and data.
 
 **How do I turn on ADB or root?**
-In the setup wizard, under “Advanced options”. If you've already set it up, the [guide](guias/INSTALL.md#9-updates-adb-and-root) explains how to turn on ADB afterwards.
+In the setup wizard, or later in Set up Home: **Extras → More options → For experts**. The [guide](guias/INSTALL.md#9-updates-adb-and-root) explains it.
 
-**Why don't the Back, Home and Recents buttons show up?**
-Because Home uses Android's gesture navigation. If you prefer the buttons, go to **Settings → System → Gestures → System navigation** and choose **3-button navigation**. The gestures and how to switch are explained in the [guide](guias/INSTALL.md#getting-around-gestures).
+**Can I use gestures instead of buttons?**
+Yes. In **Settings → System → Gestures → System navigation**, choose **Gesture navigation**. It's explained in the [guide](guias/INSTALL.md#getting-around).
 
 **Can I go back to the stock software?**
 Before installing, make the full EDL backup described in the [guide](guias/INSTALL.md#11-backup-and-rescue-over-edl). It's the only way to keep the stock software and your device's own data.
@@ -334,15 +301,15 @@ For anyone who wants to know what's under the hood.
 
 | Component | Hardware | In Home |
 |---|---|---|
-| System | — | LineageOS 22.2 (Android 15) built from source, with its own device tree. Fully 64-bit; only the camera keeps 32-bit libraries |
-| CPU | Snapdragon 625 (APQ8053), 8 × Cortex-A53 | Kernel 4.9 based on Qualcomm's source (CodeLinaro), up to date with Linux 4.9 stable |
-| GPU | Adreno 506 | Qualcomm drivers and the CAF graphics HAL built from source. OpenGL ES 3.2 and Vulkan 1.1 |
+| System | — | LineageOS 22.2 (Android 15) built from source, with its own device tree. Android and apps run in 64-bit; the manufacturer's security services are still 32-bit |
+| CPU | Snapdragon 625 (APQ8053), 8 × Cortex-A53 | Linux kernel 6.18, with its own device tree |
+| GPU | Adreno 506 | Linux's open driver and Mesa (freedreno), built from source. OpenGL ES; Vulkan is planned for 3.0.1 |
 | Display | 8", 1280 × 800, HX8394-D panel | Manufacturer panel timings in the device tree |
 | Touch | Goodix GT9xx | Kernel driver adapted to the RG3205W pinout |
-| Audio | WCD9335 codec, 2 speakers and 4 microphones | Qualcomm audio HAL built from source, with the manufacturer's calibration |
-| Wi-Fi | QCA9379, 2.4 and 5 GHz | qcacld-2.0 built from source |
+| Audio | WCD9335 codec, 2 speakers and 4 microphones | Sound drivers in the kernel and the AOSP audio HAL |
+| Wi-Fi | QCA9379, 2.4 and 5 GHz | ath10k, Linux's open driver |
 | Bluetooth | QCA9379 over UART | Linux driver (hci_qca) in the kernel and the AOSP Bluetooth HAL |
-| Camera | OV2735 | Camera HAL built from source; the manufacturer's imaging service is the only 32-bit part |
+| Camera | OV2735 | libcamera, built from source, 64-bit |
 | Brightness | Panel backlight | Own lights HAL |
 | Power | Always plugged in, no battery | Own HAL: Android knows there's no battery and never warns about low battery |
 | Temperature | CPU sensors | Own thermal HAL |
@@ -359,10 +326,10 @@ For anyone who wants to know what's under the hood.
 |---|---|
 | Build | `user`, the production build. Signed with my own keys, which are never published |
 | SELinux | Enforcing, with rules written for this hardware |
-| Security patch | October 2026 |
+| Security patch | December 2026 |
 | Data | File-based encryption (FBE) |
-| Updates | Its own app, Updates, which checks this repository's releases. It only installs packages signed by me and newer than the installed one; TWRP installs them without wiping data. It also opens from Settings |
-| Root | Magisk is in the boot image, but root is off by default. You turn it on in the setup wizard, under “Advanced options” ([how](guias/INSTALL.md#9-updates-adb-and-root)) |
+| Updates | Its own app, Updates, which asks the Home server. It only installs packages signed by me and newer than the installed one; TWRP installs them without wiping data. It also opens from Settings |
+| Root | Magisk is included, but root is off by default. You turn it on in the setup wizard or in Set up Home, under “For experts” ([how](guias/INSTALL.md#9-updates-adb-and-root)) |
 | Recovery | TWRP with the Home design, with its own screen for installing updates |
 | Debugging | ADB off by default. You turn it on in the setup wizard or in developer options, over USB or Wi-Fi ([how](guias/INSTALL.md#9-updates-adb-and-root)) |
 
@@ -370,21 +337,23 @@ For anyone who wants to know what's under the hood.
 
 ## Source code
 
-Each release includes the kernel source (`Home-<version>-kernel-src.tar.gz`) and the recovery source (`Home-<version>-twrp-src.tar.gz`) that version was built from.
+Each release includes the kernel source (`Home-<version>-kernel-src.tar.gz`) and the recovery source (`Home-<version>-twrp-src.tar.gz`) that version was built from. The source of Cast, Voice, Arcade, libcamera and Mesa is in `Home-<version>-src.tar.gz`.
 
 ## Credits
 
 Home wouldn't exist without the work of a lot of people:
 
 - [LineageOS](https://lineageos.org), the base of the system.
-- [Qualcomm CodeLinaro](https://git.codelinaro.org/clo/la) and [Linux](https://kernel.org), where the kernel comes from.
+- [Linux](https://kernel.org), where the kernel comes from, and [Qualcomm CodeLinaro](https://git.codelinaro.org/clo/la).
+- [Mesa](https://mesa3d.org) and [libcamera](https://libcamera.org), for graphics and the camera.
+- [microG](https://microg.org), for apps that need Google services.
 - [xiaomi-msm8953-devs](https://github.com/xiaomi-msm8953-devs/android_kernel_xiaomi_msm8953), which I used as a reference for the msm8953 kernel.
 - [zry98/movistar-home-hacks](https://github.com/zry98/movistar-home-hacks), for documenting the hardware, the unlock and EDL mode.
-- [TWRP](https://twrp.me), [Magisk](https://github.com/topjohnwu/Magisk), [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore), [F-Droid](https://f-droid.org), [Snapcast](https://github.com/badaix/snapdroid) and [droidVNC-NG](https://github.com/bk138/droidVNC-NG).
+- [TWRP](https://twrp.me), [Magisk](https://github.com/topjohnwu/Magisk), [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore), [F-Droid](https://f-droid.org), [Snapcast](https://github.com/badaix/snapdroid) [droidVNC-NG](https://github.com/bk138/droidVNC-NG) and [RetroArch and libretro](https://www.libretro.com).
 
 ## License
 
-Home's own code is released under the [Apache License 2.0](LICENSE). The kernel is GPL-2.0, like Linux, and TWRP and third-party apps keep their own licenses.
+Home's own code is released under the [Apache License 2.0](LICENSE), except Cast, Voice and Arcade, which are under GPL-3.0. Arcade's emulators are built by the libretro project, and four of them can't be sold: Snes9x, Genesis Plus GX, FinalBurn Neo and MAME 2003-Plus. The kernel is GPL-2.0, like Linux, and TWRP and third-party apps keep their own licenses.
 
 <br>
 

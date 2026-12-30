@@ -8,6 +8,7 @@ Aínda non tes Home? Comeza pola [guía de instalación](../INSTALAR.md).
 
 - [Coñece a túa pantalla](conoce-tu-pantalla.md)
 - [Primeiros pasos](primeros-pasos.md)
+- [O inicio de Home](inicio-de-home.md)
 - [Moverte por Home](moverte-por-home.md)
 - [Tamaño do texto](tamano-del-texto.md)
 - [Wifi, nome e hora](wifi-nombre-y-hora.md)
@@ -25,7 +26,7 @@ Aínda non tes Home? Comeza pola [guía de instalación](../INSTALAR.md).
 
 ## Pantalla en repouso
 
-- [O protector de pantalla](salvapantallas.md)
+- [Ambiente](salvapantallas.md)
 - [Espertador](despertador.md)
 - [Choiva e avións](lluvia-y-aviones.md)
 - [Novas e notificacións](noticias-y-notificaciones.md)
@@ -43,6 +44,7 @@ Aínda non tes Home? Comeza pola [guía de instalación](../INSTALAR.md).
 - [Monitor](monitor.md)
 - [Panel web](panel-web.md)
 - [Voz](voz.md)
+- [Arcade](arcade.md)
 - [Quitar ou volver poñer apps](quitar-o-poner-apps.md)
 
 ## Actualizacións

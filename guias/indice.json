@@ -8,6 +8,7 @@
       "guias": [
         {"id": "conoce-tu-pantalla"},
         {"id": "primeros-pasos"},
+        {"id": "inicio-de-home"},
         {"id": "moverte-por-home"},
         {"id": "tamano-del-texto"},
         {"id": "wifi-nombre-y-hora"},
@@ -55,6 +56,7 @@
         {"id": "monitor", "app": "org.home.monitor"},
         {"id": "panel-web", "app": "org.home.panelweb"},
         {"id": "voz", "app": "org.home.voz"},
+        {"id": "arcade", "app": "org.home.arcade"},
         {"id": "quitar-o-poner-apps"}
       ]
     },

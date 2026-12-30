@@ -1,6 +1,6 @@
 # Primers passos
 
-La primera vegada que s'engega, Home obre un assistent que deixa la pantalla a punt en uns minuts. Aquí tens què demana cada pas, què et convé triar i on es canvia després.
+La primera vegada que s'engega, Home obre un assistent que deixa la pantalla a punt en uns minuts. Fa una pregunta per pantalla, en quatre parts: el bàsic, la teva pantalla, la veu i els extres. Aquí tens què pregunta cadascuna, què et convé triar i on es canvia després.
 
 ## Abans de començar
 
@@ -8,89 +8,103 @@ La primera vegada que s'engega, Home obre un assistent que deixa la pantalla a p
 - Tingues a mà la contrasenya de la teva Wi-Fi.
 - Si la faràs servir de tauler de Home Assistant o d'altaveu de casa, deixa engegat el teu servidor: l'assistent el busca a la xarxa.
 
-A tots els passos tens **Enrere** a baix a l'esquerra i **Següent** a baix a la dreta. Gairebé res no s'aplica fins al final, així que pots anar endavant i enrere sense por.
+A dalt veus en quina part ets i, a baix, **Enrere** i **Següent**. Amb la Wi-Fi connectada surt també **Fes servir el recomanat**, que et porta al repàs final amb tot triat. El que gairebé ningú no necessita va plegat a **Més opcions**, dins de cada pregunta. Gairebé res no s'aplica fins al final, així que pots anar endavant i enrere sense por.
 
-## Idioma, regió i text
+## El bàsic
 
-**Hola.** Tria l'idioma: l'assistent canvia a l'instant i la pantalla es queda en aquest idioma. Després toca **Comença**.
+**Idioma.** «En quina llengua et parlo?». L'assistent canvia a l'instant i la pantalla es queda en aquest idioma. A **Més opcions**, el fus horari (Península i Balears, Canàries, Ceuta i Melilla o Portugal), si l'hora es pren d'Internet, el format de 24 hores i la teva ciutat, d'on surten el temps, el sol, la pluja i els avions.
 
-**Regió i hora.** El fus horari (Península i Balears, Canàries, Ceuta i Melilla o Portugal), si l'hora es pren d'Internet i si la vols en format de 24 hores.
+**Wi-Fi.** Tria la teva xarxa, escriu la contrasenya i toca **Connecta**. Si no surt, toca **Torna a cercar**. Pots continuar amb **Continua sense Wi-Fi**, però sense connexió no es pot instal·lar el tauler de Home Assistant ni posar l'hora automàtica. A **Més opcions** hi ha el **Nom de la pantalla**: com es dirà a la teva xarxa, per Bluetooth i quan hi projectis. Si en tens més d'una a casa, posa-li el de l'habitació: Menjador, Cuina, Entrada… També hi són la IP fixa i l'adreça MAC, que tenen la seva guia: [IP fixa, MAC i certificats](red-y-certificados.md).
 
-**Mida del text.** Normal, Gran o Molt gran. Quan en toques una, tot l'assistent canvia perquè vegis com queda. Val per a totes les apps de Home, l'estalvi de pantalla inclòs.
+**Cercant actualitzacions.** Amb el Wi-Fi connectat, l'assistent mira si hi ha una versió nova de Home. Si està al dia, ho diu i continua sol. Si n'hi ha una de nova, t'ensenya què porta: **Actualitza ara** la baixa i la instal·la, la pantalla es reinicia sola i l'assistent continua on eres; **Més tard** continua l'assistent i la deixa esperant a Actualitzacions. Sense connexió, continua sol. Les apps de Home es posen al dia soles.
 
-## Wi-Fi i nom
+**Lletra.** Petita, Normal o Gran. Ve en Normal. Quan en toques una, tota la pantalla canvia perquè vegis com queda. Val per a totes les apps de Home, Ambiente inclòs. A **Més opcions** es fa més gran també Configuració, el teclat i les apps que instal·lis, per si se't queden petits.
 
-**Wi-Fi.** Tria la teva xarxa, escriu la contrasenya i toca **Connecta**. Si no surt, toca **Torna a cercar**. Pots saltar-te aquest pas, però sense connexió no es pot instal·lar el tauler de Home Assistant ni posar l'hora automàtica.
+## La teva pantalla
 
-**Nom.** Com es dirà la pantalla a la teva xarxa, per Bluetooth i quan hi projectis. Si en tens més d'una a casa, posa-li el nom de l'habitació: Menjador, Cuina, Entrada…
+**Com vols veure la pantalla?** Tria'n una de les tres:
 
-## Què vols instal·lar
+| Opció | Com és |
+| --- | --- |
+| **Android** (mode normal) | L'inici de LineageOS, amb l'aspecte de Home, com una tauleta. Quan ningú no la fa servir, pot sortir Ambiente |
+| **Home** (mode launcher) | L'hora gran, el temps i les notícies; les apps, al calaix. Quan ningú no la fa servir, continua igual |
+| **Cupertino** (mode launcher) | L'hora, el temps, el calendari i la casa en targetes. Quan ningú no la fa servir, surt una esfera a pantalla completa |
 
-Marca el que faràs servir. El que no marquis no s'instal·la i no ocupa lloc.
+![Les tres maneres de fer servir la pantalla: Android, Home i Cupertino](../imagenes/capturas/ca/modo-de-pantalla.webp)
+
+Home i Cupertino són el launcher de Home, cadascun amb el seu aspecte. Els tens explicats a [L'inici de Home](inicio-de-home.md). Es canvia quan vulguis a **Mode de pantalla**. A **Més opcions** tries com et mous per la pantalla: amb **Botons**, a la vista a baix a les apps (ve així), o amb **Gestos**. Canvia a l'instant. Ho tens explicat a [Moure't per Home](moverte-por-home.md).
+
+A sota, a **Clar o fosc**, tries si es veu **Clar**, **Fosc** o **Automàtic**, que es posa fosc de nit, alhora que la nit d'Ambiente. Cupertino ve en clar i Home, en fosc. Val també per a Configuració i les altres apps.
+
+**Què es veu quan ningú no la fa servir?** El que surt quan fa una estona que ningú no la toca. Quan la toques, torna el de sempre. Les opcions depenen del que vas triar a dalt:
+
+- Amb Android o amb Home: **Hora i temps**, sobre un fons en vídeo; **Hora i temps, en quiet**, sobre una foto que no es mou, que és el que menys gasta; o **Llar de foc**.
+- Amb Cupertino: **Les seves esferes**. Es canvien al mateix inici.
+
+A **Més opcions**: amb Android, al cap de quanta estona surt; amb Android o amb Home, **Com es veu**, per triar el fons i el que mostra; **Apagar la pantalla del tot**, si prefereixes que no quedi res encès; **Atenua la pantalla després de** (de sèrie, als 5 minuts sense tocar-la baixa la brillantor; quan la toques, torna) i **Brillantor en atenuar-se**; i **La nit i la brillantor**. Tot això es canvia després a l'app Ambiente, menys apagar la pantalla del tot, que és a **Configura Home → Repòs**.
+
+**Què t'explica Ambiente?** Surt amb Android, si has triat que surti Ambiente. Tries la teva ciutat i si vols avisos de pluja, d'avions, el butlletí de notícies i el despertador. A **Més opcions**, què mostra, les notícies, les notificacions, les festes i les teves línies. Tot es canvia després a l'app Ambiente.
+
+## Veu
+
+**Vols parlar amb la pantalla?** Tria qui et respon. La paraula d'activació se sent a la pantalla, sense Internet.
+
+| Opció | Què fa |
+| --- | --- |
+| **No** | Sense assistent de veu |
+| **Home** | Alarmes, temporitzadors, el temps o obrir una app. Tot a la pantalla, sense Internet. El que dius no es desa ni surt de la pantalla |
+| **Una altra app de veu** | Respon l'app d'un altre assistent, si la tens. El que diguis després de la paraula surt de casa. Cal aquesta app amb el teu compte i les **Apps de Google**, a **Extres** |
+| **Home Assistant** | Respon el teu Home Assistant, dins de la xarxa de casa |
+
+Amb qualsevol menys **No**, s'instal·la l'app Veu i es baixa l'idioma de la pantalla. A **Més opcions**, la **Paraula d'activació**, per cridar-lo sense tocar res. Ho tens tot a [Veu](voz.md).
+
+## Extres
+
+**Què més vols que faci?** Encén el que faràs servir: el que deixis apagat no s'instal·la ni es queda funcionant.
 
 | Opció | Per a què |
 | --- | --- |
-| Tauler de Home Assistant | El teu tauler a pantalla completa, que s'obre sol en engegar. El mostra Fully Kiosk |
-| Altaveu de casa | Que la pantalla soni alhora que la resta d'altaveus, amb el teu servidor de música |
-| Controlar la pantalla des del PC | Veure i tocar la pantalla des d'un altre ordinador |
-| F-Droid | Botiga d'apps lliures i gratuïtes |
-| Aurora Store | Apps de Google Play sense compte de Google |
-| Ajuda | Aquesta guia i, si alguna cosa falla, explicar-ho i veure la resposta |
-| Monitor | Veure la pantalla per dins: processador, memòria, temperatures i xarxa |
+| Projectar | El que es veu i sona al teu iPhone, Mac, Windows o Android, en aquesta pantalla. Quan l'encens, a **Rebre de** tries de quins aparells |
+| Altaveu per al teu mòbil | La música del mòbil sona aquí per Bluetooth |
+| Panell web | Controlar la pantalla des del navegador del mòbil o de l'ordinador, dins de casa |
+| Apps de Google (microG) | Per a apps de Google Play com YouTube o Netflix. Fa servir uns 100 MB de memòria mentre funciona |
 
-Ajuda, F-Droid i Aurora Store ja surten marcades; Monitor, no. Ajuda i Monitor es desinstal·len després com qualsevol app.
+A **Més opcions**:
 
-Si marques el tauler o l'altaveu, surten dos passos més:
+- **Més apps**: Monitor, [Arcade](arcade.md), Ajuda, el **Tauler de Home Assistant** (el teu tauler a pantalla completa, que s'obre sol en engegar), l'**Altaveu de casa** (sona alhora que la resta d'altaveus, amb el teu servidor de música), **Gestionar la pantalla des de l’ordinador**, F-Droid, Aurora Store i, si les vols, **Calendari**, **Gravadora**, **Música** i **Galeria**, que es baixen quan les tries.
+- **Qui hi pot enviar** a Projectar. **Amb codi la primera vegada** (ve així): els aparells d'Apple escriuen un codi de quatre xifres que surt a la pantalla, i els altres hi demanen permís. **Qualsevol de casa**: qualsevol aparell de la teva xarxa hi envia sense preguntar. **Amb contrasenya**: els aparells d'Apple fan servir una contrasenya que tries tu.
+- **Per a experts**: certificats propis, depuració (ADB) i root. Els tens explicats a la secció [Avançat](README.md#avançat).
 
-- **Home Assistant.** L'assistent el busca a la teva xarxa. Si no el troba, escriu-ne l'adreça, per exemple `homeassistant.local:8123`. Si el teu Home Assistant fa servir un certificat propi, afegeix-lo a **Opcions avançades**.
-- **Altaveu de casa.** Tria el teu servidor de música de la llista o escriu-ne l'adreça.
+Amb Home o Cupertino, després surt **La casa a l’inici**: connecta el teu Home Assistant per veure i controlar els teus llums i aparells. I el que encenguis i necessiti alguna cosa més t'ho pregunta també: on és el teu Home Assistant (el busca a la teva xarxa; si no surt, escriu-ne l'adreça, per exemple `homeassistant.local:8123`), el servidor de música de l'altaveu de casa, com aparellar el mòbil i què funciona amb les apps de Google.
 
-## Projectar i pantalla en repòs
+**La teva privadesa.** El **Micròfon**, la **Càmera** i **Ajuda a millorar Home**: si vols, la pantalla explica un cop al dia com està configurada. Ve activat, és anònim i el pots desactivar aquí mateix. A **Més opcions** veus què s'envia i què no s'envia mai.
 
-**Projectar.** Deixa que aquesta pantalla rebi la imatge i el so de l'iPhone, el Mac, l'ordinador amb Windows o el mòbil Android. Tria qui hi pot enviar:
+**Tot a punt per començar.** Repassa el que s'hi posarà. Toca la fila que vulguis revisar i, quan estigui bé, toca **Comença a fer-la servir**.
 
-- **Amb codi la primera vegada** (ve així): la primera vegada, els aparells d'Apple escriuen un codi de quatre xifres que surt a la pantalla, i els altres hi demanen permís.
-- **Qualsevol de casa**: qualsevol aparell connectat a la teva xarxa hi envia sense preguntar.
-- **Amb contrasenya**: els aparells d'Apple fan servir una contrasenya que tries tu; els altres demanen permís la primera vegada.
+La pantalla va dient el que fa. No l'apaguis ni la desendollis mentrestant. Si alguna cosa no surt bé, ho mostra i la resta queda feta. No cal reiniciar, tret que canviïs la MAC de l'aparell.
 
-Ve activat. Si no el faràs servir, desactiva **Rebre en aquesta pantalla** i Projectar es treu; el pots posar quan vulguis des d'**Actualitzacions → Apps de Home**, a **Opcionals**.
-
-**Pantalla en repòs.** Què passa quan ningú no la toca:
-
-- **Surt l'estalvi de pantalla**: l'hora, el temps i els teus fons. Tria al cap de quanta estona surt i la teva ciutat, que és d'on surten el temps, la pluja i els avions.
-- **Es queda el que hi hagi** (ve així): es queda al davant el tauler o l'app que tinguis oberta.
-
-El despertador sona en tots dos casos.
-
-**Pantalla.** La brillantor i, si no fas servir l'estalvi de pantalla, al cap de quant s'apaga. Si la fas servir de tauler o de rellotge, tria **Mai**.
-
-**Navegació.** Com et mous per la pantalla: amb **Gestos** (ve així) o amb **Botons**, sempre a la vista a baix. Ho tens explicat a [Moure't per Home](moverte-por-home.md).
-
-## Privadesa i opcions avançades
-
-**Privadesa.** Si es poden fer servir el micròfon i la càmera. La càmera ve desactivada.
-
-**Ajuda a millorar Home.** Si vols, la pantalla explica un cop al dia com està configurada i si les actualitzacions surten bé. Ve apagat: només s'envia si l'actives. El pas diu què s'envia i què no s'envia mai.
-
-**Opcions avançades.** IP fixa, adreça MAC, certificats propis, depuració ADB i root. Si no et calen, toca **Continua**. Els tens explicats a la secció [Avançat](README.md#avançat).
-
-## Resum
-
-Repassa-ho tot. Toca una línia per canviar-la i, quan estigui bé, toca **Aplica**.
-
-La pantalla va dient el que fa. No l'apaguis ni la desendollis mentrestant. Si alguna cosa no surt bé, ho mostra a dalt i et deixa tornar al resum; la resta ja queda feta. En acabar, toca **Comença a fer-la servir**. No cal reiniciar.
+Ajuda, Monitor, Veu, el Panell web i les altres opcionals es desinstal·len després com qualsevol app.
 
 ## On es canvia després
 
-| Què | On |
+Gairebé tot es canvia a **Configura Home**: el que té posat la pantalla, en tres targetes: **Pantalla**, **Funcions** i **Aparell**. Toca el que vulguis i canvia-ho: es desa en tornar enrere. Amb **Desfés** queda com estava. S'obre:
+
+- A **Configuració**, a **Configura Home**, a la primera pàgina.
+- Al launcher, amb el botó **Configura Home** del menú de dalt (Home) o del centre de control (Cupertino).
+- Amb la seva icona, entre les apps.
+
+![Configura Home: toca el que vulguis canviar](../imagenes/capturas/ca/configurar-home.webp)
+
+| Què | On, a més de Configura Home |
 | --- | --- |
+| Android, Home o Cupertino | **Mode de pantalla**: al menú de dalt (Home), al centre de control (Cupertino) o, amb Android, a la configuració ràpida. També al [Panell web](panel-web.md) |
 | Idioma | Configuració → Sistema → Idiomes |
-| Mida del text | Configuració → Pantalla → Mida de la lletra |
-| Wi-Fi | Configuració → Xarxa i Internet |
+| Mida de la lletra | Configuració → Pantalla → Mida de la lletra |
+| Wi-Fi | Configuració → Xarxa i Internet, o al menú de dalt del launcher |
 | Nom | Configuració → Informació del dispositiu → Nom del dispositiu |
+| El del repòs | App Ambiente |
+| La veu | App Veu |
 | Projectar | App Projectar |
-| Estalvi de pantalla | App Estalvi de pantalla → En deixar d'usar-la |
-| Brillantor i apagada | Configuració → Pantalla |
 | Gestos o botons | Configuració → Sistema → Gestos → Navegació del sistema |
+| Treure o tornar a posar una app | Actualitzacions → Les meves apps de Home |
 | Ajuda a millorar Home | App Actualitzacions → Configuració |
-| Depuració ADB | Configuració → Sistema → Opcions per a desenvolupadors |

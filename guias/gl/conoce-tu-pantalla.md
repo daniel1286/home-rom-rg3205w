@@ -7,6 +7,8 @@ Home converte o Askey RG3205W nunha pantalla para a casa con Android 15: un pane
 - **Acendido**: o botón branco de atrás, xunto á toma de corrente.
 - **Vol +** e **Vol −**: arriba.
 
+![Vol + e Vol −, arriba; detrás, a toma de corrente e, ao seu carón, o botón branco de acendido](../imagenes/aparato/botones.webp)
+
 | Para | Fai isto |
 | --- | --- |
 | Apagar ou acender a pantalla | Preme **Acendido** unha vez |
@@ -19,7 +21,7 @@ A pantalla non ten batería: funciona enchufada á corrente e, se se desenchufa,
 
 Tampouco ten pila para o reloxo, así que colle a hora de Internet. Por iso convén tela conectada á wifi.
 
-Está pensada para estar sempre acendida: de serie, a pantalla non se apaga por non tocala. Se queres que se apague ou que apareza o protector de pantalla, escóllese no asistente ou despois, en [O protector de pantalla](salvapantallas.md).
+Está pensada para estar sempre acendida: de serie, a pantalla non se apaga por non tocala. Se queres que se apague, escóllese no asistente ou despois, en **Configurar Home → Repouso**. Cando aparece Ambiente cámbiase tamén na [súa app](salvapantallas.md).
 
 > [!WARNING]
 > Co cable USB do ordenador posto, a pantalla non remata de arrincar. Quítao antes de reiniciala.
@@ -40,7 +42,11 @@ Está pensada para estar sempre acendida: de serie, a pantalla non se apaga por 
 | Axuda | Este manual e contar un problema |
 | Actualizacións | Buscar e instalar as versións novas de Home |
 | Proxectar | Recibir a imaxe e o son doutros aparellos |
-| Protector de pantalla | A hora, o tempo e o espertador cando non a usas |
-| Monitor | Ver a pantalla por dentro, se a instalaches |
+| Ambiente | A hora, o tempo e o espertador cando non a usas |
+| Inicio Home e Inicio Cupertino | A pantalla de inicio de Home, unha app por cada tema |
+| Voz | Ditar e pedir cousas falando, sen Internet, se a puxeches |
+| Panel web | Manexar a pantalla desde o navegador, se o puxeches |
+| Monitor | Ver a pantalla por dentro, se a puxeches |
+| Arcade | Xogar aos teus xogos cun mando ou co móbil, se a puxeches |
 
-Axuda e Monitor pódense desinstalar coma calquera app. Ademais están as que escolliches no asistente: o panel de Home Assistant, o altofalante da casa, F-Droid, Aurora Store… Na pantalla de inicio, esvara cara arriba para velas todas.
+Pódense quitar todas menos Actualizacións, en **Actualizacións → As miñas apps de Home**; dos inicios ten que quedar un. Ademais están as que escolliches no asistente: o panel de Home Assistant, o altofalante da casa, F-Droid, Aurora Store… Para velas todas, esvara cara arriba no inicio. Tes isto en [O inicio de Home](inicio-de-home.md).

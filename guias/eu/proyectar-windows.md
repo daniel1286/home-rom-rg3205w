@@ -1,14 +1,13 @@
 # Proiektatu Windows ordenagailu batetik
 
-Ordenagailuan duzuna pantailan ikusteko, soinuarekin. Windows 10 edo 11 eta Wi-Fia dituen ordenagailu bat behar duzu, pantailaren sare berean.
+Ordenagailuan duzuna pantailan ikusteko, soinuarekin. Windows 10 edo 11 eta Wi-Fia dituen ordenagailu bat behar duzu. Hobe pantailaren sare berean badago; bestela, zuzenean konektatzen da harekin.
 
 ## Hasi aurretik
 
 Pantailan, ireki **Proiektatu** aplikazioa eta egiaztatu:
 
-- **Proiektatu** aktibatuta dagoela. Goian «… izenarekin jasotzeko prest» jartzen du, zure pantailaren izenarekin.
-- **Nondik** atalean **Windows eta Android** piztuta dagoela.
-- **Soinua bakarrik** itzalita dagoela. Hura piztuta, pantaila ez da eskaintzen bikoizteko.
+- **Jaso**, goian, aktibatuta dagoela. **Pantailaren izena** atalean dago ordenagailuan aukeratuko duzuna.
+- **Nondik** atalean **Windows** piztuta dagoela.
 
 ## Konektatu
 
@@ -21,7 +20,7 @@ Ordenagailua pantailan ikusten da orain, soinuarekin.
 > [!TIP]
 > Ordenagailuak Wi-Fia behar du, kable bidez konektatuta egon arren: Windows-ek Wi-Fi bidez bilatzen ditu pantailak.
 
-Proiektatu aplikazioan **Etxeko edonork** aukeratu bazenuen, pantailak ez du ezer galdetzen: zuzenean sartzen da.
+Proiektatu aplikazioan **Etxeko edonork** aukeratu bazenuen, pantailak ez du ezer galdetzen, kasu batean izan ezik: lehen aldian, ordenagailua harekin zuzenean konektatzen bada, saretik pasatu gabe.
 
 ## Proiektatzeari utzi
 
@@ -37,7 +36,7 @@ Horretarako, **Argazkiak, bideoak eta musika** piztuta egon behar du **Nondik** 
 ## Pantaila agertzen ez bada
 
 - Egiaztatu ordenagailua eta pantaila sare berean daudela. Bideratzailearen gonbidatuentzako sareek ez dute normalean uzten gailuek elkar ikustea.
-- Berrikusi [Hasi aurretik](#hasi-aurretik) atalekoa.
+- Ireki **Proiektatu** pantailan eta bilatu berriro ordenagailutik: irekitzean, pantaila 10 minutuz ikusgai geratzen da. Berrikusi [Hasi aurretik](#hasi-aurretik) atalekoa ere.
 - Windows-ek ordenagailuak ezin duela proiektatu esaten badu, haren Wi-Fiak ez du onartzen. Argazki eta bideo solteak, ordea, badabiltza.
 
 > [!WARNING]

@@ -4,16 +4,15 @@ A pantalla pode facer de altofalante para o iPhone, o iPad e o Mac: soa o que po
 
 ## Unha vez, desde a app que soa
 
-Na app de música, de podcasts ou de vídeo, toca o botón de saída de audio e escolle a túa pantalla. No Mac tamén vale **Sonido**, no **Centro de control**.
+Na app de música, de podcasts ou de vídeo, toca o botón de saída de audio e escolle a túa pantalla. Para que apareza, acende antes **Recibir** en Proxectar. A primeira vez, a pantalla amosa un código ou pídeche permiso. No Mac tamén vale **Sonido**, no **Centro de control**.
 
-Mentres soa, a pantalla segue ao seu: non se ocupa con nada.
+## Mentres soa
 
-## Sempre, coa opción «Só son»
+Mentres usas a pantalla, a música non a ocupa. Se pasan 3 minutos sen tocala, ou se está Ambiente, aparece a pantalla completa o que soa. Con Cupertino sae antes: aos 30 segundos sen tocar o inicio. Para velo cando queiras, toca o aviso «Proxectando desde…»: aparece «Só son», co aparello que soa. A canción, a pausa e o volume cámbianse nese aparello e, se o permite, tamén aí, cos seus botóns.
 
-Se só vas usar a pantalla como altofalante, activa **Só son** na app **Proxectar**. Entón:
+![Proxectar: quen pode enviar, desde onde, o nome da pantalla e a imaxe e o son](../imagenes/capturas/gl/proyectar.webp)
 
-- O iPhone, o iPad e o Mac só a ven como un altofalante: desde eles xa non se duplica a imaxe.
-- Windows e Android xa non a ven: só serven para duplicar a imaxe.
+A pantalla escolle soa: se o iPhone ou o Mac mandan imaxe, amósaa; se só mandan son, soa sen tapar o que esteas a usar. Non hai que cambiar nada en Proxectar.
 
 ## O volume
 

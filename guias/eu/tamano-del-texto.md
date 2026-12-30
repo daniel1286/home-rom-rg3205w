@@ -6,15 +6,23 @@ Home-ren aplikazio guztietako letra handitu egin daiteke, hurbildu gabe irakurtz
 
 | Tamaina | Nolakoa den |
 | --- | --- |
-| Normala | Berez datorren bezala |
-| Handia | Pixka bat handiagoa, hurbildu gabe irakurtzeko |
-| Oso handia | Home-ren pantailetan sartzen den handiena |
+| Txikia | Txikiagoa, pantailan gehiago sar dadin |
+| Arrunta | Berez datorren bezala |
+| Handia | Home-ren pantailetan sartzen den handiena |
 
-Laguntza, Eguneratzeak, Proiektatu, Pantaila-babeslea, Monitor eta laguntzailea aplikazioetarako balio du. Pantaila-babesleko ordu handia eta Proiektatu aplikazioko kodeak ez dira handitzen: urrutitik ere ondo irakurtzen dira.
+![Proiektatu, testua Handia tamainan duela](../imagenes/capturas/eu/tamano-muy-grande.webp)
+
+Home-ren aplikazio guztietarako balio du: hasiera, Laguntza, Eguneratzeak, Proiektatu, Ambientea, Ahotsa, Web panela, Monitor eta laguntzailea. Hasierako eta Ambienteko ordu handia eta Proiektatu aplikazioko kodeak ez dira handitzen: urrutitik ere ondo irakurtzen dira.
 
 ## Nola aldatu
 
 1. Ireki **Ezarpenak → Pantaila → Letra-tamaina**.
 2. Mugitu barra. Adibideko testua berehala aldatzen da.
 
-Home-ren aplikazioak **Oso handia** tamainaraino handitzen dira. Tamaina handiagoa aukeratzen baduzu, haietan **Oso handia** tamainan geratzen da, dena sar dadin; gainerako aplikazioek beren erara egokitzen dute.
+**Konfiguratu Home** aukeran ere aldatzen da, **Letra** atalean, eta [Web panelean](panel-web.md), **Pantaila → Letra** atalean.
+
+Home-ren aplikazioak **Handia** tamainaraino handitzen dira. Tamaina handiagoa aukeratzen baduzu, haietan **Handia** tamainan geratzen da, dena sar dadin; gainerako aplikazioek beren erara egokitzen dute.
+
+## Ezarpenak eta gainerako aplikazioak, handiago
+
+Txiki geratzen zaizuna Ezarpenak, teklatua edo instalatzen dituzun aplikazioak badira, aldatu **Konfiguratu Home → Letra** aukeran, **Aukera gehiago** atalean. Aplikazio horietako dena handitzen du, ez letra bakarrik. Home-ren pantailak ez dira aldatzen: pantaila honen neurrira eginda daude jada.

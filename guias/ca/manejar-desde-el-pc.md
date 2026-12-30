@@ -1,6 +1,6 @@
 # Controlar la pantalla des del PC
 
-Amb droidVNC-NG veus la pantalla a l'ordinador i la controles amb el ratolí i el teclat, com si la toquessis. S'instal·la si marques **Controlar la pantalla des del PC** a l'assistent.
+Amb droidVNC-NG veus la pantalla a l'ordinador i la controles amb el ratolí i el teclat, com si la toquessis. S'instal·la si encens **Gestionar la pantalla des de l’ordinador** a l'assistent, a **Extres → Més opcions → Més apps**.
 
 ## Posar-hi contrasenya
 

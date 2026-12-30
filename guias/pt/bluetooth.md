@@ -1,6 +1,6 @@
 # Coluna ou auscultadores Bluetooth
 
-O ecrã pode tocar através de uma coluna ou de uns auscultadores Bluetooth, e também funciona com teclados e comandos.
+O ecrã pode tocar através de uma coluna ou de uns auscultadores Bluetooth, e também funciona com teclados e comandos. Ou ao contrário: servir de coluna para o teu telemóvel.
 
 ## Emparelhar
 
@@ -24,7 +24,17 @@ Em **Definições → Dispositivos ligados**:
 | Colunas e auscultadores | Toca tudo o que sai do ecrã, em estéreo, e vê-se a bateria |
 | Botões da coluna | Pausa, seguinte e volume |
 | Teclados e ratos | Como em qualquer tablet |
-| Chamadas | Não passam por Bluetooth: uns auscultadores com microfone só servem para ouvir |
+| Chamadas | As do telemóvel ligado atendem-se no ecrã. Não passam para uns auscultadores, que só servem para ouvir. Com dois telemóveis ligados, atender aqui a chamada de um pode cortar ou pôr em espera a do outro |
+
+## Coluna para o teu telemóvel
+
+Com **Coluna para o teu telemóvel**, o ecrã recebe por Bluetooth a música do telemóvel e toca-a pelas suas colunas. Liga-se no assistente, em **Extras**, ou depois em **Configurar o Home → Extras** ou no [Painel web](panel-web.md).
+
+1. Em **Configurar o Home → Extras** ou no Painel web, toca em **Tornar visível 2 minutos**, ou abre **Definições → Dispositivos ligados → Sincronizar novo dispositivo** no ecrã.
+2. No telemóvel, procura o ecrã no Bluetooth e escolhe-o. A confirmação aparece no ecrã.
+3. Põe música no telemóvel: toca aqui.
+
+É uma coisa ou outra: enquanto recebe do telemóvel, o ecrã não envia o seu som para uma coluna nem para uns auscultadores Bluetooth. Um vídeo do telemóvel vai ver-se um pouco dessincronizado, porque o som por Bluetooth chega com um pequeno atraso.
 
 ## Se se desligar
 

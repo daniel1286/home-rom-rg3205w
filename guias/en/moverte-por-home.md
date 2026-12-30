@@ -1,6 +1,6 @@
 # Getting around Home
 
-You use Home with gestures, like today's phones: there are no buttons at the bottom, just a small bar. If you'd rather have the classic three buttons, you can switch in a moment.
+Home comes with the classic three buttons at the bottom. If you'd rather use gestures, like today's phones, with just a small bar, you can switch in a moment. What's specific to Home's home screen, with its themes, is in [The Home screen](inicio-de-home.md).
 
 ## With gestures
 
@@ -11,11 +11,13 @@ You use Home with gestures, like today's phones: there are no buttons at the bot
 | See recent apps | Swipe up from the bar, stop halfway up the screen and hold for a moment |
 | Switch to the previous app | Swipe left or right along the bar |
 
+![The Home start screen, with the gesture bar at the bottom](../imagenes/capturas/en/inicio.webp)
+
 In full-screen apps the bar hides. Swipe up from the bottom edge to bring it back and repeat the gesture.
 
 ## With buttons
 
-Three buttons show at the bottom, always visible:
+In apps, three buttons show at the bottom:
 
 | Button | What it does |
 | --- | --- |
@@ -34,5 +36,9 @@ It changes right away, without restarting.
 ## Notifications and Quick Settings
 
 - Swipe down from the very top to see your notifications.
-- Swipe down again to open Quick Settings: Wi-Fi, Bluetooth, brightness and more.
+- Swipe down again to open Quick Settings: Internet, Bluetooth, microphone, Do Not Disturb and Cast in the first row, and below them **Screen mode**, **Fireplace** and more.
 - To close them, swipe up or go back.
+
+![On the start screen, the Home menu comes down from the top: Wi-Fi, Bluetooth, microphone, Do not disturb and more](../imagenes/capturas/en/menu-de-arriba.webp)
+
+In launcher mode, while the home screen is showing, that gesture opens Home's top menu (or, with Cupertino, the control centre), which has the same things. In other apps, the top bar works as usual.

@@ -1,6 +1,6 @@
 # Altofalante ou auriculares Bluetooth
 
-A pantalla pode soar por un altofalante ou uns auriculares Bluetooth, e tamén funcionan teclados e mandos.
+A pantalla pode soar por un altofalante ou uns auriculares Bluetooth, e tamén funcionan teclados e mandos. Ou ao revés: facer de altofalante para o teu móbil.
 
 ## Emparellar
 
@@ -24,7 +24,17 @@ En **Configuración → Dispositivos conectados**:
 | Altofalantes e auriculares | Soa todo o da pantalla, en estéreo, e vese a súa batería |
 | Mandos do altofalante | Pausa, seguinte e volume |
 | Teclados e ratos | Coma en calquera tableta |
-| Chamadas | Non van por Bluetooth: un auricular con micrófono só soa |
+| Chamadas | As do móbil conectado contéstanse na pantalla. A un auricular non pasan: só soa. Con dous móbiles conectados, contestar aquí a chamada dun pode cortar ou deixar en espera a do outro |
+
+## Altofalante para o teu móbil
+
+Con **Altofalante para o teu móbil**, a pantalla recibe por Bluetooth a música do móbil e sácaa polos seus altofalantes. Acéndese no asistente, en **Extras**, ou despois en **Configurar Home → Extras** ou no [Panel web](panel-web.md).
+
+1. En **Configurar Home → Extras** ou no Panel web, toca **Facer visible 2 minutos**, ou abre **Configuración → Dispositivos conectados → Vincular dispositivo novo** na pantalla.
+2. No móbil, busca a pantalla no seu Bluetooth e escóllea. A confirmación aparece na pantalla.
+3. Pon música no móbil: soa aquí.
+
+É unha cousa ou a outra: mentres recibe do móbil, a pantalla non envía o seu son a un altofalante nin a uns auriculares Bluetooth. Un vídeo do móbil verase algo desacompasado, porque o son por Bluetooth chega cun pequeno atraso.
 
 ## Se se desconecta
 

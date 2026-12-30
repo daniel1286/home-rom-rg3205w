@@ -9,9 +9,9 @@ ADBri esker, pantaila ordenagailu batetik kudea dezakezu aginduen bidez: aplikaz
 
 ### Laguntzailean
 
-**Aukera aurreratuak → Arazketa (ADB)** atalean. USB bidez eta Wi-Fi bidez aktibatuta geratzen da, eta zure sarea hari gabeko arazketarako onartuta geratzen da.
+**Gehigarriak** atalean, ireki **Aukera gehiago** eta, **Adituentzat** atalean, **Arazketa (ADB)**. Aktibatu **USB bidezko arazketa** eta, kablerik gabe nahi baduzu, **Sare bidezko arazketa**. Azpian konektatzeko helbidea agertzen da, beti 5555 atakarekin. Itzalita dator. Gero, era berean aldatzen da **Konfiguratu Home** aukeran, **Gehigarriak** lerroan.
 
-### Gero, Ezarpenetatik
+### Ezarpenetatik
 
 1. **Ezarpenak → Gailuari buruz** atalean, sakatu zazpi aldiz **Konpilazio-zenbakia**. **Garatzaileentzako aukerak** agertzen dira.
 2. Sartu **Ezarpenak → Sistema → Garatzaileentzako aukerak** atalean.
@@ -19,18 +19,15 @@ ADBri esker, pantaila ordenagailu batetik kudea dezakezu aginduen bidez: aplikaz
 
 Ordenagailu bat lehen aldiz konektatzen denean, pantailak baimena ematen diozun galdetzen du.
 
-## Wi-Fi bidez
+## Sare bidez
 
-1. **Garatzaileentzako aukerak** atalean, sartu **Hari gabeko arazketa** aukeran.
-2. Sakatu **Parekatu gailua parekatze-kodearekin**.
-3. Ordenagailuan, idatzi pantailan agertzen diren helbidea, ataka eta kodea:
+Laguntzailean **Sare bidezko arazketa** piztuta badago, pantailak beti entzuten du 5555 atakan, eta horrela jarraitzen du berrabiarazi ondoren ere. Ordenagailuan:
 
-| Urratsa | Agindua |
-| --- | --- |
-| Parekatu, lehen aldian bakarrik | `adb pair <IP>:<parekatze-ataka> <kodea>` |
-| Konektatu | `adb connect <IP>:<ataka>` |
+`adb connect <pantailaren IPa>:5555`
 
-Konektatzeko ataka aktibatzen den bakoitzean aldatzen da: begiratu **Hari gabeko arazketa** atalean.
+Lehen aldian, pantailak galdetzen dizu ordenagailu hori baimentzen duzun. IPa laguntzailean agertzen da, etengailuaren azpian.
+
+Androiden **Hari gabeko arazketa** nahiago baduzu, **Garatzaileentzako aukerak** atalean, kode batekin parekatzen da (`adb pair`), eta haren ataka aktibatzen den bakoitzean aldatzen da.
 
 ## Kable bidez
 
@@ -41,4 +38,4 @@ Home instalatzeko erabilitako kable bera behar da: Rev5 ereduan, barneko konekto
 
 ## Nola itzali
 
-**Garatzaileentzako aukerak** atalean, desaktibatu **USB bidezko arazketa** eta **Hari gabeko arazketa**.
+**Konfiguratu Home → Gehigarriak → Adituentzat → Arazketa (ADB)** atalean, itzali **Sare bidezko arazketa** eta **USB bidezko arazketa**. Androidena erabili bazenuen, desaktibatu **Hari gabeko arazketa** ere **Garatzaileentzako aukerak** atalean.

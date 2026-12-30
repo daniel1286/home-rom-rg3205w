@@ -1,27 +1,30 @@
 # Rain and aircraft
 
-While the screensaver is showing, the screen can let you know when rain is on its way or when an aircraft flies near your home. You choose both alerts in the **Screensaver** app, under **Rain and flights**.
+The screen can let you know when rain is on its way or when an aircraft flies near your home. You choose both alerts in the **Ambiente** app, under **Alerts**.
 
 ## Before you start
 
-- You need to have chosen your city: in **Screensaver → General → City**.
-- The alerts only show with the screensaver in front. If **When not in use** is set to **Keep what is on screen**, they don't show.
+- You need to have chosen your city: in **Ambiente → Home**.
+- The alert fills the whole screen, with Ambiente in front and, with Home or Cupertino, over the home screen too. Tap it to close it.
+- At night and in Do Not Disturb they don't appear by themselves.
 
 ## Rain alert
 
-When the radar sees rain near your home, a map comes up showing the rain, where it's heading and how far away it is. It alerts you once per spell of rain.
+When the radar sees rain near your home, a map comes up showing the rain, how far away it is and in which direction, and whether it's getting closer or moving away. It alerts you once per spell of rain.
 
-Turn on **Rain alert** and choose how long it stays on the screen.
+![Ambiente alerts: rain, with its distance and how long it is shown](../imagenes/capturas/en/lluvia-y-aviones.webp)
+
+**Rain near home** is on by default. Choose the **Distance** and how long it is **Shown for**.
 
 ## Aircraft alert
 
 When an aircraft flies near your home, its route comes up on the map along with its details: where it's coming from, where it's going, its altitude and its speed, with a photo of the aircraft if there is one. It alerts you about one every 5 minutes at most.
 
-Turn on **Aircraft alert** and choose:
+**Aircraft near home** is on by default. Choose:
 
 - **Distance**: from 5 to 25 km around your home.
 - **Maximum altitude**: 1,500, 3,000 or 6,000 meters, or **No limit**. Low-flying aircraft are the ones you see and hear.
-- How long it stays on the screen: from 30 seconds to 5 minutes.
+- **Shown for**: from 30 seconds to 5 minutes.
 
 ## Where the data comes from
 

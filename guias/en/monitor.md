@@ -1,6 +1,6 @@
 # Monitor
 
-Monitor shows you live how the screen is doing inside: the processor, memory, temperatures, network and versions. It's optional: you tick it in the setup wizard and you can uninstall it.
+Monitor shows you live how the screen is doing inside: the processor, memory, temperatures, network and versions. It's optional: you turn it on in the setup wizard and you can remove it.
 
 ## What it shows
 
@@ -8,10 +8,12 @@ Monitor shows you live how the screen is doing inside: the processor, memory, te
 | --- | --- |
 | Overview | Whether something is wrong or everything is fine, and a tile for each thing. Each tile takes you to its section |
 | Performance | Processor usage over the last minute, each core, graphics and temperatures |
-| Memory | Memory in use, the apps using the most, and storage space |
+| Memory | Memory in use, compressed memory, the apps using the most, and storage space |
 | Network | Wi-Fi, signal, speed, addresses and traffic |
-| Device | The parts: processor, graphics, display, sound and connectivity |
+| Device | The parts: processor, graphics, memory, storage, display, video, connectivity and sound |
 | System | The Home and Android versions, uptime, and Home's apps and services |
+
+![Monitor, under Overview: processor, temperature, memory and network at a glance](../imagenes/capturas/en/monitor.webp)
 
 It only reads while you have it in front of you: when it's closed, it uses nothing.
 
@@ -27,4 +29,4 @@ In **Overview**, tap **Create report**. It copies a summary of how the screen is
 
 ## If you don't have it
 
-On a new installation, you tick it in **What to install**. If you updated from an earlier version, it's offered in “What's new” for version 2.1. If you didn't tick it, or you removed it, add it from **Updates → Home apps → Optional**.
+On a new installation, you turn it on in the setup wizard, under **Extras → More options → More apps**. If you updated from an earlier version, it's offered in “What's new”. If you didn't tick it, or you removed it, add it from **Updates → My Home apps → Removed**.

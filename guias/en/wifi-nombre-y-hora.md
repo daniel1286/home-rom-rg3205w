@@ -18,7 +18,7 @@ To set a static IP or change the MAC address, see [Static IP, MAC and certificat
 1. Open **Settings → About device → Device name**.
 2. Type the new one and tap **OK**.
 
-It's the name the screen shows up with over Bluetooth and when casting, unless you gave it a different one in Cast.
+You can also change it in **Set up Home → Wi-Fi and name**, under **Screen name**. It's the name the screen shows up with over Bluetooth and when casting, unless you gave it a different one in Cast.
 
 ## The time
 
@@ -28,4 +28,4 @@ The screen has no clock battery: it gets the time from the Internet. In **Settin
 - **Time zone**: yours. If you choose it by hand, it still switches to summer time by itself.
 - **Use 24-hour format**: on or off, as you prefer.
 
-The screensaver's time format is chosen in its app, under **Screen → Time**.
+With the Android home screen, Ambiente's time format is chosen in its app, under **Screen → Time**. With Home and Cupertino, it uses the one set here.

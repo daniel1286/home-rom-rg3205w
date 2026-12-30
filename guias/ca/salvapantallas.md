@@ -1,48 +1,60 @@
-# L'estalvi de pantalla
+# Ambiente
 
-Quan ningú no fa servir la pantalla, l'estalvi de pantalla mostra l'hora, el temps i un fons que canvia amb el dia. Quan la toques, torna el que hi havia. Tot es tria a l'app **Estalvi de pantalla**.
+Quan ningú no fa servir la pantalla, Ambiente mostra l'hora, el temps i un fons que canvia amb el dia. Quan la toques, torna el que hi havia. Tot es tria a l'app **Ambiente**.
+
+Amb Home o Cupertino, l'inici té la seva pròpia pantalla de repòs. Ambiente surt sobre les altres apps i, si actives **També sobre l'inici**, també allà. Ho tens a [L'inici de Home](inicio-de-home.md).
 
 ## Quan surt
 
-A **Inici**, a **En deixar d'usar-la**, tria:
+A **Quan surt**, tria:
 
-- **Surt l'estalvi de pantalla**: surt quan passa l'estona que triïs sense tocar-la: 1, 2, 5, 10 o 30 minuts. La pantalla ja no s'apaga: en lloc d'apagar-se, surt l'estalvi de pantalla.
-- **Es queda el que hi hagi**: es queda al davant el que tinguis obert, el tauler o qualsevol app. És el que ve de sèrie.
+- **Ambiente surt després de**: 1, 2, 5, 10 o 30 minuts sense tocar la pantalla. Amb **Mai** es queda al davant el que tinguis obert, el tauler o qualsevol app.
+- **També sobre l'inici**, amb Home o Cupertino.
+- **Atenua després de** i **Brillantor atenuada**: quan baixa la brillantor i fins on.
 
-El despertador sona en tots dos casos. La pluja, els avions i el butlletí de notícies només surten amb l'estalvi de pantalla.
+El despertador sona sempre, surti o no Ambiente.
 
 ## La teva ciutat
 
-La pantalla no sap on és, així que li ho has de dir. A **Inici**, toca **Ciutat**, cerca la teva ciutat o el teu poble i tria'l. D'aquí surten el temps, l'hora del sol, la pluja i els avions.
+La pantalla no sap on és, així que li ho has de dir. A **Inici**, a sota, toca el botó de la ciutat, cerca la teva ciutat o el teu poble i tria'l. D'aquí surten el temps, l'hora del sol, la pluja i els avions.
+
+![Ambiente, a Inici: com es veu, quan surt i la teva ciutat](../imagenes/capturas/ca/salvapantallas-inicio.webp)
 
 ## Com es veu
 
-A **Pantalla**:
+A **Pantalla** (amb Cupertino no surt: en repòs mostra la seva esfera):
 
-- **Disseny de la pantalla**: com es veuen l'hora i el temps. Toca'n un per provar-lo.
+- **Disseny de la pantalla**, amb Android: com es veuen l'hora i el temps. Toca'n un per provar-lo.
+- **Inici de Home**, amb el tema Home: quines peces acompanyen l'hora.
 - **Faldó**: una banda a sota amb el temps, els titulars i els avisos.
-- **Mida**: l'hora, el temps i el faldó en **Normal**, **Gran** o **Molt gran**, per veure'ls de més lluny.
-- **Hora**: la del sistema, en 24 hores o en 12, i si porta **Segons**.
+- **Mida**, amb Android: l'hora, el temps i el faldó en **Normal**, **Gran** o **Molt gran**, per veure'ls de més lluny.
+- **Hora**, amb Android: la del sistema, en 24 hores o en 12, i si porta **Segons**.
 
 ## Fons
 
-A **Fons**:
+A **Fons** (amb Cupertino, es veuen a l'esfera **Fotos**):
 
-- **Automàtic** (ve així): el fons canvia sol segons la festa, el temps i l'hora. Si en tries un a mà, es queda una hora i després torna a l'automàtic.
+- **Automàtic** (ve així): el fons canvia sol amb la festa, el temps i l'hora.
+- **Un de fix**: toca'n un de la galeria i es queda fins que el canviïs.
 - **Llar de foc**: un foc de fons fins que l'apaguis.
-- **Paquet de fons**: fotos i vídeos lliures per a cada fons. Toca **Baixar**; es baixa un sol cop. Sense el paquet, surt la foto de sèrie.
-- **Festes i aniversaris**: les dates de cada festa i els teus aniversaris. Els aniversaris amb nom surten al faldó aquell dia.
+- **Vídeo** o **Foto**: el vídeo gasta més.
+- **Paquet de fons**: fotos i vídeos lliures per a cada fons. Es baixa sol, un cop, quan hi ha Internet; si no, toca **Baixar**. Sense el paquet, surt la foto de sèrie.
+- **Festes i aniversaris**: Sant Valentí, Carnaval, Pasqua, Sant Joan, Halloween, Nadal, Any Nou i Reis ja venen posades; Carnaval i Pasqua es posen soles en la data de cada any. A **Editar festes** encens o apagues cadascuna, tries si va en **Vídeo** o en **Foto** i, en tocar-la, li canvies el nom i les dates. **Afegir aniversari** i **Afegir una altra festa** són per a les teves. Aquell dia surten el fons de la festa, el faldó amb el seu color i la seva felicitació, una garlanda a dalt i una capa animada. Si tries a mà el fons d’una festa, es veu qualsevol dia, sense la felicitació.
+
+![Els fons d'Ambiente, a Fons](../imagenes/capturas/ca/salvapantallas-fondo.webp)
 
 ## De nit
 
 A **Nit i brillantor**:
 
-- **Mode nit**: targetes fosques, la foto gairebé apagada i menys brillantor. Pot anar **Amb el sol**, **Per hores** o **Mai**.
-- **Brillantor de dia** i **Brillantor de nit**. Amb el sol, la brillantor puja i baixa a poc a poc a l'alba i al capvespre.
+- **És de nit**: targetes fosques, la foto gairebé apagada i menys brillantor. Pot anar **Amb el sol**, **Per hores** o **Mai**.
+- **Brillantor**: **Amb el sol**, puja i baixa a poc a poc a l'alba i al capvespre, també a les altres apps. Si la canvies tu, es queda així fins a l'alba o el capvespre següent. **Fix**, una de dia i una altra de nit.
+
+![Nit i brillantor: quan és de nit i quanta brillantor té la pantalla de dia i de nit](../imagenes/capturas/ca/salvapantallas-noche.webp)
 
 ## Amb el tauler de Home Assistant
 
-Si fas servir Fully Kiosk, apaga-hi l'opció per mantenir la pantalla encesa (**Keep Screen On**). Si no, l'estalvi de pantalla no sortirà mai. Tampoc no convé fer servir alhora l'estalvi de pantalla de Fully.
+Si fas servir Fully Kiosk, apaga-hi l'opció per mantenir la pantalla encesa (**Keep Screen On**). Si no, Ambiente no sortirà mai. Tampoc no convé fer servir alhora l'estalvi de pantalla de Fully.
 
 ## Continua llegint
 

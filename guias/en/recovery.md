@@ -20,4 +20,4 @@ The recovery is a small separate system that starts instead of Home to install u
 
 ## If it stays in the recovery
 
-If the recovery reports an error while installing, tap **Reiniciar → Sistema**. At startup, Updates tells you what happened: see [If an update won't install](si-no-se-instala.md). If the screen no longer starts, [reinstall Home](volver-a-instalar.md).
+If the recovery reports an error while installing, tap **Reiniciar sistema**. At startup, Updates tells you what happened: see [If an update won't install](si-no-se-instala.md). If the screen no longer starts, [reinstall Home](volver-a-instalar.md).

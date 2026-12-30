@@ -1,14 +1,13 @@
 # Projectar des de Windows
 
-Per veure a la pantalla el que tens a l'ordinador, amb el so. Necessites un ordinador amb Windows 10 o 11 i Wi-Fi, a la mateixa xarxa que la pantalla.
+Per veure a la pantalla el que tens a l'ordinador, amb el so. Necessites un ordinador amb Windows 10 o 11 i Wi-Fi. Millor si és a la mateixa xarxa que la pantalla; si no, s'hi connecta directament.
 
 ## Abans de començar
 
 A la pantalla, obre l'app **Projectar** i comprova:
 
-- Que **Projectar** està activat. A dalt hi diu «A punt per rebre com a» i el nom de la teva pantalla.
-- Que a **Des d'on** hi ha encès **Windows i Android**.
-- Que **Només so** està apagat. Si està encès, la pantalla no s'ofereix per duplicar.
+- Que **Rebre**, a dalt, està activat. A **Nom de la pantalla** hi ha el que triaràs a l'ordinador.
+- Que a **Des d'on** hi ha encès **Windows**.
 
 ## Connectar
 
@@ -21,7 +20,7 @@ Ja es veu l'ordinador a la pantalla, amb el so.
 > [!TIP]
 > L'ordinador necessita Wi-Fi encara que estigui connectat per cable: Windows busca les pantalles per Wi-Fi.
 
-Si a Projectar vas triar **Qualsevol de casa**, la pantalla no pregunta res: entra directament.
+Si a Projectar vas triar **Qualsevol de casa**, la pantalla no pregunta res. Només ho fa la primera vegada si l'ordinador s'hi connecta directament, sense passar per la xarxa.
 
 ## Deixar de projectar
 
@@ -37,7 +36,7 @@ Per a això ha d'estar encès **Fotos, vídeos i música** a **Des d'on**. Ho te
 ## Si no surt la pantalla
 
 - Comprova que l'ordinador i la pantalla són a la mateixa xarxa. Les xarxes de convidats del router no solen deixar que els aparells es vegin entre ells.
-- Repassa l'apartat [Abans de començar](#abans-de-començar).
+- Obre **Projectar** a la pantalla i torna a cercar des de l'ordinador: quan l'obres, la pantalla es deixa veure durant 10 minuts. Repassa també l'apartat [Abans de començar](#abans-de-començar).
 - Si Windows diu que l'ordinador no pot projectar, és la seva Wi-Fi la que no ho admet. Les fotos i els vídeos solts sí que funcionen.
 
 > [!WARNING]

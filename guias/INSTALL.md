@@ -24,7 +24,7 @@ This guide explains how to install Home on an Askey RG3205W from a Windows PC. I
 6. [Installing Home](#6-installing-home)
 7. [First boot](#7-first-boot)
 8. [Setup wizard](#8-setup-wizard)
-   - [Getting around: gestures](#getting-around-gestures)
+   - [Getting around](#getting-around)
 9. [Updates, ADB and root](#9-updates-adb-and-root)
 10. [If something goes wrong](#10-if-something-goes-wrong)
 11. [Backup and rescue over EDL](#11-backup-and-rescue-over-edl)
@@ -162,26 +162,29 @@ Windows needs the **Google USB Driver** to talk to the device in fastboot mode. 
 
 ## 4. Getting into fastboot mode
 
-Fastboot mode is what lets you install the system. With Movistar's software you get there from its recovery menu, which **doesn't show up on its own**: you need two button combinations in a row.
+Fastboot mode is what lets you install the system. With the factory software you get there from its recovery menu, which **doesn't show up on its own**: you need two button combinations. These are **two steps in a row, not two alternatives**: step A takes you to a black screen and, from that screen, step B opens the menu.
 
 > [!IMPORTANT]
 > Connect the USB cable to the PC **after** getting into fastboot. If the device boots with the PC's USB connected, it may get stuck in charging mode.
 
-**First combination: getting into recovery**
+**Step A: get to the black screen**
 
 <p align="center">
-  <img src="../img/guia/en/botones.svg" width="860" alt="Unplug, hold all three buttons and plug it in, wait for the blue Movistar logo and let go when the screen goes dark but lit">
+  <img src="../img/guia/en/botones.svg" width="860" alt="Unplug, hold all three buttons and plug it in, wait for the factory logo on blue and let go when the screen goes dark but lit">
 </p>
 
 1. Unplug the device so it's switched off.
 2. Hold down **Vol +** and **Vol −** (on top) and **Power** (the white button on the back, next to the power socket), and keep holding them while you plug it back in.
-3. The blue screen with the white Movistar logo shows up. **Don't let go yet.**
+3. The blue screen with the white factory logo shows up. **Don't let go yet.**
 4. When the logo disappears and the screen goes dark (but still slightly lit), **let go of all three buttons right away**.
 
-**Second combination: opening the menu and choosing fastboot**
+> [!NOTE]
+> The black screen is what you should see: nothing has failed. Don't unplug anything and go on to step B.
+
+**Step B: from that black screen, open the menu**
 
 <p align="center">
-  <img src="../img/guia/en/menu_recovery.svg" width="860" alt="Movistar's recovery menu with Reboot to bootloader selected">
+  <img src="../img/guia/en/menu_recovery.svg" width="860" alt="The factory recovery menu with Reboot to bootloader selected">
 </p>
 
 5. With the screen dark, hold **Power** and press **Vol +** once: the menu shows up.
@@ -191,10 +194,10 @@ Fastboot mode is what lets you install the system. With Movistar's software you 
 > [!TIP]
 > If the menu doesn't show up, start again from point 1: the usual cause is letting go of the buttons too early or too late. If you can't press them properly with the case on, you can press them directly with the back cover off.
 
-**If you already have Home installed** (for example, to reinstall), it's easier: from Home's recovery (TWRP), **Reboot → Bootloader** gets you into fastboot. With ADB enabled this works too:
+**If you already have Home installed** (for example, to reinstall), it's easier: from Home's recovery (TWRP), **Reboot → Bootloader** gets you into fastboot. You reach the recovery with ADB enabled:
 
 ```powershell
-.\platform-tools\adb.exe reboot bootloader
+.\platform-tools\adb.exe reboot recovery
 ```
 
 ## 5. Unlocking the bootloader
@@ -278,118 +281,65 @@ The Home splash screen shows up, then the boot animation. The first time takes s
 
 ## 8. Setup wizard
 
-Once it finishes booting, the setup wizard opens. Every step has **Back** at the bottom left and **Next** at the bottom right. The screenshots are in Spanish; the wizard also comes in English, Catalan, Galician, Basque and Portuguese.
+Once it finishes booting, the setup wizard opens. It asks one question per screen, in four parts. At the top you see which one you're in and, at the bottom, **Back** and **Next**. With Wi-Fi connected, **Use the recommended settings** shows too: it takes you to the final check with everything chosen. What hardly anyone needs is folded under **More options**.
 
-> [!TIP]
-> You can try the wizard in your browser before installing anything: [open the demo](https://daniel1286.github.io/home-rom-rg3205w/).
-
-**Welcome.** Pick the language: the wizard switches right away and the system is set to that language.
-
-<img src="../img/asistente/01_bienvenida.png" width="720" alt="Welcome">
-
-**Region and time.** Time zone, automatic time and 24-hour format.
-
-<img src="../img/asistente/02_region.png" width="720" alt="Region and time">
-
-**Wi-Fi.** Nearby networks show up with their signal; secured ones have a padlock. Pick yours, type the password and tap **Connect**. You can skip this step and connect later from Settings, but without a connection Fully Kiosk can't be installed and the time can't be set automatically.
-
-**Name.** How the device will show up on your network and over Bluetooth.
-
-<img src="../img/asistente/04_nombre.png" width="720" alt="Name">
-
-**What to install.** Only what you tick gets installed.
-
-<img src="../img/asistente/05_apps.png" width="720" alt="What to install">
-
-| Option | What it does |
+| Part | What it asks |
 | --- | --- |
-| Home Assistant panel | Downloads Fully Kiosk from its official website and sets it as the home screen with your dashboard |
-| Home speaker | Installs Snapcast so it plays in sync with the rest of your speakers |
-| Control the screen from your PC | Installs droidVNC-NG; the password is set in the app itself |
-| F-Droid | Free software app store (ticked by default) |
-| Aurora Store | Google Play apps without a Google account (ticked by default) |
+| The basics | Language, Wi-Fi and text size. With Wi-Fi connected, it also checks for a new version of Home |
+| Your screen | How you want to see it (**Android**, **Home** or **Cupertino**), light or dark, and what shows when nobody is using it |
+| Voice | Whether you want to talk to it and who answers: Home, Home Assistant or another voice app |
+| Extras | What is added only if you turn it on: Cast, the Bluetooth speaker for your phone, the Web panel, Google apps with microG and, under **More options**, Arcade, Monitor, the Home Assistant dashboard, the app stores and what is for experts |
 
-The **Home Assistant** and **Home speaker** steps only show up if you ticked them. The wizard looks for the server on your network; if it can't find it, you can type the address yourself (for example, `homeassistant.local:8123`).
+<img src="imagenes/capturas/en/modo-de-pantalla.webp" width="720" alt="The three ways to use the screen: Android, Home and Cupertino">
 
-<table>
-  <tr>
-    <td><img src="../img/asistente/06_home_assistant.png" alt="Home Assistant"></td>
-    <td><img src="../img/asistente/07_altavoz.png" alt="Home speaker"></td>
-  </tr>
-</table>
+At the end you go over the microphone, the camera and **Help improve Home**: it's anonymous, on by default, and you can turn it off right there. In **All set to start**, tap the row you want to change and then **Start using it**.
 
-**Display.** Brightness (you see the change live) and screen timeout. For a dashboard or a clock, choose **Never**.
+The screen tells you what it's doing. If something doesn't work, it shows it and the rest stays in place. Everything can be changed later in **Set up Home**. The [First steps](en/primeros-pasos.md) guide explains each question.
 
-<img src="../img/asistente/08_pantalla.png" width="720" alt="Display">
+### Getting around
 
-**Privacy.** Turn the microphone and camera on or off.
+Home comes with Android's three buttons at the bottom: Back, Home and Recents. If you prefer gestures, with just a small bar, you can switch in a moment, without rebooting:
 
-<img src="../img/asistente/09_privacidad.png" width="720" alt="Privacy">
-
-**Advanced options.** Static IP, MAC address, your own certificates and ADB debugging. If you don't need them, tap **Continue**.
-
-<img src="../img/asistente/10_avanzado_adb.png" width="720" alt="Advanced options">
-
-> [!WARNING]
-> With ADB debugging on, any computer on your network can control the device. Only turn it on when you need it.
-
-**Summary.** Go over the settings; tap any line to change it. Tap **Apply** to finish.
-
-<img src="../img/asistente/11_resumen.png" width="720" alt="Summary">
-
-The wizard shows the result of everything it does. If you changed the MAC or added certificates, it reboots once to apply them.
-
-### Getting around: gestures
-
-Home comes with Android's gesture navigation, so there are no Back, Home and Recents buttons at the bottom: there's a small bar instead, and you do those three things by swiping.
+1. Open **Settings**.
+2. Go to **System → Gestures → System navigation**. If you can't find it, tap the search icon in Settings and look for “navigation”.
+3. Choose **Gesture navigation**.
 
 <p align="center">
   <img src="../img/guia/en/gestos.svg" width="860" alt="Back by swiping from the edge, Home by swiping up and Recents by swiping up and holding">
 </p>
 
-| To | Do this |
+| With gestures, to | Do this |
 | --- | --- |
 | Go back | Swipe from the left or right edge of the screen towards the centre |
 | Go to the home screen | Swipe up from the bar at the bottom |
 | See recent apps | Swipe up from the bar, stop halfway up the screen and hold for a moment |
 | Switch to the previous app | Swipe left or right along the bar |
 
-In full-screen apps the bar hides: swipe up from the bottom edge to bring it back and repeat the gesture.
-
-**If you prefer the classic buttons**, you can switch in a moment, without rebooting:
-
-<p align="center">
-  <img src="../img/guia/en/tres_botones.svg" width="860" alt="From gesture navigation to 3-button navigation">
-</p>
-
-1. Open **Settings**.
-2. Go to **System → Gestures → System navigation**. If you can't find it, tap the search icon in Settings and look for “navigation”.
-3. Choose **3-button navigation**.
-
-To go back to gestures, choose **Gesture navigation** in the same place.
+To go back to the buttons, choose **3-button navigation** in the same place.
 
 ## 9. Updates, ADB and root
 
-**Updates.** They're installed by the **Updates** app, which also opens from **Settings → System → System updates**. It looks for new versions in this repository's releases, shows you what's new and downloads it when you want. Before installing it checks the signature, that it's newer than yours and the size. The device reboots into the recovery, installs it and comes back to Home with your apps, settings and data. It only accepts updates signed by me.
+**Updates.** They're installed by the **Updates** app, which also opens from **Settings → System → System updates**. It asks the Home server for a new version, shows you what's new and downloads it when you want. Before installing it checks the signature, that it's newer than yours and the size. The device reboots into the recovery, installs it and comes back to Home with your apps, settings and data. It only accepts updates signed by me.
 
 **ADB.** It's off by default. There are two ways to turn it on:
 
-- In the setup wizard, under **Advanced options → Debugging (ADB)**. It's turned on over USB and Wi-Fi.
-- Afterwards, from Settings: in **About device**, tap **Build number** seven times so that **Developer options** show up (under **Settings → System**). Turn on **USB debugging** there.
+- In the setup wizard or in **Set up Home**: under **Extras → More options → For experts → Debugging (ADB)**. You can choose USB and, separately, over the network.
+- In Settings: in **About device**, tap **Build number** seven times so that **Developer options** show up (under **Settings → System**). Turn on **USB debugging** or **Wireless debugging** there.
 
 The first time you connect, the device asks you on screen to authorize the PC.
 
-Over Wi-Fi it uses Android's **Wireless debugging**, in the same developer options. Open it, tap **Pair device with pairing code** and type the address, port and code shown on screen on the PC:
+With **Debugging over the network** turned on, the screen always listens on port 5555:
 
 ```powershell
-.\platform-tools\adb.exe pair <IP>:<pairing port> <code>
-.\platform-tools\adb.exe connect <IP>:<port>
+.\platform-tools\adb.exe connect <IP>:5555
 ```
+
+The IP shows under the switch. If you prefer Android's **Wireless debugging**, it's paired with a code (`adb pair`) and its port changes every time.
 
 > [!WARNING]
 > With ADB on, anyone with access to your network can try to control the device. Turn it off when you're done.
 
-**Root.** Magisk is in the boot image, but root is off by default. You turn it on in the setup wizard, under **Advanced options → Root (Magisk)**: the Magisk app gets installed and, every time an app asks for root, Magisk asks you before granting it.
+**Root.** Magisk is in the boot image, but root is off by default. You turn it on in the setup wizard, under **Extras → More options → For experts → Root (Magisk)**, or later in the same place in **Set up Home**. The Magisk app gets installed, you restart the screen once and, every time an app asks for root, Magisk asks you before granting it.
 
 **Recovery.** Home comes with TWRP in its own design. It's what installs updates, and from it you can go to fastboot with **Reboot → Bootloader**.
 
@@ -410,11 +360,11 @@ Over Wi-Fi it uses Android's **Wireless debugging**, in the same developer optio
 | "SHA256 no coincide" | The download is corrupted. Download the zip again |
 | Windows won't run the script | Run `Unblock-File .\instalar_home.ps1` and launch it with `powershell -ExecutionPolicy Bypass -File` |
 | It gets stuck in charging mode at boot | Disconnect the PC's USB and plug the device back into the power |
-| The buttons don't bring up the menu | Repeat [step 4](#4-getting-into-fastboot-mode) calmly: let go of all three buttons right when the blue logo disappears, then Power + Vol + once. With the cover off the buttons are easier to press |
+| The buttons don't bring up the menu | Repeat [step 4](#4-getting-into-fastboot-mode) calmly: let go of all three buttons right when the factory logo disappears, then Power + Vol + once. With the cover off the buttons are easier to press |
 | I can't find the J4902 or don't know how the cable goes | See the photos in [step 2](#the-cable-for-the-rev5) |
 | The boot animation lasts more than 15 minutes | Go back to fastboot and repeat [step 6](#6-installing-home) |
 | No Wi-Fi networks show up | Tap **Search again**. If it's still the same, reboot the device |
-| The Back, Home and Recents buttons don't show up | It's not a bug: Home uses gestures. How they work, and how to get the buttons back, in [Getting around](#getting-around-gestures) |
+| The Back, Home and Recents buttons don't show up | Gestures are turned on. How they work, and how to get the buttons back, in [Getting around](#getting-around) |
 | It won't boot or get into fastboot | Rescue over EDL: [section 11](#11-backup-and-rescue-over-edl) |
 
 If you still can't get it working, open an issue in [Issues](../../../issues) with your revision (Rev4 or Rev5), the step you were on and the message you see. And if everything went well, it helps me a lot if you say so in a [test report](../../../issues/new?template=informe_prueba.yml): it takes two minutes.

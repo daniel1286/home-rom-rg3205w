@@ -1,6 +1,6 @@
 # Controlar o ecrã a partir do PC
 
-Com o droidVNC-NG vês o ecrã no computador e controla-lo com o rato e o teclado, como se lhe tocasses. É instalado se marcares **Controlar o ecrã a partir do PC** no assistente.
+Com o droidVNC-NG vês o ecrã no computador e controla-lo com o rato e o teclado, como se lhe tocasses. É instalado se ligares **Controlar o ecrã a partir do computador** no assistente, em **Extras → Mais opções → Mais apps**.
 
 ## Definir a palavra-passe
 

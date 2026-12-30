@@ -1,6 +1,6 @@
 # Control the screen from your PC
 
-With droidVNC-NG you see the screen on your computer and control it with the mouse and keyboard, as if you were touching it. It gets installed if you tick **Control the screen from your PC** in the setup wizard.
+With droidVNC-NG you see the screen on your computer and control it with the mouse and keyboard, as if you were touching it. It gets installed if you turn on **Control the screen from a computer** in the setup wizard, under **Extras → More options → More apps**.
 
 ## Set a password
 

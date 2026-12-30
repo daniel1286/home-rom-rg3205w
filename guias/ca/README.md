@@ -8,6 +8,7 @@ Encara no tens Home? Comença per la [guia d'instal·lació](../INSTALAR.md).
 
 - [Coneix la teva pantalla](conoce-tu-pantalla.md)
 - [Primers passos](primeros-pasos.md)
+- [L'inici de Home](inicio-de-home.md)
 - [Moure't per Home](moverte-por-home.md)
 - [Mida del text](tamano-del-texto.md)
 - [Wi-Fi, nom i hora](wifi-nombre-y-hora.md)
@@ -25,7 +26,7 @@ Encara no tens Home? Comença per la [guia d'instal·lació](../INSTALAR.md).
 
 ## Pantalla en repòs
 
-- [L'estalvi de pantalla](salvapantallas.md)
+- [Ambiente](salvapantallas.md)
 - [Despertador](despertador.md)
 - [Pluja i avions](lluvia-y-aviones.md)
 - [Notícies i notificacions](noticias-y-notificaciones.md)
@@ -43,6 +44,7 @@ Encara no tens Home? Comença per la [guia d'instal·lació](../INSTALAR.md).
 - [Monitor](monitor.md)
 - [Panell web](panel-web.md)
 - [Veu](voz.md)
+- [Arcade](arcade.md)
 - [Treure o tornar a posar apps](quitar-o-poner-apps.md)
 
 ## Actualitzacions

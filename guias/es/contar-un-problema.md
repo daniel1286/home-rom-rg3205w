@@ -5,17 +5,19 @@ Si algo no va bien y no está en [Problemas frecuentes](problemas-frecuentes.md)
 ## Contarlo
 
 1. En **Ayuda**, toca **Contar un problema**.
-2. En **¿De qué es?**, elige la parte: sistema, pantalla, sonido, Bluetooth, Wi-Fi, Home Assistant, salvapantallas, Proyectar, actualizaciones, asistente u otra cosa.
+2. En **¿De qué es?**, elige la parte: sistema, pantalla, sonido, Bluetooth, Wi-Fi, Home Assistant, Ambiente, Proyectar, actualizaciones, asistente u otra cosa.
 3. En **Qué pasa**, escríbelo. Cuanto más concreto, mejor: qué hacías, qué esperabas y qué ha pasado.
 4. Si quieres, activa **Adjuntar el registro del sistema**. Ayuda mucho a encontrar el fallo.
 5. Pulsa **Revisar**.
+
+![Contar un problema, en Ayuda: qué pasa, de qué es y si va el registro](../imagenes/capturas/es/contar-un-problema.webp)
 
 > [!TIP]
 > Si tienes Monitor, en su **Resumen** toca **Crear informe** y pega el resumen en **Qué pasa**: dice cómo estaba la pantalla.
 
 ## Así se envía
 
-Antes de enviarlo ves exactamente lo que sale de la pantalla: de qué es, la versión de Home y lo que has escrito, y el registro entero si lo adjuntas. Antes se quitan los correos, las direcciones IP y las MAC. El registro va además sin nada que diga quién eres ni dónde está la pantalla.
+Antes de enviarlo ves exactamente lo que sale de la pantalla: de qué es, la versión de Home y lo que has escrito, y el registro entero si lo adjuntas. Antes se quitan los correos, las direcciones web, IP y MAC, los nombres de la red de casa y las claves de acceso. Solo se tapa lo que se reconoce: repasa el registro antes de enviarlo.
 
 Si está bien, pulsa **Enviar**. Te da un código, como `H-7K3Q2M`.
 
@@ -30,7 +32,7 @@ En **Mis reportes** salen los que has enviado desde esta pantalla:
 | Arreglado | Está arreglado, y pone en qué versión de Home |
 | Cerrado | No hay nada más que hacer con él |
 
-Cuando hay respuesta, sale debajo. Pulsa **Actualizar** para mirar si hay algo nuevo.
+Toca un reporte para verlo entero, como un chat. Cuando Home contesta, te llega un aviso, y puedes escribir debajo mientras no esté cerrado. Con **Actualizar** miras si hay algo nuevo.
 
 Para quitar uno, toca **Borrar**: se borra también del servidor y no se puede deshacer.
 

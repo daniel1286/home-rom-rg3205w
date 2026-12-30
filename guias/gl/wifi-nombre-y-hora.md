@@ -18,7 +18,7 @@ Para poñer unha IP fixa ou cambiar o enderezo MAC, mira [IP fixa, MAC e certifi
 1. Abre **Configuración → Acerca do dispositivo → Nome do dispositivo**.
 2. Escribe o novo e toca **Aceptar**.
 
-É o nome co que se ve a pantalla por Bluetooth e ao proxectar, agás que en Proxectar lle puxeses outro.
+Tamén se cambia en **Configurar Home → Wifi e nome**, en **Nome da pantalla**. É o nome co que se ve a pantalla por Bluetooth e ao proxectar, agás que en Proxectar lle puxeses outro.
 
 ## A hora
 
@@ -28,4 +28,4 @@ A pantalla non ten pila para o reloxo: colle a hora de Internet. En **Configurac
 - **Fuso horario**: o teu. Se o escolles a man, cambia só á hora de verán.
 - **Formato de 24 horas**: actívao ou non, como prefiras.
 
-O formato do protector de pantalla escóllese na súa app, en **Pantalla → Hora**.
+Co inicio de Android, o formato de Ambiente escóllese na súa app, en **Pantalla → Hora**. Con Home e Cupertino vale o de aquí.

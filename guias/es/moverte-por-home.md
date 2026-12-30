@@ -1,6 +1,6 @@
 # Moverte por Home
 
-Home se maneja con gestos, como los móviles de ahora: abajo no hay botones, solo una barrita. Si prefieres los tres botones de siempre, se cambia en un momento.
+Home viene con los tres botones de siempre abajo. Si prefieres los gestos, como en los móviles de ahora, con solo una barrita, se cambia en un momento. Lo propio del inicio de Home, con sus temas, lo tienes en [El inicio de Home](inicio-de-home.md).
 
 ## Con gestos
 
@@ -11,11 +11,13 @@ Home se maneja con gestos, como los móviles de ahora: abajo no hay botones, sol
 | Ver las apps recientes | Desliza hacia arriba desde la barrita, para a media pantalla y mantén el dedo un momento |
 | Volver a la app anterior | Desliza a la izquierda o a la derecha sobre la barrita |
 
+![El inicio de Home, con la barrita de los gestos abajo](../imagenes/capturas/es/inicio.webp)
+
 En las apps a pantalla completa la barrita se esconde. Desliza desde el borde de abajo para que salga y repite el gesto.
 
 ## Con botones
 
-Abajo salen tres botones, siempre a la vista:
+Abajo salen tres botones en las apps:
 
 | Botón | Qué hace |
 | --- | --- |
@@ -34,5 +36,9 @@ Cambia al momento, sin reiniciar.
 ## Notificaciones y ajustes rápidos
 
 - Desliza hacia abajo desde arriba del todo para ver las notificaciones.
-- Vuelve a deslizar hacia abajo para abrir los ajustes rápidos: Wi-Fi, Bluetooth, brillo y más.
+- Vuelve a deslizar hacia abajo para abrir los ajustes rápidos: Internet, Bluetooth, micrófono, No molestar y Proyectar en la primera fila, y debajo **Modo de pantalla**, **Chimenea** y más.
 - Para cerrarlos, desliza hacia arriba o vuelve atrás.
+
+![En el inicio, de arriba sale el menú de Home: Wi-Fi, Bluetooth, micrófono, No molestar y más](../imagenes/capturas/es/menu-de-arriba.webp)
+
+Con el modo launcher, mientras se ve el inicio, ese gesto abre el menú de arriba de Home (o, con Cupertino, el centro de control), que tiene lo mismo. En las demás apps, la barra de arriba funciona como siempre.

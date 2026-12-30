@@ -4,12 +4,12 @@ When a new version of Home comes out, the Updates app lets you know. You decide 
 
 ## When there's a new version
 
-A notification shows up: “Home … available”. Nothing is installed unless you ask.
+A notification shows up: “Home … available”. It isn't downloaded unless you ask.
 
 1. Tap the notification or open the **Updates** app. It's also in **Settings → System → System updates**.
 2. Read what's new in the version and tap **Download**. You can see how much is done and how much is left.
 3. When it finishes, the app checks that the package arrived complete, that Home signed it, that it's for this device and that it's newer than yours.
-4. Tap **Install and restart**.
+4. Tap **Install and restart**. If you don't touch anything, it installs by itself after 60 seconds. To leave it for later, tap **Postpone 1 h** or **Tonight**, which installs it at 4:00.
 
 The screen restarts into the recovery, which installs the version and shows its progress. It takes a few minutes. Then it goes back to Home by itself and the “Home has been updated” notification shows up.
 
@@ -18,13 +18,17 @@ The screen restarts into the recovery, which installs the version and shows its 
 
 ## What's new
 
-If the new version brings something to set up, “What's new” opens at startup with its steps. You can do it right then or tap **Later**: it will show up again at the next startup.
+When you start up with the new version, Updates says “All done”. Tap **Continue** and “What's new” opens: what's new, grouped by topic. **See** takes you to where it's changed, **Turn on** takes you to where you turn on what's off, **Try it** opens the app that brings it and **Install** looks for it on F-Droid. When you're done, tap **Done**.
 
-Right after updating, Updates also shows **See what's new**, so you can look at it whenever you like.
+![What's new in the version you have, in Updates](../imagenes/capturas/en/novedades.webp)
+
+To look at it again whenever you like, open **Updates** and tap **What's new in this version**.
 
 ## Check by hand
 
-In **Updates**, tap **Check now**. If you're up to date, it says “You have the latest version” and when it last checked.
+In **Updates**, tap **Check now**. If you're up to date, it says “Up to date” and when it last checked.
+
+![Updates, up to date: the version you have and the button to check](../imagenes/capturas/en/actualizaciones.webp)
 
 How often it checks by itself is chosen in [Automatic check and “Help improve Home”](busqueda-y-ayudar.md).
 

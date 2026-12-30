@@ -1,6 +1,6 @@
 # Monitor
 
-Monitor aplikazioak zuzenean erakusten du pantaila barrutik nola dabilen: prozesadorea, memoria, tenperaturak, sarea eta bertsioak. Aukerakoa da: laguntzailean markatzen da, eta desinstala daiteke.
+Monitor aplikazioak zuzenean erakusten du pantaila barrutik nola dabilen: prozesadorea, memoria, tenperaturak, sarea eta bertsioak. Aukerakoa da: laguntzailean pizten da, eta ken daiteke.
 
 ## Zer erakusten duen
 
@@ -8,10 +8,12 @@ Monitor aplikazioak zuzenean erakusten du pantaila barrutik nola dabilen: prozes
 | --- | --- |
 | Laburpena | Zerbait gaizki doan edo dena ondo dagoen, eta lauza bat gai bakoitzeko. Lauza bakoitzak bere atalera eramaten zaitu |
 | Errendimendua | Azken minutuko prozesadorearen erabilera, nukleo bakoitza, grafikoak eta tenperaturak |
-| Memoria | Erabiltzen ari den memoria, gehien gastatzen duten aplikazioak eta biltegiratze-lekua |
+| Memoria | Erabiltzen ari den memoria, konprimitutakoa, gehien gastatzen duten aplikazioak eta biltegiratze-lekua |
 | Sarea | Wi-Fia, seinalea, abiadura, helbideak eta trafikoa |
-| Gailua | Piezak: prozesadorea, grafikoak, pantaila, soinua eta konexioak |
+| Gailua | Piezak: prozesadorea, grafikoak, memoria, biltegiratzea, pantaila, bideoa, konexioak eta soinua |
 | Sistema | Home-ren eta Androiden bertsioak, piztuta daraman denbora eta Home-ren aplikazioak eta zerbitzuak |
+
+![Monitor, Laburpena atalean: prozesadorea, tenperatura, memoria eta sarea begirada batean](../imagenes/capturas/eu/monitor.webp)
 
 Aurrean duzun bitartean bakarrik irakurtzen du: itxita, ez du ezer gastatzen.
 
@@ -27,4 +29,4 @@ Aurrean duzun bitartean bakarrik irakurtzen du: itxita, ez du ezer gastatzen.
 
 ## Instalatuta ez baduzu
 
-Instalazio berri batean, **Zer instalatu nahi duzu** urratsean markatzen da. Aurreko bertsio batetik eguneratu bazenuen, 2.1 bertsioaren berritasunetan eskaintzen da. Markatu ez bazenuen, edo kendu bazenuen, **Eguneratzeak → Home aplikazioak → Aukerakoak** ataletik jartzen da.
+Instalazio berri batean, laguntzailean pizten da, **Gehigarriak → Aukera gehiago → Aplikazio gehiago** atalean. Aurreko bertsio batetik eguneratu bazenuen, berritasunetan eskaintzen da. Markatu ez bazenuen, edo kendu bazenuen, **Eguneratzeak → Nire Home aplikazioak → Kenduak** ataletik jartzen da.

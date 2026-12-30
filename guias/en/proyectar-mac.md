@@ -10,7 +10,7 @@ On the screen, open the **Cast** app and check that it's turned on and that **iP
 
 1. On the Mac, open **Control Center**: the icon with two switches, at the top right of the menu bar.
 2. Click **Screen Mirroring**.
-3. Choose your screen, for example **Living room**.
+3. Choose your screen. It shows up as its name followed by the word “screen”.
 4. The first time, the screen shows a four-digit code. Enter it on the Mac. After that, it connects by itself.
 
 If you chose **With a password** in Cast, enter the password you set. With **Anyone at home** it doesn't ask for anything.
@@ -21,7 +21,7 @@ Open **Screen Mirroring** in **Control Center** again and click your screen to d
 
 ## Play the sound through the screen
 
-In the Mac's **Control Center**, under **Sound**, choose your screen as the output. That way the sound plays through it even if you're not mirroring the picture. There's more on this in [Sound only](solo-sonido.md).
+In the Mac's **Control Center**, under **Sound**, choose your screen as the output. That way the sound plays through it even if you're not mirroring the picture. The first time, the screen asks if you let it send: tap **Allow**. There's more on this in [Sound only](solo-sonido.md).
 
 ## If the screen doesn't show up
 

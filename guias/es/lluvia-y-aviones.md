@@ -1,27 +1,30 @@
 # Lluvia y aviones
 
-Mientras se ve el salvapantallas, la pantalla puede avisar cuando se acerca la lluvia o cuando pasa un avión cerca de casa. Los dos avisos se eligen en la app **Salvapantallas**, en **Lluvia y vuelos**.
+La pantalla puede avisar cuando se acerca la lluvia o cuando pasa un avión cerca de casa. Los dos avisos se eligen en la app **Ambiente**, en **Avisos**.
 
 ## Antes de empezar
 
-- Hace falta tener elegida la ciudad: en **Salvapantallas → Inicio → Ciudad**.
-- Los avisos solo salen con el salvapantallas delante. Si en **Al dejar de usarla** tienes **Se queda lo que haya**, no salen.
+- Hace falta tener elegida la ciudad: en **Ambiente → Inicio**.
+- El aviso ocupa toda la pantalla, con Ambiente delante y, con Home o Cupertino, también sobre el inicio. Tócalo para cerrarlo.
+- De noche y en No molestar no salen solos.
 
 ## Aviso de lluvia
 
-Cuando el radar ve lluvia cerca de casa, sale el mapa con la lluvia, hacia dónde va y a qué distancia está. Avisa una vez por cada tanda de lluvia.
+Cuando el radar ve lluvia cerca de casa, sale el mapa con la lluvia, a qué distancia y en qué dirección está, y si se acerca o se aleja. Avisa una vez por cada tanda de lluvia.
 
-Activa **Aviso de lluvia** y elige cuánto rato se queda en la pantalla.
+![Avisos de Ambiente: la lluvia, con su distancia y cuánto rato se ve](../imagenes/capturas/es/lluvia-y-aviones.webp)
+
+**Lluvia cerca de casa** viene activado. Elige la **Distancia** y cuánto **Se ve durante**.
 
 ## Aviso de aviones
 
 Cuando pasa un avión cerca de casa, sale su ruta en el mapa y su ficha: de dónde viene, adónde va, a qué altura y a qué velocidad, con una foto del avión si la hay. Como mucho, avisa de uno cada 5 minutos.
 
-Activa **Aviso de aviones** y elige:
+**Aviones cerca de casa** viene activado. Elige:
 
 - **Distancia**: de 5 a 25 km alrededor de casa.
 - **Altura máxima**: 1500, 3000 o 6000 metros, o **Sin límite**. Los que vuelan bajo son los que se ven y se oyen.
-- Cuánto rato se queda en la pantalla: de 30 segundos a 5 minutos.
+- **Se ve durante**: de 30 segundos a 5 minutos.
 
 ## De dónde salen los datos
 

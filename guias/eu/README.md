@@ -8,6 +8,7 @@ Oraindik ez duzu Home instalatuta? Hasi [instalazio-gidarekin](../INSTALAR.md).
 
 - [Ezagutu zure pantaila](conoce-tu-pantalla.md)
 - [Lehen urratsak](primeros-pasos.md)
+- [Home-ren hasiera](inicio-de-home.md)
 - [Nola mugitu Home-n](moverte-por-home.md)
 - [Testuaren tamaina](tamano-del-texto.md)
 - [Wi-Fia, izena eta ordua](wifi-nombre-y-hora.md)
@@ -25,7 +26,7 @@ Oraindik ez duzu Home instalatuta? Hasi [instalazio-gidarekin](../INSTALAR.md).
 
 ## Pantaila atsedenean
 
-- [Pantaila-babeslea](salvapantallas.md)
+- [Ambientea](salvapantallas.md)
 - [Iratzargailua](despertador.md)
 - [Euria eta hegazkinak](lluvia-y-aviones.md)
 - [Albisteak eta jakinarazpenak](noticias-y-notificaciones.md)
@@ -43,6 +44,7 @@ Oraindik ez duzu Home instalatuta? Hasi [instalazio-gidarekin](../INSTALAR.md).
 - [Monitor](monitor.md)
 - [Web panela](panel-web.md)
 - [Ahotsa](voz.md)
+- [Arcade](arcade.md)
 - [Kendu edo berriro jarri aplikazioak](quitar-o-poner-apps.md)
 
 ## Eguneratzeak

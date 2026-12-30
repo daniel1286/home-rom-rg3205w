@@ -8,6 +8,7 @@ Todo lo que hace Home, explicado paso a paso. Esta misma guía va dentro de la p
 
 - [Conoce tu pantalla](conoce-tu-pantalla.md)
 - [Primeros pasos](primeros-pasos.md)
+- [El inicio de Home](inicio-de-home.md)
 - [Moverte por Home](moverte-por-home.md)
 - [Tamaño del texto](tamano-del-texto.md)
 - [Wi-Fi, nombre y hora](wifi-nombre-y-hora.md)
@@ -25,7 +26,7 @@ Todo lo que hace Home, explicado paso a paso. Esta misma guía va dentro de la p
 
 ## Pantalla en reposo
 
-- [El salvapantallas](salvapantallas.md)
+- [Ambiente](salvapantallas.md)
 - [Despertador](despertador.md)
 - [Lluvia y aviones](lluvia-y-aviones.md)
 - [Noticias y notificaciones](noticias-y-notificaciones.md)
@@ -43,6 +44,7 @@ Todo lo que hace Home, explicado paso a paso. Esta misma guía va dentro de la p
 - [Monitor](monitor.md)
 - [Panel web](panel-web.md)
 - [Voz](voz.md)
+- [Arcade](arcade.md)
 - [Quitar o volver a poner apps](quitar-o-poner-apps.md)
 
 ## Actualizaciones

@@ -4,14 +4,14 @@ O que acontece mais vezes e como se resolve. Se o teu caso não estiver aqui ou 
 
 ## Ecrã
 
-### A proteção de ecrã não aparece
+### Ambiente não aparece
 
-Acontece por uma destas duas razões:
+Se estás no início do Home ou no do Cupertino, é normal: têm o seu próprio ecrã de repouso. Para que Ambiente apareça também aí, ativa **Também sobre o início** em **Ambiente → Quando aparece**. Se não, acontece por uma destas duas razões:
 
-1. Na app **Proteção de ecrã**, **Quando deixa de ser usado** está em **Fica o que estiver**. Escolhe **Aparece a proteção de ecrã**.
+1. Na app **Ambiente**, em **Quando aparece**, está em **Nunca**. Escolhe um tempo.
 2. Uma app mantém o ecrã ligado. No Fully Kiosk, desliga a opção **Keep Screen On**.
 
-Mais informações em [A proteção de ecrã](salvapantallas.md).
+Mais informações em [Ambiente](salvapantallas.md).
 
 ### Fica preto ao reiniciar
 
@@ -19,7 +19,7 @@ Com o cabo USB do computador ligado, o ecrã não acaba de arrancar. Retira o ca
 
 ### Não aparecem os botões Voltar, Início e Recentes
 
-Não é uma falha: o Home vem com a navegação por gestos. Se preferires os botões, vai a **Definições → Sistema → Gestos → Navegação no sistema** e escolhe **Navegação com 3 botões**. Os gestos estão explicados em [Navegar no Home](moverte-por-home.md).
+O Home vem com os três botões, mas no início do Home e no do Cupertino não se veem. Se também não aparecerem nas outras apps, é porque estão ativados os gestos. Se preferires os botões, vai a **Definições → Sistema → Gestos → Navegação no sistema** e escolhe **Navegação com 3 botões**. Os gestos estão explicados em [Navegar no Home](moverte-por-home.md).
 
 ### O botão de ligar/desligar não faz nada
 
@@ -31,7 +31,6 @@ Premir uma vez desliga o ecrã, e manter premido abre o menu para desligar ou re
 
 - Confirma que os dois estão na mesma rede Wi-Fi. As redes de convidados do router costumam impedir que os aparelhos se vejam.
 - Na app **Projetar**, confirma que está ativado e que em **De onde** está ligado o que estás a usar.
-- Com **Só som** ativado, o Windows e o Android não veem o ecrã: só servem para o duplicar.
 
 ### A imagem fica preta
 
@@ -39,13 +38,13 @@ Os filmes e séries pagos não podem ser enviados para outro ecrã por causa da 
 
 ### Corta ou vai aos saltos
 
-A imagem passa pelo Wi-Fi. Aproxima o ecrã ou o aparelho do router e, se puderes, usa a rede de 5 GHz. Em **Projetar → Qualidade**, **Como o ecrã** exige menos da rede do que **Alta (1080p)**.
+A imagem passa pelo Wi-Fi. Aproxima o ecrã ou o aparelho do router e, se puderes, usa a rede de 5 GHz. Em **Projetar → Imagem e som**, **Como o ecrã** exige menos da rede do que **Alta (1080p)**.
 
 ## Som e Bluetooth
 
 ### A coluna Bluetooth desliga-se
 
-Em **Definições → Dispositivos ligados**, toca na coluna, escolhe **Esquecer** e volta a emparelhá-la. Mantém-na perto do ecrã enquanto o fazes. As chamadas não passam por Bluetooth: uns auscultadores com microfone só servem para ouvir.
+Em **Definições → Dispositivos ligados**, toca na coluna, escolhe **Esquecer** e volta a emparelhá-la. Mantém-na perto do ecrã enquanto o fazes. Uns auscultadores com microfone ligados ao ecrã só servem para ouvir. Já as chamadas do telemóvel podem atender-se aqui, se ligares o telemóvel ao ecrã por Bluetooth.
 
 ### Não toca ao mesmo tempo que o resto da casa
 
@@ -55,7 +54,7 @@ Abre a app **Snapcast** e verifica se está ligada ao teu servidor de música. S
 
 ### Não aparece nenhuma rede Wi-Fi
 
-Toca em **Procurar de novo**. Se continuar sem aparecer nenhuma, reinicia o ecrã mantendo premido o botão de ligar/desligar.
+No assistente, ou em **Configurar o Home → Wi-Fi e nome**, toca em **Procurar de novo**. Se continuar sem aparecer nenhuma, reinicia o ecrã mantendo premido o botão de ligar/desligar.
 
 ### A hora não está certa
 
@@ -75,7 +74,7 @@ Cada aviso está explicado em [Se uma atualização não for instalada](si-no-se
 
 ### Não avisa das versões novas
 
-Em **Atualizações → Definições**, vê a **Procura automática**: se estiver em **Nunca, só manualmente**, não avisa. Podes procurar quando quiseres com **Procurar agora**.
+Em **Atualizações → Definições**, vê a **Procura automática**: se estiver em **Nunca**, não avisa. Podes procurar quando quiseres com **Procurar agora**.
 
 ## Painel e apps
 

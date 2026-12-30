@@ -4,16 +4,15 @@ La pantalla pot fer d'altaveu per a l'iPhone, l'iPad i el Mac: sona el que hi po
 
 ## Un cop, des de l'app que sona
 
-A l'app de música, de pòdcasts o de vídeo, toca el botó de sortida d'àudio i tria la teva pantalla. Al Mac també serveix **So**, al **Centre de control**.
+A l'app de música, de pòdcasts o de vídeo, toca el botó de sortida d'àudio i tria la teva pantalla. Perquè surti, abans activa **Rebre** a Projectar. La primera vegada, la pantalla mostra un codi o et demana permís. Al Mac també serveix **So**, al **Centre de control**.
 
-Mentre sona, la pantalla va a la seva: no queda ocupada amb res.
+## Mentre sona
 
-## Sempre, amb l'opció «Només so»
+Mentre fas servir la pantalla, la música no l'ocupa. Si passen 3 minuts sense tocar-la, o si hi ha Ambiente, surt el que sona a pantalla completa. Amb Cupertino surt abans: als 30 segons sense tocar l'inici. Per veure-ho quan vulguis, toca l'avís «Projectant des de…»: surt «Només so», amb l'aparell que sona. La cançó, la pausa i el volum es canvien en aquell aparell i, si ho permet, també a la pantalla, amb els seus botons.
 
-Si només faràs servir la pantalla com a altaveu, activa **Només so** a l'app **Projectar**. Aleshores:
+![Projectar: qui pot enviar, des d'on, el nom de la pantalla i la imatge i el so](../imagenes/capturas/ca/proyectar.webp)
 
-- L'iPhone, l'iPad i el Mac la veuen només com un altaveu: des d'aquests aparells ja no s'hi duplica la imatge.
-- Windows i Android ja no la veuen: només serveixen per duplicar la imatge.
+La pantalla tria sola: si l'iPhone o el Mac envien imatge, la mostra; si només envien so, sona sense tapar el que estiguis fent servir. No cal canviar res a Projectar.
 
 ## El volum
 

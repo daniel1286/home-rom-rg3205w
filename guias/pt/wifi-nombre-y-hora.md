@@ -18,7 +18,7 @@ Para definir um IP fixo ou mudar o endereço MAC, vê [IP fixo, MAC e certificad
 1. Abre **Definições → Acerca do dispositivo → Nome do dispositivo**.
 2. Escreve o novo nome e toca em **OK**.
 
-É o nome com que o ecrã aparece por Bluetooth e ao projetar, a não ser que lhe tenhas dado outro no Projetar.
+Também se muda em **Configurar o Home → Wi-Fi e nome**, em **Nome do ecrã**. É o nome com que o ecrã aparece por Bluetooth e ao projetar, a não ser que lhe tenhas dado outro no Projetar.
 
 ## A hora
 
@@ -28,4 +28,4 @@ O ecrã não tem pilha para o relógio: obtém a hora da Internet. Em **Definiç
 - **Fuso horário**: o teu. Se o escolheres à mão, muda sozinho para a hora de verão.
 - **Utilizar formato de 24 horas**: ativa ou não, como preferires.
 
-O formato da proteção de ecrã escolhe-se na respetiva app, em **Ecrã → Hora**.
+Com o início do Android, o formato de Ambiente escolhe-se na respetiva app, em **Ecrã → Hora**. Com Home e Cupertino vale o que definires aqui.

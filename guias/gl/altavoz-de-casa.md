@@ -1,6 +1,6 @@
 # Altofalante da casa
 
-Cun servidor de música na casa, a pantalla soa á vez que o resto de altofalantes, sincronizada con eles. Usa a app Snapcast, que se instala se marcas **Altofalante da casa** no asistente.
+Cun servidor de música na casa, a pantalla soa á vez que o resto de altofalantes, sincronizada con eles. Usa a app Snapcast, que se instala se acendes **Altofalante da casa** no asistente, en **Extras → Máis opcións → Máis apps**.
 
 ## O que fai falta
 
@@ -16,7 +16,7 @@ No asistente escolles o servidor da lista, ou escribes o seu enderezo, e a panta
 
 ## Cambiar de servidor
 
-Abre a app **Snapcast** e escolle o novo servidor na súa configuración.
+En **Configurar Home → Extras**, pasa a «Onde está a música da casa?» e escolle o novo servidor. Se o cambias só na app Snapcast, ao acender a pantalla volve o de antes.
 
 ## Se non soa
 

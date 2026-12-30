@@ -1,14 +1,13 @@
 # Proxectar desde Windows
 
-Para ver na pantalla o que tes no ordenador, co seu son. Precisas un ordenador con Windows 10 ou 11 e wifi, na mesma rede que a pantalla.
+Para ver na pantalla o que tes no ordenador, co seu son. Precisas un ordenador con Windows 10 ou 11 e wifi. Mellor se está na mesma rede que a pantalla; se non, conecta directamente con ela.
 
 ## Antes de comezar
 
 Na pantalla, abre a app **Proxectar** e comproba:
 
-- Que **Proxectar** está activado. Arriba pon «Lista para recibir como» e o nome da túa pantalla.
-- Que en **Desde onde** está acendido **Windows e Android**.
-- Que **Só son** está apagado. Con el, a pantalla non se ofrece para duplicar.
+- Que **Recibir**, arriba, está activado. En **Nome da pantalla** está o que vas escoller no ordenador.
+- Que en **Desde onde** está acendido **Windows**.
 
 ## Conectar
 
@@ -21,7 +20,7 @@ Xa se ve o ordenador na pantalla, co seu son.
 > [!TIP]
 > O ordenador precisa wifi aínda que estea conectado por cable: Windows busca as pantallas pola wifi.
 
-Se en Proxectar escolliches **Calquera da casa**, a pantalla non pregunta nada: entra directamente.
+Se en Proxectar escolliches **Calquera da casa**, a pantalla non pregunta nada. Só o fai a primeira vez se o ordenador conecta directamente con ela, sen pasar pola rede.
 
 ## Deixar de proxectar
 
@@ -37,7 +36,7 @@ Para isto ten que estar acendido **Fotos, vídeos e música** en **Desde onde**.
 ## Se non aparece a pantalla
 
 - Comproba que o ordenador e a pantalla están na mesma rede. As redes de convidados do router non adoitan deixar que os aparellos se vexan entre si.
-- Repasa o de [Antes de comezar](#antes-de-comezar).
+- Abre **Proxectar** na pantalla e volve buscar desde o ordenador: ao abrila, déixase ver durante 10 minutos. Repasa tamén o de [Antes de comezar](#antes-de-comezar).
 - Se Windows di que o ordenador non pode proxectar, é a súa wifi a que non o admite. As fotos e os vídeos soltos si funcionan.
 
 > [!WARNING]

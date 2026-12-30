@@ -1,6 +1,6 @@
 # Si una actualització no s'instal·la
 
-Si alguna cosa falla, Actualitzacions diu «No s'ha actualitzat», en quina versió continues i per què. Les teves apps, ajustos i dades no es toquen. Aquí tens què has de fer en cada cas.
+Si alguna cosa falla, Actualitzacions diu «No s'ha actualitzat», en quina versió continues i per què. Les teves apps, ajustos i dades no es toquen. Aquí tens què has de fer en els casos més habituals.
 
 ## Què vol dir cada avís
 

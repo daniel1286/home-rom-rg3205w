@@ -1,14 +1,13 @@
 # Proyectar desde Windows
 
-Para ver en la pantalla lo que tienes en el ordenador, con su sonido. Necesitas un ordenador con Windows 10 u 11 y Wi-Fi, en la misma red que la pantalla.
+Para ver en la pantalla lo que tienes en el ordenador, con su sonido. Necesitas un ordenador con Windows 10 u 11 y Wi-Fi. Mejor si está en la misma red que la pantalla; si no, conecta directamente con ella.
 
 ## Antes de empezar
 
 En la pantalla, abre la app **Proyectar** y comprueba:
 
-- Que **Proyectar** está activado. Arriba pone «Lista para recibir como» y el nombre de tu pantalla.
-- Que en **Desde dónde** está encendido **Windows y Android**.
-- Que **Solo sonido** está apagado. Con él, la pantalla no se ofrece para duplicar.
+- Que **Recibir**, arriba, está activado. En **Nombre de la pantalla** está el que vas a elegir en el ordenador.
+- Que en **Desde dónde** está encendido **Windows**.
 
 ## Conectar
 
@@ -21,7 +20,7 @@ Ya se ve el ordenador en la pantalla, con su sonido.
 > [!TIP]
 > El ordenador necesita Wi-Fi aunque esté conectado por cable: Windows busca las pantallas por Wi-Fi.
 
-Si en Proyectar elegiste **Cualquiera de casa**, la pantalla no pregunta nada: entra directamente.
+Si en Proyectar elegiste **Cualquiera de casa**, la pantalla no pregunta nada. Solo lo hace la primera vez si el ordenador conecta directamente con ella, sin pasar por la red.
 
 ## Dejar de proyectar
 
@@ -37,7 +36,7 @@ Para esto tiene que estar encendido **Fotos, vídeos y música** en **Desde dón
 ## Si no sale la pantalla
 
 - Comprueba que el ordenador y la pantalla están en la misma red. Las redes de invitados del router no suelen dejar que los aparatos se vean entre sí.
-- Repasa lo de [Antes de empezar](#antes-de-empezar).
+- Abre **Proyectar** en la pantalla y vuelve a buscar desde el ordenador: al abrirla, se deja ver durante 10 minutos. Repasa también lo de [Antes de empezar](#antes-de-empezar).
 - Si Windows dice que el ordenador no puede proyectar, es su Wi-Fi la que no lo admite. Las fotos y los vídeos sueltos sí funcionan.
 
 > [!WARNING]

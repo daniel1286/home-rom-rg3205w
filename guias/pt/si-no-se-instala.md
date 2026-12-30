@@ -1,6 +1,6 @@
 # Se uma atualização não for instalada
 
-Se algo falhar, a app Atualizações diz «Não foi atualizado», em que versão continua e porquê. As tuas apps, definições e dados não são tocados. Aqui fica o que fazer em cada caso.
+Se algo falhar, a app Atualizações diz «Não foi atualizado», em que versão continua e porquê. As tuas apps, definições e dados não são tocados. Aqui fica o que fazer nos casos mais habituais.
 
 ## O que significa cada aviso
 

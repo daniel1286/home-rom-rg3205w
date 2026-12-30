@@ -1,6 +1,6 @@
 # Instal·lar apps
 
-Home no porta compte de Google ni la seva botiga. Les apps s'instal·len amb Aurora Store, que baixa les de Google Play sense compte, i amb F-Droid, la botiga d'apps lliures. Totes dues surten marcades a l'assistent.
+Home no porta compte de Google ni la seva botiga. Les apps s'instal·len amb Aurora Store, que baixa les de Google Play sense compte, i amb F-Droid, la botiga d'apps lliures. Totes dues venen incloses, però apagades: encén-les a **Configura Home → Extres → Més apps** o, a l'assistent, a **Extres → Més opcions → Més apps**.
 
 ## Amb Aurora Store
 
@@ -19,11 +19,11 @@ Totes les apps que trobaràs a F-Droid són lliures i gratuïtes.
 
 ## Actualitzar les apps
 
-Cada botiga avisa de les versions noves de les apps que hi has instal·lat. Les de Home s'actualitzen amb Home, des de l'app [Actualitzacions](actualizar.md).
+Cada botiga avisa de les versions noves de les apps que hi has instal·lat. Les de Home es posen al dia soles, sense reiniciar, des de l'app [Actualitzacions](actualizar.md).
 
 > [!NOTE]
-> Algunes apps necessiten els serveis de Google per funcionar del tot, per exemple per rebre avisos. Sense aquests serveis, potser no funcionaran bé.
+> Algunes apps necessiten els serveis de Google per funcionar del tot, per exemple per rebre avisos. Si els necessites, encén **Apps de Google** a **Configura Home → Extres**.
 
 ## Si no vas marcar les botigues
 
-Si a l'assistent vas desmarcar Aurora Store o F-Droid, no estan instal·lades. Pots baixar F-Droid del seu web, f-droid.org, i després instal·lar Aurora Store amb F-Droid.
+Aurora Store i F-Droid van dins de Home, així que no cal baixar-les. Encén-les quan vulguis a **Configura Home → Extres → Més apps**. Allà mateix es tornen a apagar.

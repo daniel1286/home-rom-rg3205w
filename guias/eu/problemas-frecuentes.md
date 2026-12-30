@@ -4,14 +4,14 @@ Gehien gertatzen dena eta nola konpontzen den. Zurea hemen ez badago edo ez bada
 
 ## Pantaila
 
-### Pantaila-babeslea ez da agertzen
+### Ambientea ez da agertzen
 
-Bi gauza hauetako batengatik gertatzen da:
+Home-ren edo Cupertinoren hasieran bazaude, normala da: biek beren atseden-pantaila dute. Ambientea hor ere ager dadin, joan **Ambientea → Noiz agertzen da** atalera eta piztu **Hasieraren gainean ere bai**. Bestela, bi gauza hauetako batengatik gertatzen da:
 
-1. **Pantaila-babeslea** aplikazioan, **Erabiltzeari uztean** aukeran **Dagoena geratzen da** dago. Aukeratu **Pantaila-babeslea agertzen da**.
+1. **Ambientea** aplikazioan, **Noiz agertzen da** atalean, **Inoiz ez** dago. Aukeratu denbora bat.
 2. Aplikazio batek pantaila piztuta mantentzen du. Fully Kiosken, itzali **Keep Screen On** aukera.
 
-Gehiago [Pantaila-babeslea](salvapantallas.md) gidan.
+Gehiago [Ambientea](salvapantallas.md) gidan.
 
 ### Berrabiaraztean beltzean geratzen da
 
@@ -19,7 +19,7 @@ Ordenagailuaren USB kablea konektatuta badago, pantaila ez da guztiz abiarazten.
 
 ### Ez dira agertzen Atzera, Hasiera eta Azken aplikazioak botoiak
 
-Ez da akats bat: Home keinu bidezko nabigazioarekin dator. Botoiak nahiago badituzu, joan **Ezarpenak → Sistema → Keinuak → Sistemaren nabigazioa** atalera eta aukeratu **Hiru botoiko nabigazioa**. Keinuak [Nola mugitu Home-n](moverte-por-home.md) gidan daude azalduta.
+Home hiru botoiekin dator, baina ez dira ikusten Home-ren hasieran, ezta Cupertinorenean ere. Gainerako aplikazioetan ere agertzen ez badira, keinuak daude jarrita. Botoiak nahiago badituzu, joan **Ezarpenak → Sistema → Keinuak → Sistemaren nabigazioa** atalera eta aukeratu **Hiru botoiko nabigazioa**. Keinuak [Nola mugitu Home-n](moverte-por-home.md) gidan daude azalduta.
 
 ### Pizteko botoiak ez du ezer egiten
 
@@ -31,7 +31,6 @@ Sakatze labur batek pantaila itzaltzen du, eta luze batek itzaltzeko edo berrabi
 
 - Egiaztatu biak Wi-Fi sare berean daudela. Bideratzailearen gonbidatuentzako sareek ez dute normalean uzten gailuek elkar ikustea.
 - **Proiektatu** aplikazioan, begiratu aktibatuta dagoela eta **Nondik** atalean erabiltzen duzuna piztuta dagoela.
-- **Soinua bakarrik** aktibatuta badago, Windows eta Android gailuek ez dute pantaila ikusten: bikoizteko bakarrik balio dute.
 
 ### Beltzean ikusten da
 
@@ -39,13 +38,13 @@ Ordainpeko filmek eta telesailek ez dute uzten beste pantaila batera bidaltzen, 
 
 ### Eten egiten da edo saltoka doa
 
-Irudia Wi-Fi bidez doa. Hurbildu pantaila edo gailua bideratzailera eta, ahal baduzu, erabili 5 GHz-ko sarea. **Proiektatu → Kalitatea** atalean, **Pantailaren berdina** aukerak **Altua (1080p)** aukerak baino gutxiago eskatzen dio sareari.
+Irudia Wi-Fi bidez doa. Hurbildu pantaila edo gailua bideratzailera eta, ahal baduzu, erabili 5 GHz-ko sarea. **Proiektatu → Irudia eta soinua** atalean, **Pantailaren berdina** aukerak **Altua (1080p)** aukerak baino gutxiago eskatzen dio sareari.
 
 ## Soinua eta Bluetootha
 
 ### Bluetooth bozgorailua deskonektatu egiten da
 
-**Ezarpenak → Konektatutako gailuak** atalean, ukitu bozgorailua, aukeratu **Ahaztu** eta parekatu berriro. Eduki pantailaren ondoan hori egiten duzun bitartean. Deiak ez dabiltza Bluetooth bidez: mikrofonodun entzungailu batek soinua bakarrik ematen du.
+**Ezarpenak → Konektatutako gailuak** atalean, ukitu bozgorailua, aukeratu **Ahaztu** eta parekatu berriro. Eduki pantailaren ondoan hori egiten duzun bitartean. Pantailara konektatutako mikrofonodun entzungailu batek soinua bakarrik ematen du. Mugikorreko deiei, ordea, hemen erantzun diezaiekezu, mugikorra pantailara Bluetooth bidez konektatzen baduzu.
 
 ### Ez du etxeko gainerako bozgorailuekin batera jotzen
 
@@ -55,7 +54,7 @@ Ireki **Snapcast** aplikazioa eta egiaztatu zure musika-zerbitzarira konektatuta
 
 ### Ez da Wi-Fi sarerik agertzen
 
-Sakatu **Bilatu berriro**. Oraindik bat ere agertzen ez bada, berrabiarazi pantaila pizteko botoia luze sakatuta.
+Laguntzailean, edo **Konfiguratu Home → Wifia eta izena** aukeran, sakatu **Bilatu berriro**. Oraindik bat ere agertzen ez bada, berrabiarazi pantaila pizteko botoia luze sakatuta.
 
 ### Ordua ez da zuzena
 
@@ -75,7 +74,7 @@ Ohar bakoitza [Eguneratze bat instalatzen ez bada](si-no-se-instala.md) gidan da
 
 ### Ez du bertsio berrien berri ematen
 
-**Eguneratzeak → Ezarpenak** atalean, begiratu **Bilaketa automatikoa**: **Inoiz ez, eskuz bakarrik** badago, ez du abisatzen. Nahi duzunean bila dezakezu, **Bilatu orain** sakatuta.
+**Eguneratzeak → Ezarpenak** atalean, begiratu **Bilaketa automatikoa**: **Inoiz ez** badago, ez du abisatzen. Nahi duzunean bila dezakezu, **Bilatu orain** sakatuta.
 
 ## Panela eta aplikazioak
 

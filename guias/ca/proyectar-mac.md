@@ -10,7 +10,7 @@ A la pantalla, obre l'app **Projectar** i comprova que està activat i que a **D
 
 1. Al Mac, obre el **Centre de control**: la icona dels dos interruptors, a dalt a la dreta de la barra de menús.
 2. Fes clic a **Duplicar la pantalla**.
-3. Tria la teva pantalla, per exemple **Menjador**.
+3. Tria la teva pantalla. Surt amb el seu nom i la paraula «pantalla» al darrere.
 4. La primera vegada, la pantalla mostra un codi de quatre xifres. Escriu-lo al Mac. Les vegades següents entra sol.
 
 Si a Projectar vas triar **Amb contrasenya**, escriu la contrasenya que hi vas posar. Amb **Qualsevol de casa** no demana res.
@@ -21,7 +21,7 @@ Torna a obrir **Duplicar la pantalla** al **Centre de control** i fes clic a la 
 
 ## Que el so surti per la pantalla
 
-Al **Centre de control** del Mac, a **So**, tria la teva pantalla com a sortida. Així sona per la pantalla encara que no hi dupliquis la imatge. Ho tens amb més detall a [Només so](solo-sonido.md).
+Al **Centre de control** del Mac, a **So**, tria la teva pantalla com a sortida. Així sona per la pantalla encara que no hi dupliquis la imatge. La primera vegada, la pantalla pregunta si deixes que hi enviï: toca **Permetre**. Ho tens amb més detall a [Només so](solo-sonido.md).
 
 ## Si no surt la pantalla
 

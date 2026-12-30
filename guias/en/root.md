@@ -7,7 +7,7 @@ With root, the apps you allow can change the whole system. Home comes with Magis
 
 ## Turning it on in the setup wizard
 
-Under **Advanced options → Root (Magisk)**, turn on **Allow root with Magisk**. When you apply, the Magisk app is installed.
+In **Extras**, open **More options** and, under **For experts**, **Root (Magisk)**. Turn on **Allow root with Magisk**. When you apply, the Magisk app is installed. Later you change it the same way in **Set up Home → Extras**.
 
 From then on, every time an app asks for root, Magisk asks you before granting it. The only one that gets it without asking is Fully Kiosk, if you use the Home Assistant dashboard.
 

@@ -24,7 +24,7 @@ Esta guía explica cómo instalar Home en un Askey RG3205W desde un PC con Windo
 6. [Instalar Home](#6-instalar-home)
 7. [Primer arranque](#7-primer-arranque)
 8. [Asistente de configuración](#8-asistente-de-configuración)
-   - [Moverte por Home: gestos](#moverte-por-home-gestos)
+   - [Moverte por Home](#moverte-por-home)
 9. [Actualizaciones, ADB y root](#9-actualizaciones-adb-y-root)
 10. [Si algo va mal](#10-si-algo-va-mal)
 11. [Copia de seguridad y rescate por EDL](#11-copia-de-seguridad-y-rescate-por-edl)
@@ -162,26 +162,29 @@ Windows necesita el **Google USB Driver** para hablar con el aparato en modo fas
 
 ## 4. Entrar en modo fastboot
 
-El modo fastboot es el que permite instalar el sistema. Con el software de Movistar se llega desde su menú de recuperación (recovery), que **no sale solo**: hay que hacer dos combinaciones de botones seguidas.
+El modo fastboot es el que permite instalar el sistema. Con el software de fábrica se llega desde su menú de recuperación (recovery), que **no sale solo**: hay que hacer dos combinaciones de botones. Son **dos pasos seguidos, no dos opciones**: el paso A lleva a una pantalla negra y, desde esa pantalla, el paso B abre el menú.
 
 > [!IMPORTANT]
 > Conecta el USB al PC **después** de entrar en fastboot. Si el aparato arranca con el USB del PC conectado, puede quedarse en modo carga.
 
-**Primera combinación: entrar en el recovery**
+**Paso A: llegar a la pantalla en negro**
 
 <p align="center">
-  <img src="../img/guia/es/botones.svg" width="860" alt="Desenchufar, mantener los tres botones y enchufar, esperar al logo azul de Movistar y soltar cuando la pantalla se quede en negro con algo de luz">
+  <img src="../img/guia/es/botones.svg" width="860" alt="Desenchufar, mantener los tres botones y enchufar, esperar al logo de fábrica, sobre azul, y soltar cuando la pantalla se quede en negro con algo de luz">
 </p>
 
 1. Desenchufa el aparato para que esté apagado.
 2. Mantén pulsados **Vol +** y **Vol −** (arriba) y **Encendido** (el botón blanco de atrás, junto a la toma de corriente), y sin soltarlos vuelve a enchufarlo.
-3. Sale la pantalla azul con el logo blanco de Movistar. **No sueltes todavía.**
+3. Sale la pantalla azul con el logo blanco de fábrica. **No sueltes todavía.**
 4. Cuando el logo desaparezca y la pantalla se quede en negro (pero con algo de luz), **suelta los tres botones enseguida**.
 
-**Segunda combinación: abrir el menú y elegir fastboot**
+> [!NOTE]
+> La pantalla en negro es lo que tiene que salir: no ha fallado. No desenchufes nada y sigue con el paso B.
+
+**Paso B: desde esa pantalla en negro, abrir el menú**
 
 <p align="center">
-  <img src="../img/guia/es/menu_recovery.svg" width="860" alt="Menú del recovery de Movistar con la opción Reboot to bootloader marcada">
+  <img src="../img/guia/es/menu_recovery.svg" width="860" alt="Menú del recovery de fábrica con la opción Reboot to bootloader marcada">
 </p>
 
 5. Con la pantalla en negro, mantén pulsado **Encendido** y pulsa **Vol +** una vez: aparece el menú.
@@ -191,10 +194,10 @@ El modo fastboot es el que permite instalar el sistema. Con el software de Movis
 > [!TIP]
 > Si el menú no sale, vuelve a empezar desde el punto 1: lo más habitual es soltar los botones demasiado pronto o demasiado tarde. Si con la carcasa puesta no los pulsas bien, con la tapa quitada se pulsan directamente.
 
-**Si ya tienes Home instalado** (por ejemplo, para reinstalar), es más fácil: desde el recovery de Home (TWRP), **Reiniciar → Bootloader** entra en fastboot. Con ADB activado también vale:
+**Si ya tienes Home instalado** (por ejemplo, para reinstalar), es más fácil: desde el recovery de Home (TWRP), **Reiniciar → Bootloader** entra en fastboot. Al recovery se llega con ADB activado:
 
 ```powershell
-.\platform-tools\adb.exe reboot bootloader
+.\platform-tools\adb.exe reboot recovery
 ```
 
 ## 5. Desbloquear el bootloader
@@ -278,118 +281,65 @@ Sale el splash de Home y después la animación de arranque. La primera vez tard
 
 ## 8. Asistente de configuración
 
-Al terminar de arrancar se abre el asistente. En todos los pasos tienes **Atrás** abajo a la izquierda y **Siguiente** abajo a la derecha.
+Al terminar de arrancar se abre el asistente. Hace una pregunta por pantalla, en cuatro partes. Arriba ves en cuál estás y, abajo, **Atrás** y **Siguiente**. Con el Wi-Fi conectado sale también **Usar lo recomendado**, que te lleva al repaso final con todo elegido. Lo que casi nadie necesita va plegado en **Más opciones**.
 
-> [!TIP]
-> Puedes probar el asistente en el navegador antes de instalar nada: [abre la demo](https://daniel1286.github.io/home-rom-rg3205w/).
-
-**Bienvenida.** Elige el idioma: el asistente cambia al momento y el sistema queda en ese idioma.
-
-<img src="../img/asistente/01_bienvenida.png" width="720" alt="Bienvenida">
-
-**Región y hora.** Zona horaria, hora automática y formato de 24 horas.
-
-<img src="../img/asistente/02_region.png" width="720" alt="Región y hora">
-
-**Wi-Fi.** Salen las redes cercanas con su cobertura; las protegidas llevan un candado. Elige la tuya, escribe la contraseña y pulsa **Conectar**. Puedes saltarte este paso y conectarte luego desde Ajustes, pero sin conexión no se puede instalar Fully Kiosk ni poner la hora en automático.
-
-**Nombre.** Cómo se verá el aparato en tu red y por Bluetooth.
-
-<img src="../img/asistente/04_nombre.png" width="720" alt="Nombre">
-
-**Qué quieres instalar.** Solo se instala lo que marques.
-
-<img src="../img/asistente/05_apps.png" width="720" alt="Qué quieres instalar">
-
-| Opción | Qué hace |
+| Parte | Qué pregunta |
 | --- | --- |
-| Panel de Home Assistant | Descarga Fully Kiosk de su web oficial y lo deja como pantalla de inicio con tu panel |
-| Altavoz de casa | Instala Snapcast para que suene a la vez que el resto de altavoces de la casa |
-| Manejar la pantalla desde el PC | Instala droidVNC-NG; la contraseña se pone en la propia aplicación |
-| F-Droid | Tienda de aplicaciones libres (marcada de serie) |
-| Aurora Store | Apps de Google Play sin cuenta de Google (marcada de serie) |
+| Lo básico | El idioma, el Wi-Fi y el tamaño de la letra. Con el Wi-Fi conectado, mira también si hay una versión nueva de Home |
+| Tu pantalla | Cómo quieres verla (**Android**, **Home** o **Cupertino**), en claro u oscuro, y qué se ve cuando nadie la usa |
+| Voz | Si quieres hablarle y quién te contesta: Home, Home Assistant u otra app de voz |
+| Extras | Lo que se añade solo si lo enciendes: Proyectar, el altavoz Bluetooth para tu móvil, el Panel web, las apps de Google con microG y, en **Más opciones**, Arcade, Monitor, el panel de Home Assistant, las tiendas y lo que es para expertos |
 
-Los pasos de **Home Assistant** y **Altavoz de casa** solo salen si los has marcado. El asistente busca el servidor en tu red; si no lo encuentra, puedes escribir la dirección tú (por ejemplo, `homeassistant.local:8123`).
+<img src="imagenes/capturas/es/modo-de-pantalla.webp" width="720" alt="Las tres formas de usar la pantalla: Android, Home y Cupertino">
 
-<table>
-  <tr>
-    <td><img src="../img/asistente/06_home_assistant.png" alt="Home Assistant"></td>
-    <td><img src="../img/asistente/07_altavoz.png" alt="Altavoz de casa"></td>
-  </tr>
-</table>
+Al final repasas el micrófono, la cámara y **Ayuda a mejorar Home**: es anónimo, viene activado y se desactiva ahí mismo. En **Todo listo para empezar**, toca la fila que quieras cambiar y pulsa **Empezar a usarla**.
 
-**Pantalla.** Brillo (se ve el cambio en directo) y tiempo hasta que se apaga. Para un panel o un reloj, elige **Nunca**.
+La pantalla va diciendo lo que hace. Si algo no sale, lo enseña y lo demás queda puesto. Todo se cambia después en **Configurar Home**. La guía [Primeros pasos](es/primeros-pasos.md) explica cada pregunta.
 
-<img src="../img/asistente/08_pantalla.png" width="720" alt="Pantalla">
+### Moverte por Home
 
-**Privacidad.** Activa o desactiva el micrófono y la cámara.
+Home viene con los tres botones de Android abajo: Atrás, Inicio y Recientes. Si prefieres los gestos, con solo una barrita, se cambia en un momento y sin reiniciar:
 
-<img src="../img/asistente/09_privacidad.png" width="720" alt="Privacidad">
-
-**Opciones avanzadas.** IP fija, dirección MAC, certificados propios y depuración ADB. Si no las necesitas, pulsa **Seguir**.
-
-<img src="../img/asistente/10_avanzado_adb.png" width="720" alt="Opciones avanzadas">
-
-> [!WARNING]
-> Con la depuración ADB activada, cualquier equipo de tu red puede controlar el aparato. Actívala solo cuando la necesites.
-
-**Resumen.** Repasa la configuración; toca cualquier línea para cambiarla. Pulsa **Aplicar** para terminar.
-
-<img src="../img/asistente/11_resumen.png" width="720" alt="Resumen">
-
-El asistente enseña el resultado de cada cosa que hace. Si cambiaste la MAC o añadiste certificados, se reinicia una vez para aplicarlos.
-
-### Moverte por Home: gestos
-
-Home viene con la navegación por gestos de Android, así que abajo no hay botones de Atrás, Inicio y Recientes: hay una barrita, y esas tres cosas se hacen deslizando el dedo.
+1. Abre **Ajustes**.
+2. Entra en **Sistema → Gestos → Navegación del sistema**. Si no lo encuentras, toca la lupa de Ajustes y busca «navegación».
+3. Elige **Navegación por gestos**.
 
 <p align="center">
   <img src="../img/guia/es/gestos.svg" width="860" alt="Atrás deslizando desde el borde, Inicio deslizando hacia arriba y Recientes deslizando hacia arriba y manteniendo">
 </p>
 
-| Para | Haz esto |
+| Con gestos, para | Haz esto |
 | --- | --- |
 | Volver atrás | Desliza desde el borde izquierdo o derecho de la pantalla hacia el centro |
 | Ir al inicio | Desliza hacia arriba desde la barrita de abajo |
 | Ver las apps recientes | Desliza hacia arriba desde la barrita, para a media pantalla y mantén el dedo un momento |
 | Volver a la app anterior | Desliza a la izquierda o a la derecha sobre la barrita |
 
-En las apps a pantalla completa la barrita se esconde: desliza desde el borde de abajo para que salga y repite el gesto.
-
-**Si prefieres los botones de siempre**, se cambian en un momento y sin reiniciar:
-
-<p align="center">
-  <img src="../img/guia/es/tres_botones.svg" width="860" alt="De la navegación por gestos a la navegación con 3 botones">
-</p>
-
-1. Abre **Ajustes**.
-2. Entra en **Sistema → Gestos → Navegación del sistema**. Si no lo encuentras, toca la lupa de Ajustes y busca «navegación».
-3. Elige **Navegación con 3 botones**.
-
-Para volver a los gestos, elige **Navegación por gestos** en el mismo sitio.
+Para volver a los botones, elige **Navegación con 3 botones** en el mismo sitio.
 
 ## 9. Actualizaciones, ADB y root
 
-**Actualizaciones.** Las instala la app **Actualizaciones**, que también se abre desde **Ajustes → Sistema → Actualizaciones del sistema**. Busca versiones nuevas en las releases de este repositorio, te enseña qué traen y la descarga cuando tú quieras. Antes de instalarla comprueba la firma, que sea más nueva que la tuya y el tamaño. El aparato reinicia en el recovery, la instala y vuelve a Home con tus apps, ajustes y datos. Solo acepta actualizaciones firmadas por mí.
+**Actualizaciones.** Las instala la app **Actualizaciones**, que también se abre desde **Ajustes → Sistema → Actualizaciones del sistema**. Pregunta a la dirección de Home si hay una versión nueva, te enseña qué traen y la descarga cuando tú quieras. Antes de instalarla comprueba la firma, que sea más nueva que la tuya y el tamaño. El aparato reinicia en el recovery, la instala y vuelve a Home con tus apps, ajustes y datos. Solo acepta actualizaciones firmadas por mí.
 
 **ADB.** Viene desactivado. Se activa de dos formas:
 
-- En el asistente, en **Opciones avanzadas → Depuración (ADB)**. Queda activado por USB y por Wi-Fi.
-- Después, desde Ajustes: en **Información del dispositivo**, pulsa siete veces en **Número de compilación** para que aparezcan las **Opciones para desarrolladores** (en **Ajustes → Sistema**). Ahí activa **Depuración por USB**.
+- En el asistente o en **Configurar Home**: en **Extras → Más opciones → Para expertos → Depuración (ADB)**. Puedes elegir por USB y, aparte, por la red.
+- En Ajustes: en **Información del dispositivo**, pulsa siete veces en **Número de compilación** para que aparezcan las **Opciones para desarrolladores** (en **Ajustes → Sistema**). Ahí activa **Depuración por USB** o **Depuración inalámbrica**.
 
 La primera vez que te conectes, el aparato te pedirá en pantalla que autorices el PC.
 
-Por Wi-Fi se usa la **Depuración inalámbrica** de Android, en las mismas opciones para desarrolladores. Entra en ella, pulsa **Vincular dispositivo con código de vinculación** y escribe en el PC la dirección, el puerto y el código que salen en pantalla:
+Con **Depuración por la red** encendida, la pantalla escucha siempre en el puerto 5555:
 
 ```powershell
-.\platform-tools\adb.exe pair <IP>:<puerto de vinculación> <código>
-.\platform-tools\adb.exe connect <IP>:<puerto>
+.\platform-tools\adb.exe connect <IP>:5555
 ```
+
+La IP sale debajo del interruptor. Si prefieres la **Depuración inalámbrica** de Android, se vincula con un código (`adb pair`) y su puerto cambia cada vez.
 
 > [!WARNING]
 > Con ADB activado, quien tenga acceso a tu red puede intentar controlar el aparato. Apágalo cuando termines.
 
-**Root.** Magisk va en el boot, pero el root viene apagado. Se activa en el asistente, en **Opciones avanzadas → Root (Magisk)**: se instala la app de Magisk y, cada vez que una app pida root, Magisk te pregunta antes de dárselo.
+**Root.** Magisk va en el boot, pero el root viene apagado. Se activa en el asistente, en **Extras → Más opciones → Para expertos → Root (Magisk)**, o después en el mismo sitio de **Configurar Home**. Se instala la app de Magisk, reinicias la pantalla una vez y, cada vez que una app pida root, Magisk te pregunta antes de dárselo.
 
 **Recovery.** Home lleva TWRP con su propio diseño. Es el que instala las actualizaciones, y desde él puedes ir a fastboot con **Reiniciar → Bootloader**.
 
@@ -410,11 +360,11 @@ Por Wi-Fi se usa la **Depuración inalámbrica** de Android, en las mismas opcio
 | «SHA256 no coincide» | La descarga se ha dañado. Vuelve a descargar el zip |
 | Windows no deja ejecutar el script | Ejecuta `Unblock-File .\instalar_home.ps1` y lánzalo con `powershell -ExecutionPolicy Bypass -File` |
 | Se queda en modo carga al arrancar | Desconecta el USB del PC y vuelve a enchufar el aparato a la corriente |
-| Los botones no sacan el menú | Repite el [paso 4](#4-entrar-en-modo-fastboot) con calma: suelta los tres botones justo cuando desaparezca el logo azul, y luego Encendido + Vol + una vez. Con la tapa quitada se pulsan mejor |
+| Los botones no sacan el menú | Repite el [paso 4](#4-entrar-en-modo-fastboot) con calma: suelta los tres botones justo cuando desaparezca el logo de fábrica, y luego Encendido + Vol + una vez. Con la tapa quitada se pulsan mejor |
 | No sé dónde está el J4902 o cómo va el cable | Mira las fotos del [paso 2](#el-cable-para-el-rev5) |
 | La animación de arranque dura más de 15 minutos | Vuelve a fastboot y repite el [paso 6](#6-instalar-home) |
 | No sale ninguna red Wi-Fi | Pulsa **Buscar de nuevo**. Si sigue igual, reinicia el aparato |
-| No salen los botones Atrás, Inicio y Recientes | No es un fallo: Home usa gestos. Cómo se usan, y cómo volver a los botones, en [Moverte por Home](#moverte-por-home-gestos) |
+| No salen los botones Atrás, Inicio y Recientes | Están puestos los gestos. Cómo se usan, y cómo volver a los botones, en [Moverte por Home](#moverte-por-home) |
 | No arranca ni entra en fastboot | Rescate por EDL: [sección 11](#11-copia-de-seguridad-y-rescate-por-edl) |
 
 Si no lo consigues, abre una incidencia en [Issues](../../../issues) contando tu revisión (Rev4 o Rev5), el paso en el que estabas y el mensaje que sale. Y si todo ha ido bien, me ayuda mucho que lo cuentes en un [informe de prueba](../../../issues/new?template=informe_prueba.yml): son dos minutos.

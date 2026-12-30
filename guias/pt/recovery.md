@@ -20,4 +20,4 @@ O recovery é um pequeno sistema à parte que arranca em vez do Home para instal
 
 ## Se ficar no recovery
 
-Se o recovery avisar de um erro ao instalar, toca em **Reiniciar → Sistema**. Ao arrancar, a app Atualizações diz o que aconteceu: está explicado em [Se uma atualização não for instalada](si-no-se-instala.md). Se o ecrã já não arrancar, [reinstala o Home](volver-a-instalar.md).
+Se o recovery avisar de um erro ao instalar, toca em **Reiniciar sistema**. Ao arrancar, a app Atualizações diz o que aconteceu: está explicado em [Se uma atualização não for instalada](si-no-se-instala.md). Se o ecrã já não arrancar, [reinstala o Home](volver-a-instalar.md).

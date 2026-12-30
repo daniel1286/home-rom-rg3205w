@@ -7,6 +7,8 @@ Home-k Android 15 duen etxeko pantaila bihurtzen du Askey RG3205W: Home Assistan
 - **Pizteko botoia**: atzeko botoi zuria, korronte-hartunearen ondoan.
 - **Vol +** eta **Vol −**: goian.
 
+![Vol + eta Vol −, goian; atzean, korronte-hartunea eta, ondoan, pizteko botoi zuria](../imagenes/aparato/botones.webp)
+
 | Zertarako | Egin hau |
 | --- | --- |
 | Pantaila itzali edo piztu | Sakatu **pizteko botoia** behin |
@@ -19,7 +21,7 @@ Pantailak ez du bateriarik: korrontera entxufatuta dabil eta, deskonektatzen bad
 
 Erlojuarentzako pilarik ere ez du; beraz, Internetetik hartzen du ordua. Horregatik komeni da Wi-Fi sarera konektatuta edukitzea.
 
-Beti piztuta egoteko dago egina: berez, pantaila ez da itzaltzen inork ukitzen ez duelako. Itzaltzea edo pantaila-babeslea agertzea nahi baduzu, laguntzailean aukeratzen da, edo gero, [Pantaila-babeslea](salvapantallas.md) gidan.
+Beti piztuta egoteko dago egina: berez, pantaila ez da itzaltzen inork ukitzen ez duelako. Itzaltzea nahi baduzu, laguntzailean aukeratzen da, edo gero, **Konfiguratu Home → Atsedena** aukeran. Ambientea noiz agertzen den [bere aplikazioan](salvapantallas.md) ere aldatzen da.
 
 > [!WARNING]
 > Ordenagailuaren USB kablea konektatuta badago, pantaila ez da guztiz abiarazten. Kendu kablea berrabiarazi aurretik.
@@ -40,7 +42,11 @@ Beti piztuta egoteko dago egina: berez, pantaila ez da itzaltzen inork ukitzen e
 | Laguntza | Eskuliburu hau eta arazoak kontatzeko |
 | Eguneratzeak | Home-ren bertsio berriak bilatu eta instalatzeko |
 | Proiektatu | Beste gailu batzuen irudia eta soinua jasotzeko |
-| Pantaila-babeslea | Ordua, eguraldia eta iratzargailua, erabiltzen ez duzunean |
-| Monitor | Pantaila barrutik ikusteko, instalatu baduzu |
+| Ambientea | Ordua, eguraldia eta iratzargailua, erabiltzen ez duzunean |
+| Home hasiera eta Cupertino hasiera | Home-ren hasierako pantaila, aplikazio bat gai bakoitzeko |
+| Ahotsa | Hitz eginez idatzi eta gauzak eskatzeko, Internetik gabe, jarri baduzu |
+| Web panela | Pantaila nabigatzailetik erabiltzeko, jarri baduzu |
+| Monitor | Pantaila barrutik ikusteko, jarri baduzu |
+| Arcade | Zure jokoetan aginte batekin edo mugikorrarekin jokatzeko, jarri baduzu |
 
-Laguntza eta Monitor beste edozein aplikazio bezala desinstala daitezke. Gainera, laguntzailean aukeratu zenituenak daude: Home Assistant panela, etxeko bozgorailua, F-Droid, Aurora Store… Hasierako pantailan, pasatu hatza gora guztiak ikusteko.
+Guztiak ken daitezke, Eguneratzeak izan ezik, **Eguneratzeak → Nire Home aplikazioak** atalean; hasieretatik bat geratu behar da. Gainera, laguntzailean aukeratu zenituenak daude: Home Assistant panela, etxeko bozgorailua, F-Droid, Aurora Store… Guztiak ikusteko, pasatu hatza gora hasieran. [Home-ren hasiera](inicio-de-home.md) gidan duzu.

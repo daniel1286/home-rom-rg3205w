@@ -20,4 +20,4 @@ El recovery és un petit sistema a part que arrenca en lloc de Home per instal·
 
 ## Si es queda al recovery
 
-Si el recovery avisa d'un error en instal·lar, toca **Reiniciar → Sistema**. En arrencar, Actualitzacions diu què ha passat: ho tens a [Si una actualització no s'instal·la](si-no-se-instala.md). Si la pantalla ja no arrenca, [torna a instal·lar Home](volver-a-instalar.md).
+Si el recovery avisa d'un error en instal·lar, toca **Reiniciar sistema**. En arrencar, Actualitzacions diu què ha passat: ho tens a [Si una actualització no s'instal·la](si-no-se-instala.md). Si la pantalla ja no arrenca, [torna a instal·lar Home](volver-a-instalar.md).

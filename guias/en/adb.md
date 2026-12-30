@@ -9,9 +9,9 @@ ADB lets you control the screen from a computer with commands: install apps, rea
 
 ### In the setup wizard
 
-Under **Advanced options → Debugging (ADB)**. It's turned on over USB and Wi-Fi, and your network is accepted for wireless debugging.
+In **Extras**, open **More options** and, under **For experts**, **Debugging (ADB)**. Turn on **USB debugging** and, if you want it without a cable, **Debugging over the network**. The address to connect to shows underneath, always with port 5555. It comes turned off. Later you change it the same way in **Set up Home**, in the **Extras** row.
 
-### Later, from Settings
+### From Settings
 
 1. In **Settings → About device**, tap **Build number** seven times. **Developer options** appear.
 2. Go to **Settings → System → Developer options**.
@@ -19,18 +19,15 @@ Under **Advanced options → Debugging (ADB)**. It's turned on over USB and Wi-F
 
 The first time a computer connects, the screen asks whether you allow it.
 
-## Over Wi-Fi
+## Over the network
 
-1. In **Developer options**, go to **Wireless debugging**.
-2. Tap **Pair device with pairing code**.
-3. On the computer, type the address, port and code shown on the screen:
+With **Debugging over the network** turned on in the setup wizard, the screen always listens on port 5555 and stays that way after restarting. On the computer:
 
-| Step | Command |
-| --- | --- |
-| Pair, only the first time | `adb pair <IP>:<pairing port> <code>` |
-| Connect | `adb connect <IP>:<port>` |
+`adb connect <screen IP>:5555`
 
-The port for connecting changes every time it's turned on: check it in **Wireless debugging**.
+The first time, the screen asks whether you allow that computer. The IP shows in the setup wizard, below the switch.
+
+If you'd rather use Android's **Wireless debugging**, in **Developer options**, you pair it with a code (`adb pair`) and its port changes every time it's turned on.
 
 ## Over a cable
 
@@ -41,4 +38,4 @@ You need the same cable you used to install Home: on the Rev5, with the adapter 
 
 ## Turning it off
 
-In **Developer options**, turn off **USB debugging** and **Wireless debugging**.
+In **Set up Home → Extras → For experts → Debugging (ADB)**, turn off **Debugging over the network** and **USB debugging**. If you used Android's, also turn off **Wireless debugging** in **Developer options**.

@@ -4,12 +4,12 @@ Cando sae unha versión nova de Home, a app Actualizacións avísate. Ti decides
 
 ## Cando hai unha versión nova
 
-Aparece un aviso: «Home … dispoñible». Non se instala nada sen que o pidas.
+Aparece un aviso: «Home … dispoñible». Non se descarga sen que o pidas.
 
 1. Toca o aviso ou abre a app **Actualizacións**. Tamén está en **Configuración → Sistema → Actualizacións do sistema**.
 2. Le as novidades da versión e toca **Descargar**. Vese o que leva e o que falta.
 3. Ao rematar, a app comproba que o paquete chegou enteiro, que o asinou Home, que é para este aparello e que é máis novo ca o teu.
-4. Toca **Instalar e reiniciar**.
+4. Toca **Instalar e reiniciar**. Se non tocas nada, instálase soa aos 60 segundos. Para deixalo para despois, toca **Pospoñer 1 h** ou **Esta noite**, que a instala ás 4:00.
 
 A pantalla reiníciase no recovery, que instala a versión e amosa como vai. Tarda uns minutos. Despois volve soa a Home e aparece o aviso «Home actualizouse».
 
@@ -18,13 +18,17 @@ A pantalla reiníciase no recovery, que instala a versión e amosa como vai. Tar
 
 ## As novidades
 
-Se a versión nova trae algo que configurar, ao arrincar ábrese «Novidades» cos seus pasos. Podes facelo nese momento ou tocar **Máis tarde**: volverá aparecer no seguinte arranque.
+Ao arrincar coa versión nova, Actualizacións pon «Todo preparado». Toca **Continuar** e ábrense as «Novidades»: o novo, agrupado por temas. **Ver** lévate a onde se cambia, **Acender** lévate a onde se acende o que vai apagado, **Probar** abre a app que o trae e **Instalar** búscaa en F-Droid. Cando acabes, toca **Feito**.
 
-Xusto despois de actualizar, Actualizacións tamén amosa **Ver novidades**, para velas cando queiras.
+![As novidades da versión que tes, en Actualizacións](../imagenes/capturas/gl/novedades.webp)
+
+Para volver velas cando queiras, abre **Actualizacións** e toca **Novidades desta versión**.
 
 ## Buscar a man
 
-En **Actualizacións**, toca **Buscar agora**. Se estás ao día, pon «Tes a última versión» e cando buscou por última vez.
+En **Actualizacións**, toca **Buscar agora**. Se estás ao día, pon «Ao día» e cando buscou por última vez.
+
+![Actualizacións, ao día: a versión que tes e o botón para buscar](../imagenes/capturas/gl/actualizaciones.webp)
 
 Cada canto tempo busca soa escóllese en [Busca automática e «Axuda a mellorar Home»](busqueda-y-ayudar.md).
 

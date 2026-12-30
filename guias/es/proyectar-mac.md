@@ -10,7 +10,7 @@ En la pantalla, abre la app **Proyectar** y comprueba que está activado y que e
 
 1. En el Mac, abre el **Centro de control**: el icono de los dos interruptores, arriba a la derecha en la barra de menús.
 2. Toca **Duplicar pantalla**.
-3. Elige tu pantalla, por ejemplo **Salón**.
+3. Elige tu pantalla. Sale con su nombre y la palabra «pantalla» detrás.
 4. La primera vez, la pantalla enseña un código de cuatro cifras. Escríbelo en el Mac. Las siguientes veces entra solo.
 
 Si en Proyectar elegiste **Con contraseña**, escribe la contraseña que pusiste. Con **Cualquiera de casa** no pide nada.
@@ -21,7 +21,7 @@ Abre otra vez **Duplicar pantalla** en el **Centro de control** y toca tu pantal
 
 ## Que el sonido salga por la pantalla
 
-En el **Centro de control** del Mac, en **Sonido**, elige tu pantalla como salida. Así suena por ella aunque no dupliques la imagen. Lo tienes con más detalle en [Solo sonido](solo-sonido.md).
+En el **Centro de control** del Mac, en **Sonido**, elige tu pantalla como salida. Así suena por ella aunque no dupliques la imagen. La primera vez, la pantalla pregunta si dejas que envíe: toca **Permitir**. Lo tienes con más detalle en [Solo sonido](solo-sonido.md).
 
 ## Si no sale la pantalla
 

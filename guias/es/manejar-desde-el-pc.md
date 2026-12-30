@@ -1,6 +1,6 @@
 # Manejar la pantalla desde el PC
 
-Con droidVNC-NG ves la pantalla en el ordenador y la manejas con el ratón y el teclado, como si la tocaras. Se instala si marcas **Manejar la pantalla desde el PC** en el asistente.
+Con droidVNC-NG ves la pantalla en el ordenador y la manejas con el ratón y el teclado, como si la tocaras. Se instala si enciendes **Manejar la pantalla desde el ordenador** en el asistente, en **Extras → Más opciones → Más apps**.
 
 ## Ponerle contraseña
 

@@ -1,6 +1,6 @@
 # Coluna da casa
 
-Com um servidor de música em casa, o ecrã toca ao mesmo tempo que as restantes colunas, sincronizado com elas. Usa a app Snapcast, que é instalada se marcares **Coluna da casa** no assistente.
+Com um servidor de música em casa, o ecrã toca ao mesmo tempo que as restantes colunas, sincronizado com elas. Usa a app Snapcast, que é instalada se ligares **Coluna da casa** no assistente, em **Extras → Mais opções → Mais apps**.
 
 ## O que é preciso
 
@@ -16,7 +16,7 @@ No assistente, escolhe o servidor na lista, ou escreve o endereço, e o ecrã li
 
 ## Mudar de servidor
 
-Abre a app **Snapcast** e escolhe o novo servidor nas definições da app.
+Em **Configurar o Home → Extras**, avança até «Onde está a música de casa?» e escolhe o novo servidor. Se o mudares só na app Snapcast, ao ligar o ecrã volta o anterior.
 
 ## Se não tocar
 

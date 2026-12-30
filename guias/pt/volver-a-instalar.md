@@ -1,6 +1,6 @@
 # Reinstalar o Home
 
-Se quiseres deixar o ecrã como novo, ou se algo correu tão mal que já não arranca, podes reinstalar o Home a partir de um computador. Para ficar em dia não é preciso: basta [atualizar](actualizar.md).
+Se quiseres deixar o ecrã como novo, ou se algo correu tão mal que já não arranca, podes reinstalar o Home a partir de um computador. Para ficar em dia não é preciso: basta [atualizar](actualizar.md). E se arrancar mas algo não estiver bem, experimenta primeiro **Reinstalar o Home**, em **Atualizações → Definições**: não apaga as tuas apps, definições nem dados.
 
 > [!WARNING]
 > Instalar o Home a partir do computador apaga tudo o que está no ecrã: apps, definições e dados.
@@ -16,7 +16,7 @@ Se quiseres deixar o ecrã como novo, ou se algo correu tão mal que já não ar
 O [guia de instalação](../INSTALL.md), em inglês, explica-o passo a passo. Com o Home já instalado, entrar no fastboot é mais fácil do que da primeira vez:
 
 - A partir do [recovery](recovery.md): **Reiniciar → Bootloader**.
-- Ou com o [ADB](adb.md): `adb reboot bootloader`.
+- Entra-se no recovery com o [ADB](adb.md): `adb reboot recovery`.
 
 ## Se não arrancar nem entrar no fastboot
 

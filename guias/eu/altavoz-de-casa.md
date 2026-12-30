@@ -1,6 +1,6 @@
 # Etxeko bozgorailua
 
-Etxean musika-zerbitzari bat baduzu, pantailak gainerako bozgorailuekin batera jotzen du, haiekin sinkronizatuta. Snapcast aplikazioa erabiltzen du, eta laguntzailean **Etxeko bozgorailua** markatzen baduzu instalatzen da.
+Etxean musika-zerbitzari bat baduzu, pantailak gainerako bozgorailuekin batera jotzen du, haiekin sinkronizatuta. Snapcast aplikazioa erabiltzen du, eta laguntzailean **Etxeko bozgorailua** pizten baduzu instalatzen da, **Gehigarriak → Aukera gehiago → Aplikazio gehiago** atalean.
 
 ## Zer behar den
 
@@ -16,7 +16,7 @@ Laguntzailean, zerbitzaria zerrendan aukeratzen duzu, edo haren helbidea idazten
 
 ## Zerbitzariz aldatu
 
-Ireki **Snapcast** aplikazioa eta aukeratu zerbitzari berria haren ezarpenetan.
+**Konfiguratu Home → Gehigarriak** aukeran, joan «Non dago etxeko musika?» galderara eta aukeratu zerbitzari berria. Snapcast aplikazioan bakarrik aldatzen baduzu, pantaila piztean lehengoa itzultzen da.
 
 ## Soinurik ez badago
 

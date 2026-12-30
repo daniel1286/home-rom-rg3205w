@@ -1,6 +1,6 @@
 # Si una actualización no se instala
 
-Si algo falla, Actualizaciones dice «No se ha actualizado», en qué versión sigues y por qué. Tus apps, ajustes y datos no se tocan. Aquí tienes qué hacer en cada caso.
+Si algo falla, Actualizaciones dice «No se ha actualizado», en qué versión sigues y por qué. Tus apps, ajustes y datos no se tocan. Aquí tienes qué hacer en los casos más habituales.
 
 ## Qué quiere decir cada aviso
 

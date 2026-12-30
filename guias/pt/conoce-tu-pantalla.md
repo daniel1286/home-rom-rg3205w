@@ -7,6 +7,8 @@ O Home transforma o Askey RG3205W num ecrã para a casa com Android 15: um paine
 - **Ligar/desligar**: o botão branco atrás, junto à entrada de corrente.
 - **Vol +** e **Vol −**: em cima.
 
+![Vol + e Vol −, em cima; atrás, a entrada de corrente e, ao lado, o botão branco de ligar/desligar](../imagenes/aparato/botones.webp)
+
 | Para | Faz isto |
 | --- | --- |
 | Desligar ou ligar o ecrã | Prime **Ligar/desligar** uma vez |
@@ -19,7 +21,7 @@ O ecrã não tem bateria: funciona ligado à corrente e, se for desligado da tom
 
 Também não tem pilha para o relógio, por isso obtém a hora da Internet. É por isso que convém mantê-lo ligado ao Wi-Fi.
 
-Foi pensado para estar sempre ligado: de origem, o ecrã não se apaga por falta de uso. Se quiseres que se apague ou que apareça a proteção de ecrã, isso escolhe-se no assistente ou mais tarde, em [A proteção de ecrã](salvapantallas.md).
+Foi pensado para estar sempre ligado: de origem, o ecrã não se apaga por falta de uso. Se quiseres que se apague, isso escolhe-se no assistente ou mais tarde, em **Configurar o Home → Repouso**. Quando aparece Ambiente também se muda na [respetiva app](salvapantallas.md).
 
 > [!WARNING]
 > Com o cabo USB do computador ligado, o ecrã não acaba de arrancar. Retira-o antes de o reiniciar.
@@ -40,7 +42,11 @@ Foi pensado para estar sempre ligado: de origem, o ecrã não se apaga por falta
 | Ajuda | Este manual e contar um problema |
 | Atualizações | Procurar e instalar as versões novas do Home |
 | Projetar | Receber a imagem e o som de outros aparelhos |
-| Proteção de ecrã | A hora, o tempo e o despertador quando não está a ser usado |
-| Monitor | Ver o ecrã por dentro, se o instalaste |
+| Ambiente | A hora, o tempo e o despertador quando não está a ser usado |
+| Início Home e Início Cupertino | O ecrã inicial do Home, uma app para cada tema |
+| Voz | Ditar e pedir coisas a falar, sem Internet, se a puseste |
+| Painel web | Controlar o ecrã a partir do navegador, se o puseste |
+| Monitor | Ver o ecrã por dentro, se o puseste |
+| Arcade | Jogar os teus jogos com um comando ou com o telemóvel, se o puseste |
 
-A Ajuda e o Monitor podem ser desinstalados como qualquer app. Além destas, há as que escolheste no assistente: o painel do Home Assistant, a coluna da casa, o F-Droid, a Aurora Store… No ecrã principal, desliza para cima para as ver todas.
+Podem remover-se todas menos as Atualizações, em **Atualizações → As minhas apps do Home**; dos inícios, tem de ficar um. Além destas, há as que escolheste no assistente: o painel do Home Assistant, a coluna da casa, o F-Droid, a Aurora Store… Para as ver todas, desliza para cima no ecrã inicial. Está explicado em [O início do Home](inicio-de-home.md).

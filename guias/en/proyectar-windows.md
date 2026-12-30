@@ -1,14 +1,13 @@
 # Cast from Windows
 
-To see what's on your computer on the screen, with its sound. You need a computer with Windows 10 or 11 and Wi-Fi, on the same network as the screen.
+To see what's on your computer on the screen, with its sound. You need a computer with Windows 10 or 11 and Wi-Fi. It's best if it's on the same network as the screen; if not, it connects directly to it.
 
 ## Before you start
 
 On the screen, open the **Cast** app and check:
 
-- That **Cast** is turned on. At the top it says “Ready to receive as” followed by your screen's name.
-- That **Windows and Android** is on under **Sources**.
-- That **Sound only** is off. With it on, the screen isn't offered for mirroring.
+- That **Receive**, at the top, is on. Under **Screen name** you see the name you'll choose on the computer.
+- That **Windows** is on under **Sources**.
 
 ## Connect
 
@@ -21,7 +20,7 @@ You can now see the computer on the screen, with its sound.
 > [!TIP]
 > The computer needs Wi-Fi even if it's connected by cable: Windows looks for displays over Wi-Fi.
 
-If you chose **Anyone at home** in Cast, the screen doesn't ask anything: it connects straight away.
+If you chose **Anyone at home** in Cast, the screen doesn't ask anything, except the first time when the computer connects directly to it, without going through the network.
 
 ## Stop casting
 
@@ -37,7 +36,7 @@ For this, **Photos, videos and music** has to be on under **Sources**. There's m
 ## If the screen doesn't show up
 
 - Check that the computer and the screen are on the same network. Guest networks on routers usually don't let devices see each other.
-- Go over [Before you start](#before-you-start) again.
+- Open **Cast** on the screen and search again from the computer: when you open it, the screen can be found for 10 minutes. Go over [Before you start](#before-you-start) again too.
 - If Windows says the computer can't project, it's the computer's Wi-Fi that doesn't support it. Single photos and videos still work.
 
 > [!WARNING]

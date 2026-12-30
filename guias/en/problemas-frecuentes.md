@@ -4,14 +4,14 @@ What happens most often and how to fix it. If your problem isn't here or doesn't
 
 ## Screen
 
-### The screensaver doesn't come on
+### Ambiente doesn't come on
 
-It's down to one of these two things:
+If you're on the Home or Cupertino home screen, that's normal: they have their own resting screen. For Ambiente to come on there too, turn on **Also over the home screen** in **Ambiente → When it appears**. Otherwise, it's down to one of these two things:
 
-1. In the **Screensaver** app, **When not in use** is set to **Keep what is on screen**. Choose **Show the screensaver**.
+1. In the **Ambiente** app, **When it appears** is set to **Never**. Choose a time.
 2. An app is keeping the screen on. In Fully Kiosk, turn off its **Keep Screen On** option.
 
-More in [The screensaver](salvapantallas.md).
+More in [Ambiente](salvapantallas.md).
 
 ### It stays black when restarting
 
@@ -19,7 +19,7 @@ With the computer's USB cable connected, the screen doesn't finish starting up. 
 
 ### The Back, Home and Recents buttons don't show
 
-It's not a fault: Home comes with gesture navigation. If you prefer the buttons, go to **Settings → System → Gestures → System navigation** and choose **3-button navigation**. The gestures are explained in [Getting around Home](moverte-por-home.md).
+Home comes with the three buttons, but they don't show on the Home or Cupertino home screens. If they don't show in other apps either, gestures are turned on. If you prefer the buttons, go to **Settings → System → Gestures → System navigation** and choose **3-button navigation**. The gestures are explained in [Getting around Home](moverte-por-home.md).
 
 ### The power button does nothing
 
@@ -31,7 +31,6 @@ A short press turns off the display and a long press opens the menu to turn off 
 
 - Check that both are on the same Wi-Fi network. Guest networks on routers usually don't let devices see each other.
 - In the **Cast** app, check that it's turned on and that what you're using is on under **Sources**.
-- With **Sound only** on, Windows and Android can't see the screen: they're only for mirroring it.
 
 ### The picture is black
 
@@ -39,13 +38,13 @@ Paid movies and series can't be sent to another screen because of their copy pro
 
 ### It drops out or stutters
 
-The picture travels over Wi-Fi. Move the screen or the device closer to the router and, if you can, use the 5 GHz network. In **Cast → Quality**, **Like the screen** is lighter on the network than **High (1080p)**.
+The picture travels over Wi-Fi. Move the screen or the device closer to the router and, if you can, use the 5 GHz network. In **Cast → Picture and sound**, **Like the screen** is lighter on the network than **High (1080p)**.
 
 ## Sound and Bluetooth
 
 ### The Bluetooth speaker disconnects
 
-In **Settings → Connected devices**, tap the speaker, choose **Forget** and pair it again. Keep it close to the screen while you do it. Calls don't go over Bluetooth: a headset with a microphone only plays sound.
+In **Settings → Connected devices**, tap the speaker, choose **Forget** and pair it again. Keep it close to the screen while you do it. A headset with a microphone connected to the screen only plays sound. Your phone's calls can be answered here, if you connect the phone to the screen over Bluetooth.
 
 ### It doesn't play in sync with the rest of the house
 
@@ -55,7 +54,7 @@ Open the **Snapcast** app and check that it's connected to your music server. If
 
 ### No Wi-Fi networks show up
 
-Tap **Search again**. If still none show up, restart the screen with a long press of the power button.
+In the setup wizard, or in **Set up Home → Wi-Fi and name**, tap **Search again**. If still none show up, restart the screen with a long press of the power button.
 
 ### The time is wrong
 
@@ -75,7 +74,7 @@ Each message is explained in [If an update won't install](si-no-se-instala.md). 
 
 ### It doesn't tell you about new versions
 
-In **Updates → Settings**, look at **Automatic check**: if it's set to **Never, manual only**, it won't let you know. You can check whenever you like with **Check now**.
+In **Updates → Settings**, look at **Automatic check**: if it's set to **Never**, it won't let you know. You can check whenever you like with **Check now**.
 
 ## Dashboard and apps
 

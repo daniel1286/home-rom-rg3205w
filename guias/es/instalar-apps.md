@@ -1,6 +1,6 @@
 # Instalar apps
 
-Home no lleva cuenta de Google ni su tienda. Las apps se instalan con Aurora Store, que baja las de Google Play sin cuenta, y con F-Droid, la tienda de apps libres. Las dos vienen marcadas en el asistente.
+Home no lleva cuenta de Google ni su tienda. Las apps se instalan con Aurora Store, que baja las de Google Play sin cuenta, y con F-Droid, la tienda de apps libres. Las dos vienen incluidas, pero apagadas: enciéndelas en **Configurar Home → Extras → Más apps** o, en el asistente, en **Extras → Más opciones → Más apps**.
 
 ## Con Aurora Store
 
@@ -19,11 +19,11 @@ Todas las apps de F-Droid son libres y gratuitas.
 
 ## Actualizar las apps
 
-Cada tienda avisa de las versiones nuevas de las apps que instalaste con ella. Las de Home se actualizan con Home, desde la app [Actualizaciones](actualizar.md).
+Cada tienda avisa de las versiones nuevas de las apps que instalaste con ella. Las de Home se ponen al día solas, sin reiniciar, desde la app [Actualizaciones](actualizar.md).
 
 > [!NOTE]
-> Algunas apps necesitan los servicios de Google para funcionar del todo, por ejemplo para recibir avisos. Sin ellos, puede que no vayan bien.
+> Algunas apps necesitan los servicios de Google para funcionar del todo, por ejemplo para recibir avisos. Si las necesitas, enciende **Apps de Google** en **Configurar Home → Extras**.
 
 ## Si no marcaste las tiendas
 
-Si en el asistente desmarcaste Aurora Store o F-Droid, no están instaladas. Puedes bajar F-Droid de su web, f-droid.org, y desde F-Droid instalar Aurora Store.
+Aurora Store y F-Droid van dentro de Home, así que no hay que bajarlas. Enciéndelas cuando quieras en **Configurar Home → Extras → Más apps**. Ahí mismo se vuelven a apagar.

@@ -4,16 +4,15 @@ La pantalla puede hacer de altavoz para el iPhone, el iPad y el Mac: suena lo qu
 
 ## Una vez, desde la app que suena
 
-En la app de música, de podcasts o de vídeo, toca el botón de salida de audio y elige tu pantalla. En el Mac también vale **Sonido**, en el **Centro de control**.
+En la app de música, de podcasts o de vídeo, toca el botón de salida de audio y elige tu pantalla. Para que salga, enciende antes **Recibir** en Proyectar. La primera vez, la pantalla enseña un código o te pide permiso. En el Mac también vale **Sonido**, en el **Centro de control**.
 
-Mientras suena, la pantalla sigue a lo suyo: no se ocupa con nada.
+## Mientras suena
 
-## Siempre, con la opción «Solo sonido»
+Mientras usas la pantalla, la música no la ocupa. Si pasan 3 minutos sin tocarla, o si está Ambiente, sale lo que suena a pantalla completa. Con Cupertino sale antes: a los 30 segundos sin tocar el inicio. Para verlo cuando quieras, toca el aviso «Proyectando desde…»: sale «Solo sonido», con el aparato que suena. La canción, la pausa y el volumen se cambian en ese aparato y, si lo permite, también ahí, con sus botones.
 
-Si solo vas a usar la pantalla como altavoz, activa **Solo sonido** en la app **Proyectar**. Entonces:
+![Proyectar: quién puede enviar, desde dónde, el nombre de la pantalla y la imagen y el sonido](../imagenes/capturas/es/proyectar.webp)
 
-- El iPhone, el iPad y el Mac la ven solo como un altavoz: desde ellos ya no se duplica la imagen.
-- Windows y Android ya no la ven: solo sirven para duplicar la imagen.
+La pantalla elige sola: si el iPhone o el Mac mandan imagen, la enseña; si solo mandan sonido, suena sin tapar lo que estés usando. No hay que cambiar nada en Proyectar.
 
 ## El volumen
 

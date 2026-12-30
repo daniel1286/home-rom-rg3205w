@@ -9,9 +9,9 @@ O ADB permite controlar o ecrã a partir de um computador com comandos: instalar
 
 ### No assistente
 
-Em **Opções avançadas → Depuração (ADB)**. Fica ativado por USB e por Wi-Fi, e a tua rede fica aceite para a depuração sem fios.
+Em **Extras**, abre **Mais opções** e, em **Para especialistas**, **Depuração (ADB)**. Ativa **Depuração por USB** e, se a quiseres sem cabo, **Depuração pela rede**. Por baixo aparece o endereço para te ligares, sempre com a porta 5555. Vem desligada. Depois muda-se da mesma forma em **Configurar o Home**, na linha **Extras**.
 
-### Depois, nas Definições
+### Nas Definições
 
 1. Em **Definições → Acerca do dispositivo**, toca sete vezes em **Número de compilação**. Aparecem as **Opções de programador**.
 2. Entra em **Definições → Sistema → Opções de programador**.
@@ -19,18 +19,15 @@ Em **Opções avançadas → Depuração (ADB)**. Fica ativado por USB e por Wi-
 
 Da primeira vez que um computador se ligar, o ecrã pergunta se o autorizas.
 
-## Por Wi-Fi
+## Pela rede
 
-1. Em **Opções de programador**, entra em **Depuração sem fios**.
-2. Toca em **Sincronizar dispositivo com código de sincronização**.
-3. No computador, escreve o endereço, a porta e o código que aparecem no ecrã:
+Com **Depuração pela rede** ligada no assistente, o ecrã fica sempre à escuta na porta 5555 e continua assim depois de reiniciar. No computador:
 
-| Passo | Comando |
-| --- | --- |
-| Sincronizar, só da primeira vez | `adb pair <IP>:<porta de sincronização> <código>` |
-| Ligar | `adb connect <IP>:<porta>` |
+`adb connect <IP do ecrã>:5555`
 
-A porta para ligar muda sempre que a depuração é ativada: vê-a em **Depuração sem fios**.
+Da primeira vez, o ecrã pergunta se autorizas esse computador. O IP aparece no assistente, por baixo do interruptor.
+
+Se preferires a **Depuração sem fios** do Android, em **Opções de programador**, a sincronização faz-se com um código (`adb pair`) e a porta muda sempre que é ativada.
 
 ## Por cabo
 
@@ -41,4 +38,4 @@ A porta para ligar muda sempre que a depuração é ativada: vê-a em **Depuraç
 
 ## Desativá-lo
 
-Em **Opções de programador**, desativa **Depuração USB** e **Depuração sem fios**.
+Em **Configurar o Home → Extras → Para especialistas → Depuração (ADB)**, desliga **Depuração pela rede** e **Depuração por USB**. Se usaste a do Android, desativa também **Depuração sem fios** em **Opções de programador**.

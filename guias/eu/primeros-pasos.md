@@ -1,6 +1,6 @@
 # Lehen urratsak
 
-Lehen aldiz pizten denean, Home-k laguntzaile bat irekitzen du, eta minutu gutxitan uzten du pantaila prest. Hemen duzu urrats bakoitzak zer eskatzen duen, zer komeni den aukeratzea eta gero non aldatzen den.
+Lehen aldiz pizten denean, Home-k laguntzaile bat irekitzen du, eta minutu gutxitan uzten du pantaila prest. Galdera bat egiten du pantaila bakoitzean, lau zatitan: oinarrizkoa, zure pantaila, ahotsa eta gehigarriak. Hemen duzu zati bakoitzak zer galdetzen duen, zer komeni den aukeratzea eta gero non aldatzen den.
 
 ## Hasi aurretik
 
@@ -8,89 +8,103 @@ Lehen aldiz pizten denean, Home-k laguntzaile bat irekitzen du, eta minutu gutxi
 - Izan eskura zure Wi-Fi sarearen pasahitza.
 - Home Assistant panel gisa edo etxeko bozgorailu gisa erabiliko baduzu, utzi zure zerbitzaria piztuta: laguntzaileak sarean bilatzen du.
 
-Urrats guztietan, **Atzera** duzu behean ezkerrean, eta **Hurrengoa** behean eskuinean. Ia ezer ez da aplikatzen amaiera arte; beraz, lasai joan zaitezke aurrera eta atzera.
+Goian zein zatitan zauden ikusten duzu eta, behean, **Atzera** eta **Hurrengoa**. Wi-Fia konektatuta dagoenean, **Gomendatutakoa erabili** ere agertzen da: amaierako berrikuspenera eramaten zaitu, dena aukeratuta. Ia inork behar ez duena **Aukera gehiago** atalean dago bilduta, galdera bakoitzaren barruan. Ia ezer ez da aplikatzen amaiera arte; beraz, lasai joan zaitezke aurrera eta atzera.
 
-## Hizkuntza, eskualdea eta testua
+## Oinarrizkoa
 
-**Kaixo.** Aukeratu hizkuntza: laguntzailea berehala aldatzen da, eta pantaila hizkuntza horretan geratzen da. Gero, sakatu **Hasi**.
+**Hizkuntza.** «Zein hizkuntzatan hitz egingo dizut?». Laguntzailea berehala aldatzen da, eta pantaila hizkuntza horretan geratzen da. **Aukera gehiago** atalean, ordu-eremua (Penintsula eta Balear Uharteak, Kanariak, Ceuta eta Melilla edo Portugal), ordua Internetetik hartzen den, 24 orduko formatua eta zure hiria, hortik ateratzen baitira eguraldia, eguzkia, euria eta hegazkinak.
 
-**Eskualdea eta ordua.** Ordu-eremua (Penintsula eta Balear Uharteak, Kanariak, Ceuta eta Melilla edo Portugal), ordua Internetetik hartzen den eta 24 orduko formatuan nahi duzun.
+**Wi-Fi.** Aukeratu zure sarea, idatzi pasahitza eta sakatu **Konektatu**. Ez bada agertzen, sakatu **Bilatu berriro**. **Jarraitu wifirik gabe** sakatuta jarrai dezakezu, baina konexiorik gabe ezin da Home Assistant panela instalatu, ezta ordua automatikoki jarri ere. **Aukera gehiago** atalean dago **Pantailaren izena**: nola deituko den pantaila zure sarean, Bluetooth bidez eta proiektatzean. Etxean bat baino gehiago badituzu, jarri gelaren izena: Egongela, Sukaldea, Sarrera… Han daude IP finkoa eta MAC helbidea ere, bere gida dutenak: [IP finkoa, MAC helbidea eta ziurtagiriak](red-y-certificados.md).
 
-**Testuaren tamaina.** Normala, Handia edo Oso handia. Bat ukitzean, laguntzaile osoa aldatzen da, nola geratzen den ikus dezazun. Home-ren aplikazio guztietarako balio du, pantaila-babeslea barne.
+**Eguneratzeak bilatzen.** Wi-Fia konektatuta dagoela, laguntzaileak Home-ren bertsio berririk dagoen begiratzen du. Eguneratuta badago, esan eta bere kabuz jarraitzen du. Berri bat badago, dakarrena erakusten dizu: **Eguneratu orain** sakatuta, deskargatu eta instalatu egiten da, pantaila bera berrabiarazten da eta laguntzaileak zeunden tokian jarraitzen du; **Geroago** sakatuta, laguntzaileak jarraitzen du eta eguneratzea Eguneratzeak-en zain geratzen da. Konexiorik gabe, bere kabuz jarraitzen du. Home-ren aplikazioak bere kabuz eguneratzen dira.
 
-## Wi-Fia eta izena
+**Letra.** Txikia, Arrunta edo Handia. Arrunta dator. Bat ukitzean, pantaila osoa aldatzen da, nola geratzen den ikus dezazun. Home-ren aplikazio guztietarako balio du, Ambientea barne. **Aukera gehiago** atalean Ezarpenak, teklatua eta instalatzen dituzun aplikazioak ere handitzen dira, txiki geratzen bazaizkizu.
 
-**Wi-Fi.** Aukeratu zure sarea, idatzi pasahitza eta sakatu **Konektatu**. Ez bada agertzen, sakatu **Bilatu berriro**. Urrats hau salta dezakezu, baina konexiorik gabe ezin da Home Assistant panela instalatu, ezta ordua automatikoki jarri ere.
+## Zure pantaila
 
-**Izena.** Nola deituko den pantaila zure sarean, Bluetooth bidez eta proiektatzean. Etxean bat baino gehiago badituzu, jarri gelaren izena: Egongela, Sukaldea, Sarrera…
+**Nola ikusi nahi duzu pantaila?** Aukeratu hiruretako bat:
 
-## Zer instalatu nahi duzu
+| Aukera | Nolakoa den |
+| --- | --- |
+| **Android** (modu arrunta) | LineageOS-en hasiera, Home-ren itxurarekin, tableta bat bezala. Inork erabiltzen ez duenean, Ambientea ager daiteke |
+| **Home** (launcher modua) | Ordu handia, eguraldia eta albisteak; aplikazioak, tiradera batean. Inork erabiltzen ez duenean, berdin jarraitzen du |
+| **Cupertino** (launcher modua) | Ordua, eguraldia, egutegia eta etxea txarteletan. Inork erabiltzen ez duenean, esfera bat agertzen da pantaila osoan |
 
-Markatu erabiliko duzuna. Markatzen ez duzuna ez da instalatzen eta ez du lekurik hartzen.
+![Pantaila erabiltzeko hiru moduak: Android, Home eta Cupertino](../imagenes/capturas/eu/modo-de-pantalla.webp)
+
+Home eta Cupertino Home-ren launcherra dira, bakoitza bere itxurarekin. [Home-ren hasiera](inicio-de-home.md) gidan daude azalduta. Nahi duzunean aldatzen da **Pantaila modua** aukeran. **Aukera gehiago** atalean aukeratzen duzu nola mugitzen zaren pantailan: **Botoiak** erabiliz, ikusgai behean aplikazioetan (horrela dator), edo **Keinuak** erabiliz. Berehala aldatzen da. [Nola mugitu Home-n](moverte-por-home.md) gidan dago azalduta.
+
+Azpian, **Argia edo iluna** atalean, nola ikusiko den aukeratzen duzu: **Argia**, **Iluna** edo **Automatikoa**, gauez iluntzen dena, Ambientearen gauarekin batera. Cupertino argian dator, eta Home, ilunean. Ezarpenetarako eta gainerako aplikazioetarako ere balio du.
+
+**Zer ikusten da inork erabiltzen ez duenean?** Inork ukitu gabe denbora bat daramanean agertzen dena. Ukitzean, betikoa itzultzen da. Aukerak goian aukeratu duzunaren araberakoak dira:
+
+- Androidekin edo Homerekin: **Ordua eta eguraldia**, bideo-hondo baten gainean; **Ordua eta eguraldia, geldirik**, mugitzen ez den argazki baten gainean, gutxien kontsumitzen duena; edo **Tximinia**.
+- Cupertinorekin: **Bere esferak**. Hasierako pantailan bertan aldatzen dira.
+
+**Aukera gehiago** atalean: Androidekin, zenbat denboraren buruan agertzen den; Androidekin edo Homerekin, **Nola ikusten den**, atzealdea eta zer erakusten duen aukeratzeko; **Pantaila erabat itzali**, ezer piztuta ez uztea nahiago baduzu; **Ilundu pantaila denbora hau igarotakoan** (berez, 5 minutuz ukitu gabe distira jaisten da; ukitzean itzultzen da) eta **Distira iluntzean**; eta **Gaua eta distira**. Hau guztia gero Ambientea aplikazioan aldatzen da, pantaila erabat itzaltzea izan ezik: hori **Konfiguratu Home → Atsedena** aukeran dago.
+
+**Zer kontatu behar dizu Ambientek?** Androidekin agertzen da, Ambientea agertzea aukeratu baduzu. Zure hiria aukeratzen duzu, eta euriaren abisuak, hegazkinenak, albiste-buletina eta iratzargailua nahi dituzun. **Aukera gehiago** atalean, zer erakusten duen, albisteak, jakinarazpenak, jaiak eta zure lerroak. Dena gero Ambientea aplikazioan aldatzen da.
+
+## Ahotsa
+
+**Pantailarekin hitz egin nahi duzu?** Aukeratu nork erantzuten dizun. Aktibatzeko hitza pantailan entzuten da, Internetik gabe.
+
+| Aukera | Zer egiten duen |
+| --- | --- |
+| **Ez** | Ahots-laguntzailerik gabe |
+| **Home** | Alarmak, tenporizadoreak, eguraldia edo aplikazio bat irekitzea. Dena pantailan, Internetik gabe. Esaten duzuna ez da gordetzen, eta ez da pantailatik ateratzen |
+| **Beste ahots-aplikazio bat** | Beste laguntzaile baten aplikazioak erantzuten du, baduzu. Hitzaren ondoren esaten duzuna etxetik ateratzen da. Aplikazio hori zure kontuarekin eta **Google-ren app-ak** behar ditu, **Gehigarriak** atalean |
+| **Home Assistant** | Zure Home Assistant-ek erantzuten du, etxeko sarearen barruan |
+
+**Ez** ez den beste edozeinekin, Ahotsa aplikazioa instalatzen da eta pantailaren hizkuntza deskargatzen da. **Aukera gehiago** atalean, **Aktibatzeko hitza**, ezer ukitu gabe deitzeko. Dena [Ahotsa](voz.md) gidan duzu.
+
+## Gehigarriak
+
+**Zer gehiago egitea nahi duzu?** Piztu erabiliko duzuna: itzalita uzten duzuna ez da instalatzen, eta ez da martxan geratzen.
 
 | Aukera | Zertarako |
 | --- | --- |
-| Home Assistant panela | Zure panela pantaila osoan, piztean bere kasa irekitzen dena. Fully Kioskek erakusten du |
-| Etxeko bozgorailua | Pantailak etxeko gainerako bozgorailuekin batera jotzea, zure musika-zerbitzariarekin |
-| Pantaila ordenagailutik erabili | Pantaila beste ordenagailu batetik ikusi eta ukitzea |
-| F-Droid | Aplikazio libre eta doakoen denda |
-| Aurora Store | Google Playko aplikazioak Google konturik gabe |
-| Laguntza | Gida hau eta, zerbaitek huts egiten badu, kontatu eta erantzuna ikustea |
-| Monitor | Pantaila barrutik ikustea: prozesadorea, memoria, tenperaturak eta sarea |
+| Proiektatu | Zure iPhone, Mac, Windows edo Android-en ikusten eta entzuten dena, pantaila honetan. Piztean, **Hemendik jaso** atalean, zein gailutatik jaso aukeratzen duzu |
+| Bozgorailua zure mugikorrarentzat | Mugikorreko musika hemen entzuten da, Bluetooth bidez |
+| Web panela | Pantaila mugikorreko edo ordenagailuko nabigatzailetik kudeatzea, etxe barruan |
+| Google-ren app-ak | Google Play-ko aplikazioetarako, hala nola YouTube edo Netflix. 100 MB inguru memoria erabiltzen ditu martxan dagoen bitartean |
 
-Laguntza, F-Droid eta Aurora Store markatuta datoz; Monitor, ez. Laguntza eta Monitor gero beste edozein aplikazio bezala desinstalatzen dira.
+**Aukera gehiago** atalean:
 
-Panela edo bozgorailua markatzen badituzu, bi urrats gehiago agertzen dira:
+- **Aplikazio gehiago**: Monitor, [Arcade](arcade.md), Laguntza, **Home Assistant panela** (zure panela pantaila osoan, piztean bere kasa irekitzen dena), **Etxeko bozgorailua** (etxeko gainerako bozgorailuekin batera jotzen du, zure musika-zerbitzariarekin), **Kudeatu pantaila ordenagailutik**, F-Droid, Aurora Store eta, nahi badituzu, **Egutegia**, **Grabagailua**, **Musika** eta **Galeria**, aukeratzean deskargatzen direnak.
+- **Nork bidal dezakeen** Proiektatu aplikaziora. **Kodearekin lehen aldian** (horrela dator): Apple gailuek pantailan agertzen den lau zifrako kode bat idazten dute, eta besteek baimena eskatzen dute pantailan bertan. **Etxeko edonork**: zure sareko edozein gailuk bidaltzen du, galdetu gabe. **Pasahitzarekin**: Apple gailuek zuk aukeratzen duzun pasahitz bat erabiltzen dute.
+- **Adituentzat**: ziurtagiri propioak, arazketa (ADB) eta root-a. Bakoitzak bere azalpena du [Aurreratua](README.md#aurreratua) atalean.
 
-- **Home Assistant.** Laguntzaileak zure sarean bilatzen du. Aurkitzen ez badu, idatzi helbidea, adibidez `homeassistant.local:8123`. Zure Home Assistantek ziurtagiri propioa erabiltzen badu, gehitu **Aukera aurreratuak** atalean.
-- **Etxeko bozgorailua.** Aukeratu zure musika-zerbitzaria zerrendan edo idatzi haren helbidea.
+Home edo Cupertinorekin, gero **Etxea hasierako pantailan** agertzen da: konektatu zure Home Assistant, zure argiak eta gailuak ikusteko eta erabiltzeko. Eta pizten duzunak beste zerbait behar badu, hori ere galdetuko dizu: non dagoen zure Home Assistant (zure sarean bilatzen du; agertzen ez bada, idatzi helbidea, adibidez `homeassistant.local:8123`), etxeko bozgorailuaren musika-zerbitzaria, mugikorra nola parekatu eta zer dabilen Google-ren aplikazioekin.
 
-## Proiektatu eta pantaila atsedenean
+**Zure pribatutasuna.** **Mikrofonoa**, **Kamera** eta **Lagundu Home hobetzen**: nahi baduzu, pantailak egunean behin kontatzen du nola dagoen konfiguratuta. Aktibatuta dator, anonimoa da eta hor bertan desaktibatu dezakezu. **Aukera gehiago** atalean ikusten duzu zer bidaltzen den eta zer ez den inoiz bidaltzen.
 
-**Proiektatu.** Utzi pantaila honi iPhone-aren, Mac-aren, Windows ordenagailuaren edo Android mugikorraren irudia eta soinua jasotzen. Aukeratu nork bidal dezakeen:
+**Dena prest hasteko.** Berrikusi jarriko dena. Ukitu berrikusi nahi duzun lerroa eta, dena ondo dagoenean, sakatu **Hasi erabiltzen**.
 
-- **Kodearekin lehen aldian** (horrela dator): lehen aldian, Apple gailuek pantailan agertzen den lau zifrako kode bat idazten dute, eta besteek baimena eskatzen dute pantailan bertan.
-- **Etxeko edonork**: zure sarera konektatutako edozein gailuk bidaltzen du, galdetu gabe.
-- **Pasahitzarekin**: Apple gailuek zuk aukeratzen duzun pasahitz bat erabiltzen dute; besteek baimena eskatzen dute lehen aldian.
+Pantailak egiten ari dena esaten du. Bitartean, ez itzali eta ez deskonektatu. Zerbait ez bada ondo ateratzen, erakutsi egiten du, eta gainerakoa jarrita geratzen da. Ez da berrabiarazi behar, gailuaren MACa aldatzen baduzu izan ezik.
 
-Aktibatuta dator. Erabiliko ez baduzu, desaktibatu **Jaso pantaila honetan** eta Proiektatu kendu egiten da; nahi duzunean jar dezakezu berriro **Eguneratzeak → Home aplikazioak** aukeran, **Aukerakoak** atalean.
-
-**Pantaila atsedenean.** Zer gertatzen den inork ukitzen ez duenean:
-
-- **Pantaila-babeslea agertzen da**: ordua, eguraldia eta zure atzealdeak. Aukeratu zenbat denboraren buruan agertzen den eta zure hiria; hortik ateratzen dira eguraldia, euria eta hegazkinak.
-- **Dagoena geratzen da** (horrela dator): aurrean geratzen da panela edo irekita daukazun aplikazioa.
-
-Iratzargailuak bi kasuetan jotzen du.
-
-**Pantaila.** Distira eta, pantaila-babeslea erabiltzen ez baduzu, zenbat denboraren buruan itzaltzen den. Panel edo erloju gisa erabiltzen baduzu, aukeratu **Inoiz ez**.
-
-**Nabigazioa.** Nola mugitzen zaren pantailan: **Keinuak** erabiliz (horrela dator) edo **Botoiak** erabiliz, beti ikusgai behean. [Nola mugitu Home-n](moverte-por-home.md) gidan dago azalduta.
-
-## Pribatutasuna eta aukera aurreratuak
-
-**Pribatutasuna.** Mikrofonoa eta kamera erabil daitezkeen ala ez. Kamera desaktibatuta dator.
-
-**Lagundu Home hobetzen.** Nahi baduzu, pantailak egunean behin kontatzen du nola dagoen konfiguratuta eta eguneratzeak ondo doazen. Itzalita dator: aktibatzen baduzu bakarrik bidaltzen da. Urratsak esaten du zer bidaltzen den eta zer ez den inoiz bidaltzen.
-
-**Aukera aurreratuak.** IP finkoa, MAC helbidea, ziurtagiri propioak, ADB arazketa eta root-a. Behar ez badituzu, sakatu **Jarraitu**. Bakoitzak bere azalpena du [Aurreratua](README.md#aurreratua) atalean.
-
-## Laburpena
-
-Berrikusi dena. Ukitu lerro bat aldatzeko eta, dena ondo dagoenean, sakatu **Aplikatu**.
-
-Pantailak egiten ari dena esaten du. Bitartean, ez itzali eta ez deskonektatu. Zerbait ez bada ondo ateratzen, goian erakusten du eta laburpenera itzultzen uzten dizu; gainerakoa jarrita geratzen da. Amaitzean, sakatu **Hasi erabiltzen**. Ez da berrabiarazi behar.
+Laguntza, Monitor, Ahotsa, Web panela eta gainerako aukerakoak gero beste edozein aplikazio bezala desinstalatzen dira.
 
 ## Gero non aldatzen den
 
-| Zer | Non |
+Ia dena **Konfiguratu Home** aukeran aldatzen da: pantailak orain duena, hiru txarteletan: **Pantaila**, **Funtzioak** eta **Gailua**. Ukitu nahi duzuna eta aldatu: atzera egitean gordetzen da. **Desegin** aukerarekin zegoen bezala geratzen da. Hemendik irekitzen da:
+
+- **Ezarpenak** aplikazioan, **Konfiguratu Home** aukeran, lehen orrian.
+- Launcherrean, goiko menuko (Home) edo kontrol-zentroko (Cupertino) **Konfiguratu Home** botoiarekin.
+- Bere ikonoarekin, aplikazioen artean.
+
+![Konfiguratu Home: ukitu aldatu nahi duzuna](../imagenes/capturas/eu/configurar-home.webp)
+
+| Zer | Non, Konfiguratu Home aukeraz gain |
 | --- | --- |
+| Android, Home edo Cupertino | **Pantaila modua**: goiko menuan (Home), kontrol-zentroan (Cupertino) edo, Androidekin, ezarpen bizkorretan. [Web panelean](panel-web.md) ere bai |
 | Hizkuntza | Ezarpenak → Sistema → Hizkuntzak |
-| Testuaren tamaina | Ezarpenak → Pantaila → Letra-tamaina |
-| Wi-Fia | Ezarpenak → Sareak eta Internet |
+| Letraren tamaina | Ezarpenak → Pantaila → Letra-tamaina |
+| Wi-Fia | Ezarpenak → Sareak eta Internet, edo launcherraren goiko menuan |
 | Izena | Ezarpenak → Gailuari buruz → Gailuaren izena |
+| Atsedenari dagokiona | Ambientea aplikazioa |
+| Ahotsa | Ahotsa aplikazioa |
 | Proiektatu | Proiektatu aplikazioa |
-| Pantaila-babeslea | Pantaila-babeslea aplikazioa → Erabiltzeari uztean |
-| Distira eta itzaltzea | Ezarpenak → Pantaila |
 | Keinuak edo botoiak | Ezarpenak → Sistema → Keinuak → Sistemaren nabigazioa |
+| Aplikazio bat kendu edo berriro jarri | Eguneratzeak → Nire Home aplikazioak |
 | Lagundu Home hobetzen | Eguneratzeak aplikazioa → Ezarpenak |
-| ADB arazketa | Ezarpenak → Sistema → Garatzaileentzako aukerak |

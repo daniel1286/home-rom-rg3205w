@@ -1,6 +1,6 @@
 # Se unha actualización non se instala
 
-Se algo falla, Actualizacións di «Non se actualizou», en que versión segues e por que. As túas apps, axustes e datos non se tocan. Aquí tes que facer en cada caso.
+Se algo falla, Actualizacións di «Non se actualizou», en que versión segues e por que. As túas apps, axustes e datos non se tocan. Aquí tes que facer nos casos máis habituais.
 
 ## Que quere dicir cada aviso
 

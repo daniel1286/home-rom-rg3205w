@@ -1,6 +1,6 @@
 # House speaker
 
-With a music server at home, the screen plays in sync with the rest of your speakers. It uses the Snapcast app, which gets installed if you tick **House speaker** in the setup wizard.
+With a music server at home, the screen plays in sync with the rest of your speakers. It uses the Snapcast app, which gets installed if you turn on **Home speaker** in the setup wizard, under **Extras → More options → More apps**.
 
 ## What you need
 
@@ -16,7 +16,7 @@ In the setup wizard you choose the server from the list, or type its address, an
 
 ## Changing server
 
-Open the **Snapcast** app and choose the new server in its settings.
+In **Set up Home → Extras**, go on to “Where is your home music?” and choose the new server. If you only change it in the Snapcast app, the old one comes back when the screen is switched on.
 
 ## If there's no sound
 

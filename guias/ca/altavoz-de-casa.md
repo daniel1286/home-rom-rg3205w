@@ -1,6 +1,6 @@
 # Altaveu de casa
 
-Amb un servidor de música a casa, la pantalla sona alhora que la resta d'altaveus, sincronitzada amb ells. Fa servir l'app Snapcast, que s'instal·la si marques **Altaveu de casa** a l'assistent.
+Amb un servidor de música a casa, la pantalla sona alhora que la resta d'altaveus, sincronitzada amb ells. Fa servir l'app Snapcast, que s'instal·la si encens **Altaveu de casa** a l'assistent, a **Extres → Més opcions → Més apps**.
 
 ## El que cal
 
@@ -16,7 +16,7 @@ A l'assistent tries el servidor de la llista, o n'escrius l'adreça, i la pantal
 
 ## Canviar de servidor
 
-Obre l'app **Snapcast** i tria el servidor nou a la seva configuració.
+A **Configura Home → Extres**, passa a «On és la música de casa?» i tria el servidor nou. Si el canvies només a l'app Snapcast, en engegar la pantalla torna el d'abans.
 
 ## Si no sona
 

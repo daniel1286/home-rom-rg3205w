@@ -20,4 +20,4 @@ Recovery modua sistema txiki bat da, Home-ren ordez abiarazten dena eguneratzeak
 
 ## Recovery moduan geratzen bada
 
-Recovery moduak instalatzean errore bat egon dela abisatzen badu, ukitu **Reiniciar → Sistema**. Abiaraztean, Eguneratzeak aplikazioak zer gertatu den esaten du: [Eguneratze bat instalatzen ez bada](si-no-se-instala.md) gidan duzu. Pantaila jada abiarazten ez bada, [instalatu berriro Home](volver-a-instalar.md).
+Recovery moduak instalatzean errore bat egon dela abisatzen badu, ukitu **Reiniciar sistema**. Abiaraztean, Eguneratzeak aplikazioak zer gertatu den esaten du: [Eguneratze bat instalatzen ez bada](si-no-se-instala.md) gidan duzu. Pantaila jada abiarazten ez bada, [instalatu berriro Home](volver-a-instalar.md).

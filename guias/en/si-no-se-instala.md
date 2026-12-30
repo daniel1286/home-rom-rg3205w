@@ -1,6 +1,6 @@
 # If an update won't install
 
-If something fails, Updates says “Not updated”, which version you're still on and why. Your apps, settings and data aren't touched. Here's what to do in each case.
+If something fails, Updates says “Not updated”, which version you're still on and why. Your apps, settings and data aren't touched. Here's what to do in the most common cases.
 
 ## What each message means
 

@@ -1,6 +1,6 @@
 # Eguneratze bat instalatzen ez bada
 
-Zerbaitek huts egiten badu, Eguneratzeak aplikazioak «Ez da eguneratu» dio, zein bertsiotan jarraitzen duzun eta zergatik. Zure aplikazioak, ezarpenak eta datuak ez dira ukitzen. Hemen duzu kasu bakoitzean zer egin.
+Zerbaitek huts egiten badu, Eguneratzeak aplikazioak «Ez da eguneratu» dio, zein bertsiotan jarraitzen duzun eta zergatik. Zure aplikazioak, ezarpenak eta datuak ez dira ukitzen. Hemen duzu kasu ohikoenetan zer egin.
 
 ## Ohar bakoitzak zer esan nahi duen
 

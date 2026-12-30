@@ -1,6 +1,6 @@
 # Altavoz de casa
 
-Con un servidor de música en casa, la pantalla suena a la vez que el resto de altavoces, sincronizada con ellos. Usa la app Snapcast, que se instala si marcas **Altavoz de casa** en el asistente.
+Con un servidor de música en casa, la pantalla suena a la vez que el resto de altavoces, sincronizada con ellos. Usa la app Snapcast, que se instala si enciendes **Altavoz de casa** en el asistente, en **Extras → Más opciones → Más apps**.
 
 ## Lo que hace falta
 
@@ -16,7 +16,7 @@ En el asistente eliges el servidor de la lista, o escribes su dirección, y la p
 
 ## Cambiar de servidor
 
-Abre la app **Snapcast** y elige el nuevo servidor en sus ajustes.
+En **Configurar Home → Extras**, pasa a «¿Dónde está la música de casa?» y elige el nuevo servidor. Si lo cambias solo en la app Snapcast, al encender la pantalla vuelve el de antes.
 
 ## Si no suena
 

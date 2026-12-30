@@ -20,4 +20,4 @@ El recovery es un pequeño sistema aparte que arranca en lugar de Home para inst
 
 ## Si se queda en el recovery
 
-Si el recovery avisa de un error al instalar, toca **Reiniciar → Sistema**. Al arrancar, Actualizaciones dice qué ha pasado: lo tienes en [Si una actualización no se instala](si-no-se-instala.md). Si la pantalla ya no arranca, [vuelve a instalar Home](volver-a-instalar.md).
+Si el recovery avisa de un error al instalar, toca **Reiniciar sistema**. Al arrancar, Actualizaciones dice qué ha pasado: lo tienes en [Si una actualización no se instala](si-no-se-instala.md). Si la pantalla ya no arranca, [vuelve a instalar Home](volver-a-instalar.md).

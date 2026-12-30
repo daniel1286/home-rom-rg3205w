@@ -1,6 +1,6 @@
 # Moverte por Home
 
-Home manéxase con xestos, como os móbiles de agora: abaixo non hai botóns, só unha barriña. Se prefires os tres botóns de sempre, cámbiase nun momento.
+Home vén cos tres botóns de sempre abaixo. Se prefires os xestos, como nos móbiles de agora, con só unha barriña, cámbiase nun momento. O propio do inicio de Home, cos seus temas, tes en [O inicio de Home](inicio-de-home.md).
 
 ## Con xestos
 
@@ -11,11 +11,13 @@ Home manéxase con xestos, como os móbiles de agora: abaixo non hai botóns, s�
 | Ver as apps recentes | Esvara cara arriba desde a barriña, detente a media pantalla e mantén o dedo un momento |
 | Volver á app anterior | Esvara cara á esquerda ou cara á dereita sobre a barriña |
 
+![O inicio de Home, coa barriña dos xestos abaixo](../imagenes/capturas/gl/inicio.webp)
+
 Nas apps a pantalla completa, a barriña agóchase. Esvara desde o bordo de abaixo para que apareza e repite o xesto.
 
 ## Con botóns
 
-Abaixo aparecen tres botóns, sempre á vista:
+Abaixo aparecen tres botóns nas apps:
 
 | Botón | Que fai |
 | --- | --- |
@@ -34,5 +36,9 @@ Cambia ao momento, sen reiniciar.
 ## Notificacións e configuración rápida
 
 - Esvara cara abaixo desde a parte máis alta para ver as notificacións.
-- Volve esvarar cara abaixo para abrir a configuración rápida: wifi, Bluetooth, brillo e máis.
+- Volve esvarar cara abaixo para abrir a configuración rápida: Internet, Bluetooth, micrófono, Non molestar e Proxectar na primeira fila, e debaixo **Modo de pantalla**, **Lareira** e máis.
 - Para pechala, esvara cara arriba ou volve atrás.
+
+![No inicio, de arriba sae o menú de Home: wifi, Bluetooth, micrófono, Non molestar e máis](../imagenes/capturas/gl/menu-de-arriba.webp)
+
+Co modo launcher, mentres se ve o inicio, ese xesto abre o menú de arriba de Home (ou, con Cupertino, o centro de control), que ten o mesmo. Nas demais apps, a barra de arriba funciona coma sempre.

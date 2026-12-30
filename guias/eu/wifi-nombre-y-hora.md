@@ -18,7 +18,7 @@ IP finkoa jartzeko edo MAC helbidea aldatzeko, begiratu [IP finkoa, MAC helbidea
 1. Ireki **Ezarpenak → Gailuari buruz → Gailuaren izena**.
 2. Idatzi izen berria eta sakatu **Ados**.
 
-Izen horrekin ikusten da pantaila Bluetooth bidez eta proiektatzean, Proiektatu aplikazioan beste bat jarri ez badiozu behintzat.
+**Konfiguratu Home → Wifia eta izena** aukeran ere aldatzen da, **Pantailaren izena** atalean. Izen horrekin ikusten da pantaila Bluetooth bidez eta proiektatzean, Proiektatu aplikazioan beste bat jarri ez badiozu behintzat.
 
 ## Ordua
 
@@ -28,4 +28,4 @@ Pantailak ez du erlojuarentzako pilarik: Internetetik hartzen du ordua. **Ezarpe
 - **Ordu-zona**: zurea. Eskuz aukeratzen baduzu, udako ordutegira bere kasa aldatzen da.
 - **Erabili 24 orduko formatua**: aktibatu edo ez, nahiago duzun bezala.
 
-Pantaila-babeslearen ordu-formatua bere aplikazioan aukeratzen da, **Pantaila → Ordua** atalean.
+Androiden hasierarekin, Ambientearen ordu-formatua bere aplikazioan aukeratzen da, **Pantaila → Ordua** atalean. Home eta Cupertinorekin, hemengoak balio du.

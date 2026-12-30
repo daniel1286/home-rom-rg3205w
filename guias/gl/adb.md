@@ -9,9 +9,9 @@ ADB permite manexar a pantalla desde un ordenador con ordes: instalar apps, ver 
 
 ### No asistente
 
-En **Opcións avanzadas → Depuración (ADB)**. Queda activado por USB e por wifi, e a túa rede queda aceptada para a depuración sen fíos.
+En **Extras**, abre **Máis opcións** e, en **Para expertos**, **Depuración (ADB)**. Activa **Depuración por USB** e, se a queres sen cable, **Depuración pola rede**. Debaixo aparece o enderezo para conectarte, sempre co porto 5555. Vén apagada. Despois cámbiase igual en **Configurar Home**, na fila **Extras**.
 
-### Despois, desde Configuración
+### Desde Configuración
 
 1. En **Configuración → Acerca do dispositivo**, toca sete veces **Número de compilación**. Aparecen as **Opcións de programador**.
 2. Entra en **Configuración → Sistema → Opcións de programador**.
@@ -19,18 +19,15 @@ En **Opcións avanzadas → Depuración (ADB)**. Queda activado por USB e por wi
 
 A primeira vez que se conecte un ordenador, a pantalla pregunta se o autorizas.
 
-## Por wifi
+## Pola rede
 
-1. En **Opcións de programador**, entra en **Depuración sen fíos**.
-2. Toca **Vincular dispositivo cun código de vinculación**.
-3. No ordenador, escribe o enderezo, o porto e o código que aparecen na pantalla:
+Con **Depuración pola rede** acendida no asistente, a pantalla escoita sempre no porto 5555 e segue así despois de reiniciar. No ordenador:
 
-| Paso | Orde |
-| --- | --- |
-| Vincular, só a primeira vez | `adb pair <IP>:<porto de vinculación> <código>` |
-| Conectar | `adb connect <IP>:<porto>` |
+`adb connect <IP da pantalla>:5555`
 
-O porto para conectar cambia cada vez que se activa: mírao en **Depuración sen fíos**.
+A primeira vez, a pantalla pregunta se autorizas ese ordenador. A IP aparece no asistente, debaixo do interruptor.
+
+Se prefires a **Depuración sen fíos** de Android, en **Opcións de programador**, vincúlase cun código (`adb pair`) e o seu porto cambia cada vez que se activa.
 
 ## Por cable
 
@@ -41,4 +38,4 @@ Fai falta o mesmo cable que para instalar Home: no Rev5, co adaptador ao conecto
 
 ## Apagalo
 
-En **Opcións de programador**, desactiva **Depuración por USB** e **Depuración sen fíos**.
+En **Configurar Home → Extras → Para expertos → Depuración (ADB)**, apaga **Depuración pola rede** e **Depuración por USB**. Se usaches a de Android, desactiva tamén **Depuración sen fíos** en **Opcións de programador**.

@@ -7,7 +7,7 @@ Root-arekin, baimena ematen diezun aplikazioek sistema osoa alda dezakete. Home-
 
 ## Laguntzailean aktibatu
 
-**Aukera aurreratuak → Root (Magisk)** atalean, aktibatu **Baimendu root Magisk-ekin**. Aplikatzean, Magisk aplikazioa instalatzen da.
+**Gehigarriak** atalean, ireki **Aukera gehiago** eta, **Adituentzat** atalean, **Root (Magisk)**. Aktibatu **Baimendu root Magisk-ekin**. Aplikatzean, Magisk aplikazioa instalatzen da. Gero, era berean aldatzen da **Konfiguratu Home → Gehigarriak** aukeran.
 
 Hortik aurrera, aplikazio batek root-a eskatzen duen bakoitzean, Magisk-ek galdetu egiten dizu eman aurretik. Galdetu gabe jasotzen duen bakarra Fully Kiosk da, Home Assistant panela erabiltzen baduzu.
 

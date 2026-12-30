@@ -18,7 +18,7 @@ Per posar una IP fixa o canviar l'adreça MAC, mira [IP fixa, MAC i certificats]
 1. Obre **Configuració → Informació del dispositiu → Nom del dispositiu**.
 2. Escriu el nou i toca **D'acord**.
 
-És el nom amb què es veu la pantalla per Bluetooth i quan hi projectes, tret que a Projectar n'hi hagis posat un altre.
+També es canvia a **Configura Home → Wi-Fi i nom**, a **Nom de la pantalla**. És el nom amb què es veu la pantalla per Bluetooth i quan hi projectes, tret que a Projectar n'hi hagis posat un altre.
 
 ## L'hora
 
@@ -28,4 +28,4 @@ La pantalla no té pila per al rellotge: pren l'hora d'Internet. A **Configuraci
 - **Zona horària**: la teva. Si la tries a mà, canvia sola a l'horari d'estiu.
 - **Format de 24 hores**: activa'l o no, com prefereixis.
 
-El format de l'estalvi de pantalla es tria a la seva app, a **Pantalla → Hora**.
+Amb l'inici d'Android, el format d'Ambiente es tria a la seva app, a **Pantalla → Hora**. Amb Home i Cupertino val el d'aquí.

@@ -9,9 +9,9 @@ ADB permet controlar la pantalla des d'un ordinador amb ordres: instal·lar apps
 
 ### A l'assistent
 
-A **Opcions avançades → Depuració (ADB)**. Queda activat per USB i per Wi-Fi, i la teva xarxa queda acceptada per a la depuració sense fil.
+A **Extres**, obre **Més opcions** i, a **Per a experts**, **Depuració (ADB)**. Activa **Depuració per USB** i, si la vols sense cable, **Depuració per la xarxa**. A sota surt l'adreça per connectar-t'hi, sempre amb el port 5555. Ve apagada. Després es canvia igual a **Configura Home**, a la fila **Extres**.
 
-### Després, des de Configuració
+### Des de Configuració
 
 1. A **Configuració → Informació del dispositiu**, toca set vegades **Número de compilació**. Apareixen les **Opcions per a desenvolupadors**.
 2. Entra a **Configuració → Sistema → Opcions per a desenvolupadors**.
@@ -19,18 +19,15 @@ A **Opcions avançades → Depuració (ADB)**. Queda activat per USB i per Wi-Fi
 
 La primera vegada que s'hi connecti un ordinador, la pantalla pregunta si l'autoritzes.
 
-## Per Wi-Fi
+## Per la xarxa
 
-1. A **Opcions per a desenvolupadors**, entra a **Depuració sense fil**.
-2. Toca **Vincula el dispositiu amb un codi de vinculació**.
-3. A l'ordinador, escriu l'adreça, el port i el codi que surten a la pantalla:
+Amb **Depuració per la xarxa** activada a l'assistent, la pantalla escolta sempre al port 5555 i continua així després de reiniciar. A l'ordinador:
 
-| Pas | Ordre |
-| --- | --- |
-| Vincular, només la primera vegada | `adb pair <IP>:<port de vinculació> <codi>` |
-| Connectar | `adb connect <IP>:<port>` |
+`adb connect <IP de la pantalla>:5555`
 
-El port per connectar canvia cada vegada que s'activa: mira'l a **Depuració sense fil**.
+La primera vegada, la pantalla pregunta si autoritzes aquest ordinador. La IP surt a l'assistent, a sota de l'interruptor.
+
+Si prefereixes la **Depuració sense fil** d'Android, a **Opcions per a desenvolupadors**, es vincula amb un codi (`adb pair`) i el seu port canvia cada vegada que s'activa.
 
 ## Per cable
 
@@ -41,4 +38,4 @@ Cal el mateix cable que per instal·lar Home: al Rev5, amb l'adaptador al connec
 
 ## Apagar-lo
 
-A **Opcions per a desenvolupadors**, desactiva **Depuració per USB** i **Depuració sense fil**.
+A **Configura Home → Extres → Per a experts → Depuració (ADB)**, apaga **Depuració per la xarxa** i **Depuració per USB**. Si vas fer servir la d'Android, desactiva també **Depuració sense fil** a **Opcions per a desenvolupadors**.

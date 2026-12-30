@@ -4,12 +4,12 @@ Quan surt una versió nova de Home, l'app Actualitzacions t'avisa. Tu decideixes
 
 ## Quan hi ha una versió nova
 
-Surt un avís: «Home … disponible». No s'instal·la res sense que ho demanis.
+Surt un avís: «Home … disponible». No es baixa sense que ho demanis.
 
 1. Toca l'avís o obre l'app **Actualitzacions**. També és a **Configuració → Sistema → Actualitzacions del sistema**.
 2. Llegeix les novetats de la versió i toca **Baixa**. Es veu el que porta baixat i el que falta.
 3. En acabar, l'app comprova que el paquet ha arribat sencer, que l'ha signat Home, que és per a aquest aparell i que és més nou que el teu.
-4. Toca **Instal·la i reinicia**.
+4. Toca **Instal·la i reinicia**. Si no toques res, s'instal·la sola al cap de 60 segons. Per deixar-ho per a després, toca **Ajorna 1 h** o **Aquesta nit**, que la instal·la a les 4:00.
 
 La pantalla es reinicia al recovery, que instal·la la versió i mostra com va. Triga uns minuts. Després torna sola a Home i surt l'avís «Home s'ha actualitzat».
 
@@ -18,13 +18,17 @@ La pantalla es reinicia al recovery, que instal·la la versió i mostra com va. 
 
 ## Les novetats
 
-Si la versió nova porta alguna cosa per configurar, en arrencar s'obre «Novetats» amb els seus passos. Ho pots fer en aquell moment o tocar **Més tard**: tornarà a sortir a la propera arrencada.
+En arrencar amb la versió nova, a Actualitzacions hi diu «Tot a punt». Toca **Continua** i s'obren les «Novetats»: el que és nou, agrupat per temes. **Mostra** et porta on es canvia, **Encén** et porta on s'encén el que va apagat, **Prova-ho** obre l'app que ho porta i **Instal·la** la busca a F-Droid. Quan acabis, toca **Fet**.
 
-Just després d'actualitzar, Actualitzacions també mostra **Veure novetats**, per veure-les quan vulguis.
+![Les novetats de la versió que tens, a Actualitzacions](../imagenes/capturas/ca/novedades.webp)
+
+Per tornar-les a veure quan vulguis, obre **Actualitzacions** i toca **Novetats d'aquesta versió**.
 
 ## Cercar a mà
 
-A **Actualitzacions**, toca **Cerca ara**. Si estàs al dia, hi diu «Tens l'última versió» i quan va cercar per última vegada.
+A **Actualitzacions**, toca **Cerca ara**. Si estàs al dia, hi diu «Al dia» i quan va cercar per última vegada.
+
+![Actualitzacions, al dia: la versió que tens i el botó per cercar](../imagenes/capturas/ca/actualizaciones.webp)
 
 Cada quant cerca sola es tria a [Cerca automàtica i «Ajuda a millorar Home»](busqueda-y-ayudar.md).
 

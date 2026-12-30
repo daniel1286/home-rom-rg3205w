@@ -1,6 +1,6 @@
 # Monitor
 
-Monitor amosa en directo como vai a pantalla por dentro: o procesador, a memoria, as temperaturas, a rede e as versións. É opcional: márcase no asistente e pódese desinstalar.
+Monitor amosa en directo como vai a pantalla por dentro: o procesador, a memoria, as temperaturas, a rede e as versións. É opcional: acéndese no asistente e pódese quitar.
 
 ## O que amosa
 
@@ -8,10 +8,12 @@ Monitor amosa en directo como vai a pantalla por dentro: o procesador, a memoria
 | --- | --- |
 | Resumo | Se algo vai mal ou todo está en orde, e unha baldosa por cousa. Cada baldosa leva á súa sección |
 | Rendemento | O uso do procesador do último minuto, cada núcleo, os gráficos e as temperaturas |
-| Memoria | A memoria en uso, as apps que máis gastan e o espazo de almacenamento |
+| Memoria | A memoria en uso, a comprimida, as apps que máis gastan e o espazo de almacenamento |
 | Rede | A wifi, o sinal, a velocidade, os enderezos e o tráfico |
-| Aparello | As pezas: procesador, gráficos, pantalla, son e conexións |
+| Aparello | As pezas: procesador, gráficos, memoria, almacenamento, pantalla, vídeo, conexións e son |
 | Sistema | As versións de Home e de Android, o tempo que leva acendida e as apps e servizos de Home |
+
+![Monitor, en Resumo: procesador, temperatura, memoria e rede dunha ollada](../imagenes/capturas/gl/monitor.webp)
 
 Só le mentres a tes diante: pechada non gasta nada.
 
@@ -27,4 +29,4 @@ En **Resumo**, toca **Crear informe**. Copia un resumo de como está a pantalla 
 
 ## Se non a tes
 
-Nunha instalación nova márcase en **Que queres instalar**. Se actualizaches desde unha versión anterior, ofrécese nas novidades da 2.1. Se non a marcaches, ou a quitaches, ponse desde **Actualizacións → Apps de Home → Opcionais**.
+Nunha instalación nova acéndese no asistente, en **Extras → Máis opcións → Máis apps**. Se actualizaches desde unha versión anterior, ofrécese nas novidades. Se non a marcaches, ou a quitaches, ponse desde **Actualizacións → As miñas apps de Home → Quitadas**.

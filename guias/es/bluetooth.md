@@ -1,6 +1,6 @@
 # Altavoz o auriculares Bluetooth
 
-La pantalla puede sonar por un altavoz o unos auriculares Bluetooth, y también funcionan teclados y mandos.
+La pantalla puede sonar por un altavoz o unos auriculares Bluetooth, y también funcionan teclados y mandos. O al revés: hacer de altavoz para tu móvil.
 
 ## Emparejar
 
@@ -24,7 +24,17 @@ En **Ajustes → Dispositivos conectados**:
 | Altavoces y auriculares | Suena todo lo de la pantalla, en estéreo, y se ve su batería |
 | Mandos del altavoz | Pausa, siguiente y volumen |
 | Teclados y ratones | Como en cualquier tablet |
-| Llamadas | No van por Bluetooth: un auricular con micrófono solo suena |
+| Llamadas | Las del móvil conectado se contestan en la pantalla. A un auricular no pasan: solo suena. Con dos móviles conectados, contestar aquí la llamada de uno puede cortar o dejar en espera la del otro |
+
+## Altavoz para tu móvil
+
+Con **Altavoz para tu móvil**, la pantalla recibe por Bluetooth la música del móvil y la saca por sus altavoces. Se enciende en el asistente, en **Extras**, o después en **Configurar Home → Extras** o en el [Panel web](panel-web.md).
+
+1. En **Configurar Home → Extras** o en el Panel web, toca **Hacer visible 2 minutos**, o abre **Ajustes → Dispositivos conectados → Vincular nuevo dispositivo** en la pantalla.
+2. En el móvil, busca la pantalla en su Bluetooth y elígela. La confirmación sale en la pantalla.
+3. Pon música en el móvil: suena aquí.
+
+Es una cosa o la otra: mientras recibe del móvil, la pantalla no envía su sonido a un altavoz ni a unos auriculares Bluetooth. Un vídeo del móvil se verá algo desacompasado, porque el sonido por Bluetooth llega con un pequeño retraso.
 
 ## Si se desconecta
 

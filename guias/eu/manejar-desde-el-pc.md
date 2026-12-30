@@ -1,6 +1,6 @@
 # Pantaila ordenagailutik erabili
 
-droidVNC-NG aplikazioarekin, pantaila ordenagailuan ikusten duzu, eta saguarekin eta teklatuarekin erabiltzen duzu, ukituko bazenu bezala. Laguntzailean **Pantaila ordenagailutik erabili** markatzen baduzu instalatzen da.
+droidVNC-NG aplikazioarekin, pantaila ordenagailuan ikusten duzu, eta saguarekin eta teklatuarekin erabiltzen duzu, ukituko bazenu bezala. Laguntzailean **Kudeatu pantaila ordenagailutik** pizten baduzu instalatzen da, **Gehigarriak → Aukera gehiago → Aplikazio gehiago** atalean.
 
 ## Jarri pasahitza
 

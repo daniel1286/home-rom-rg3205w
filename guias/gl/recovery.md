@@ -20,4 +20,4 @@ O recovery é un pequeno sistema á parte que arrinca no canto de Home para inst
 
 ## Se queda no recovery
 
-Se o recovery avisa dun erro ao instalar, toca **Reiniciar → Sistema**. Ao arrincar, Actualizacións di que pasou: tes isto en [Se unha actualización non se instala](si-no-se-instala.md). Se a pantalla xa non arrinca, [volve instalar Home](volver-a-instalar.md).
+Se o recovery avisa dun erro ao instalar, toca **Reiniciar sistema**. Ao arrincar, Actualizacións di que pasou: tes isto en [Se unha actualización non se instala](si-no-se-instala.md). Se a pantalla xa non arrinca, [volve instalar Home](volver-a-instalar.md).

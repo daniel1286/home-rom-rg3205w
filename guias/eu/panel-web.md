@@ -4,9 +4,9 @@ Web panelarekin pantaila nola dagoen ikusten duzu eta bere ezarpenak aldatzen di
 
 ## Nola piztu
 
-- **Laguntzailean**, markatu **Web panela** **Zer instalatu nahi duzu** urratsean. Instalatuta eta piztuta geratzen da.
-- **2.0 bertsiotik eguneratu bazenuen**, 2.1 bertsioaren berritasunetan eskaintzen da: **Instalatu eta piztu web panela**.
-- **Markatu ez bazenuen**, jarri **Eguneratzeak → Home aplikazioak → Aukerakoak** ataletik, **Jarri** sakatuta. Itzalita jartzen da.
+- **Laguntzailean**, piztu **Web panela** **Gehigarriak** atalean. Instalatuta eta piztuta geratzen da.
+- **2.0 bertsiotik eguneratu bazenuen**, berritasunetan eskaintzen da, **Web panela** atalean, **Piztu** botoiarekin: **Gehigarriak** atalera eramaten zaitu, eta han pizten duzu.
+- **Markatu ez bazenuen**, jarri **Eguneratzeak → Nire Home aplikazioak → Kenduak** ataletik, **Instalatu** sakatuta. Itzalita jartzen da.
 - **Dagoeneko baduzu**, ireki **Web panela** aplikazioa eta aktibatu **Piztuta**, goian eskuinean.
 
 Piztuta dagoen bitartean, ohar finko bat dago, «Web panela piztuta», **Itzali** botoiarekin.
@@ -15,7 +15,7 @@ Piztuta dagoen bitartean, ohar finko bat dago, «Web panela piztuta», **Itzali*
 
 1. Pantailan, ireki **Web panela** aplikazioa. **Ireki panela** atalean helbidea eta QR kode bat agertzen dira.
 2. Eskaneatu kodea mugikorrarekin, edo idatzi helbidea agertzen den bezala, amaierako `:8443` eta guzti. `https://` gabe idazten baduzu, pantailak bertsio segurura eramango zaitu bere kasa.
-3. Lehen aldian, nabigatzaileak abisatzen du ziurtagiria ez dela autoritate ezagun batena. Normala da: pantaila honena da. Egiaztatu bere hatz-marka (SHA-256) aplikaziokoa dela; **Ireki panela** atalean dago, helbidearen azpian. Nabigatzailean ikusteko, ukitu abisua edo helbidearen ondoko giltzarrapoa, eta ireki ziurtagiriaren xehetasunak. Bat badator, jarraitu.
+3. Lehen aldian, nabigatzaileak abisatzen du ziurtagiria ez dela autoritate ezagun batena. Normala da: pantaila honena da. Egiaztatu bere hatz-marka (SHA-256) aplikaziokoa dela: **Ireki panela** atalean dago, **Xehetasun gehiago** ukitzean. Nabigatzailean ikusteko, ukitu abisua edo helbidearen ondoko giltzarrapoa, eta ireki ziurtagiriaren xehetasunak. Bat badator, jarraitu.
 4. **Parekatu nabigatzaile hau** atalean, ukitu **Eskatu kodea**. Pantailan 6 zifrako kodea agertzen da; 2 minutuz balio du.
 5. Idatzi **Pantailako kodea** eremuan. Nahi baduzu, jarri izen bat gailuari, gero zerrendan ezagutzeko.
 6. Ukitu **Parekatu**.
@@ -29,16 +29,29 @@ Panelean zaude. Hurrengo aldietan, nabigatzaile hori zuzenean sartzen da, koderi
 
 | Atala | Zer dago |
 | --- | --- |
-| Egoera | Bertsioa, tenperatura, prozesadorea, memoria, Wi-Fia eta piztuta daraman denbora |
-| Pantaila eta soinua | Distira, pantaila itzali edo piztu, testuaren tamaina, eta musikaren eta alarmen bolumena |
-| Pantaila-babeslea | Agertzen den ala ez, zenbat denboraren buruan, eta eguraldiaren hiria |
-| Proiektatu | Piztu edo itzali, nork bidal dezakeen, eta jasotzen ari dena moztu |
-| Eguneratzeak | Eguneratuta dagoen, orain bilatu, eta zenbatean behin bilatzen duen bere kasa. Instalatzeko, beti pantailan berretsi behar da |
-| Gailuak | Parekatutako nabigatzaileak, azken aldiz noiz erabili ziren, eta haiek kentzea |
-| Azken aldaketak | Paneletik zer aldatu den, eta zein gailutatik |
-| Berrabiarazi | Nabigatzailean bi aldiz berretsita, eta pantailan 15 segundoko atzerako kontaketarekin, **Utzi** botoiarekin |
+| Orain | Zer ikusten den pantailan, eta ondo doan edo zerbait begiratu behar den. Ukitu batean: pantaila, **Tximinia**, **Ez molestatu**, **Mikrofonoa**, **Proiektatu** eta **Iratzargailua**. Baita distira, bolumena eta jotzen ari den musika ere |
+| Pantaila | Nola ikusi nahi duzun: Android, Home edo Cupertino. Cupertinorekin, **Esfera**; Homerekin, zer pieza agertzen diren. Eta atsedenean ikusten dena: eguraldirako hiria, gaua eta distira, euria eta hegaldiak eta **Jaiak eta urtebetetzeak**. Atzealdea eta albisteak Androidekin eta Homerekin agertzen dira; erlojua eta diseinua, Androidekin bakarrik. Gainera, **Letra** eta **Iratzargailua** |
+| Ahotsa eta soinua | Nork erantzuten dizun, aktibazio-hitza, Ahotsaren hizkuntzak, alarmen bolumena eta **Bozgorailua zure mugikorrarentzat** |
+| Proiektatu | Piztu edo itzali, nork bidal dezakeen, jasotzen ari dena moztu eta **Bidali telebistara** |
+| Jokoak | [Arcade](arcade.md) pantailan badago: jokoak igo, han ireki, partiden kopia gorde edo itzuli, bildumak eta ezabatu |
+| Bertsioak | Home eguneratuta dagoen, bertsio berria deskargatu eta instalatu, eta zenbatean behin bilatzen duen bere kasa. Eta **Homeren aplikazioak**, bakoitza bere egoerarekin, jartzeko, kentzeko, gelditzeko edo berrabiarazteko |
+| Sistema | Nola dabilen barrutik, **Androiden erregistroa**, datu pertsonalik gabe, **Hizkuntza, ordua eta izena**, **Pribatutasuna**, nor sartzen den panelean, azken aldaketak eta **Berrabiarazi…**, nabigatzailean bi aldiz berretsita eta pantailan 15 segundoko atzerako kontaketarekin, **Utzi** botoiarekin |
+| Laguntza | Goiko botoiarekin: **Homeren eskuliburua**, Laguntza aplikazioko bera, orriaren hizkuntzan bilatu eta irakurtzeko. Laguntza aplikazioa pantailan baduzu, baita **Kontatu arazo bat** eta **Nire txostenak** ere |
 
-Paneletik inoiz egin ezin dena: Wi-Fia edo bere pasahitza, ADB arazketa, root-a edo ziurtagiriak aldatu; aplikazioak instalatu edo kendu; sistemaren erregistroa ikusi; kamera edo mikrofonoa erabili.
+Paneletik inoiz egin ezin dena: Wi-Fia edo bere pasahitza, ADB arazketa, root-a edo ziurtagiriak aldatu; Homerenak ez diren aplikazioak jarri edo kendu; kamera erabili edo mikrofonotik entzun.
+
+## Kontatu arazo bat nabigatzailetik
+
+**Laguntza → Kontatu arazo bat** atalean, akats bat kontatzen duzu pantailara joan gabe. Ez du nabigatzaileak bidaltzen: pantailako Laguntza aplikazioak bidaltzen du, han kontatuko bazenu bezala, eta bere **Nire txostenak** zerrendan geratzen da.
+
+1. **Zeri buruzkoa da?** atalean, aukeratu huts egiten duen Homeren zatia.
+2. **Zer gertatzen da** atalean, kontatu zer egiten ari zinen, zer espero zenuen eta zer gertatu den.
+3. Nahi baduzu, markatu **Erantsi sistemaren erregistroa**.
+4. Ukitu **Berrikusi**. **Honela bidaltzen da** atalean, pantailatik aterako dena ikusten duzu zehazki, posta elektronikorik, web helbiderik, IP edo MAC helbiderik, etxeko sarearen izenik eta sarbide-gakorik gabe.
+5. Ukitu **Bidali**. Kode bat ematen dizu, `H-7K3Q2M` bezalakoa. Erantzuna **Nire txostenak** atalean agertzen da, hemen eta Laguntza aplikazioan.
+
+> [!NOTE]
+> Laguntza aplikazioa pantailan ez badago, zati hau ez da agertzen; eskuliburua, bai. Gehiago: [Kontatu arazo bat](contar-un-problema.md).
 
 ## Seguru etxe barruan
 
@@ -55,19 +68,21 @@ Paneletik inoiz egin ezin dena: Wi-Fia edo bere pasahitza, ADB arazketa, root-a 
 | «Hori ez da kodea. … saiakera geratzen dira.» | Begiratu ondo pantailako kodea eta idatzi berriro |
 | «Kodea iraungi da. Eskatu beste bat.» | 2 minutuak igaro dira: ukitu berriro **Eskatu kodea** |
 | «Saiakera gehiegi kode horrekin. Eskatu beste bat.» | Eskatu kode berri bat |
+| «Gailu honi ez zaio saiakerarik geratzen kode honekin…» | Gailu bakoitzak 2 saiakera ditu kode bakoitzeko. Itxaron iraungi arte, 2 minutu, eta eskatu beste bat |
+| «Hainbat kode oker egon dira jarraian…» | Ireki **Web panela** aplikazioa pantailan eta ukitu **Parekatu** |
 | «Itxaron … segundo beste kode bat eskatu aurretik.» | Itxaron esaten duen denbora eta eskatu berriro |
 | «Dagoeneko 12 gailu daude parekatuta. Kendu bat pantailatik.» | Aplikazioan, **Parekatutako gailuak** atalean, kendu erabiltzen ez duzun bat |
 
 ## Kendu gailu bat edo itzali panela
 
 - **Pantailan**, **Web panela** aplikazioan: **Parekatutako gailuak** atalean, ukitu **Kendu** gailu batean edo, bat baino gehiago badaude, **Kendu guztiak**.
-- **Nabigatzailean**: orriko **Parekatutako gailuak** atalean, ukitu **Kendu** nahi duzunean, edo behean, **Desparekatu nabigatzaile hau**. Nabigatzaile horrek berriro eskatuko du kodea.
+- **Nabigatzailean**: **Sistema → Nor sartzen da panel honetan** atalean, ukitu **Kendu** nahi duzunean, edo behean, **Desparekatu nabigatzaile hau**. Nabigatzaile horrek berriro eskatuko du kodea.
 - **Itzaltzeko**: ukitu **Itzali** oharrean, edo desaktibatu **Piztuta** aplikazioan. Itzalita, ez dago ezer entzuten.
-- Norbaitek ziurtagiriaren kopia bat duela uste baduzu, ukitu **Egin ziurtagiri berri bat** aplikazioan. Hatz-marka aldatu egiten da, eta nabigatzaile bakoitzak beste behin abisatuko du.
+- Norbaitek ziurtagiriaren kopia bat duela uste baduzu, aplikazioan, **Ireki panela → Xehetasun gehiago** atalean, ukitu **Egin ziurtagiri berri bat** eta berretsi **Egin berri bat** sakatuta. Hatz-marka aldatu egiten da, eta nabigatzaile bakoitzak beste behin abisatuko du.
 
 ## Kendu edo berriro jarri
 
-Web panela beste edozein aplikazio bezala desinstalatzen da, eta **Eguneratzeak → Home aplikazioak → Aukerakoak** ataletik jartzen da berriro. [Kendu edo berriro jarri aplikazioak](quitar-o-poner-apps.md) gidan duzu.
+Web panela beste edozein aplikazio bezala desinstalatzen da, eta **Eguneratzeak → Nire Home aplikazioak → Kenduak** ataletik jartzen da berriro. [Kendu edo berriro jarri aplikazioak](quitar-o-poner-apps.md) gidan duzu.
 
 - Berriro jartzean, itzalita instalatzen da: ireki aplikazioa eta aktibatu **Piztuta**.
 - Pantailak beste ziurtagiri bat egiten du: nabigatzaile bakoitzak beste behin abisatuko du, eta berriro parekatu beharko dituzu.

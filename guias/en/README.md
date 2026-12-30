@@ -8,6 +8,7 @@ Don't have Home yet? Start with the [installation guide](../INSTALL.md).
 
 - [Get to know your screen](conoce-tu-pantalla.md)
 - [First steps](primeros-pasos.md)
+- [The Home screen](inicio-de-home.md)
 - [Getting around Home](moverte-por-home.md)
 - [Text size](tamano-del-texto.md)
 - [Wi-Fi, name and time](wifi-nombre-y-hora.md)
@@ -25,7 +26,7 @@ Don't have Home yet? Start with the [installation guide](../INSTALL.md).
 
 ## Screen at rest
 
-- [The screensaver](salvapantallas.md)
+- [Ambiente](salvapantallas.md)
 - [Alarm clock](despertador.md)
 - [Rain and aircraft](lluvia-y-aviones.md)
 - [News and notifications](noticias-y-notificaciones.md)
@@ -43,6 +44,7 @@ Don't have Home yet? Start with the [installation guide](../INSTALL.md).
 - [Monitor](monitor.md)
 - [Web panel](panel-web.md)
 - [Voice](voz.md)
+- [Arcade](arcade.md)
 - [Remove or reinstall apps](quitar-o-poner-apps.md)
 
 ## Updates
